@@ -2058,3 +2058,21 @@ def test_market_category_feeds_and_site_color_exist_for_new_and_old_names():
     app = (root / "site/app.js").read_text(encoding="utf-8")
     assert '"코인·금·환율"' in app and '"코인"' in app                         # 옛 보관 파일('코인')도 색이 나옴
     assert nd._cat("코인") == "🪙 코인" and nd._cat("코인·금·환율") == "🪙 코인·금·환율"
+
+
+def test_core_category_missing_from_ai_answer_marks_digest_partial_so_retry_happens(monkeypatch):
+    """실측(2026-11-28): 코인·금·환율이 AI 요약에서 빠져 헤드라인으로 보충됐는데 partial 표시가 없어 오후 재시도가 건너뛰어짐."""
+    arts = _many_articles()
+
+    def fake_once(articles, idxs, provider, topics, followup=False):
+        secs = [{"topic": t, "overview": "o", "items": [_it(articles[i].link) for i in idxs if articles[i].category == t][:3]}
+                for t in topics if t != SKIP[0]]
+        return {"headline": "h", "sections": secs}, False               # 예외 없이 '성공'했지만 한 카테고리가 비어 있음
+    monkeypatch.setattr(nd, "_summarize_once", fake_once)
+    SKIP = ["코인·금·환율"]
+    out = nd.summarize(arts, "openrouter")
+    coin = [s for s in out["sections"] if s["topic"] == "코인·금·환율"][0]
+    assert coin.get("backfilled") and out.get("partial") is True        # 핵심 카테고리 보충 → 일부 요약 표시
+    SKIP[0] = "스포츠"
+    out2 = nd.summarize(arts, "openrouter")
+    assert any(s["topic"] == "스포츠" and s.get("backfilled") for s in out2["sections"]) and not out2.get("partial")   # 사소한 카테고리는 제외

@@ -1212,6 +1212,10 @@ def summarize(articles: list[Article], provider: str) -> dict:
     else:
         digest, partial = _summarize_once(articles, list(range(len(articles))), provider, None)
     digest = backfill_missing_categories(digest, articles)
+    # 핵심 5개 카테고리가 AI 요약에서 통째로 빠져 헤드라인으로 보충됐다면(재요청이 '성공'했지만 내용이 비는 경우 포함) 일부 요약으로 표시해
+    # 예약 재시도·'일부만 AI 요약' 표시가 동작하게 한다. 정치·사회/IT·과학/스포츠는 기사가 적어 자주 빠지므로 제외.
+    if any(x.get("backfilled") and x.get("topic") in CATEGORIES[:5] for x in digest.get("sections", [])):
+        partial = True
     digest = ensure_domestic_art(digest, articles)
     if not partial:  # 일부 요약일 땐 추가 AI 호출(핵심 요약 재작성)을 하지 않는다
         digest = refine_overviews(digest, articles, provider)
