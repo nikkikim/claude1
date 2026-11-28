@@ -1,0 +1,540 @@
+{
+ "headline": "대만 지방선거 야당 국민당 신승·김정은 추가 방중설·러시아 우크라 공습 격화 등 국제 정세 요동",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "overview": "대만 지방선거에서 국민당이 6대 직할시 중 3곳을 차지하며 11대 10으로 신승했고, 민진당은 타이중·타이난·가오슝에서 선전했습니다. 러시아와 우크라이나는 각각 460기와 162기 드론을 동원해 서로 공습을 주고받았고, 미얀마 군부는 결혼식장 공습으로 어린이 포함 20여 명을 숨지게 했습니다. 아프가니스탄 쿤두즈주 학교 인근 폭발로 학생 7명이 사망하고 99명이 다쳤으며, 예멘 북부 후티 통제지역에서는 구호 차단으로 수백만 명이 기아 위기에 처했습니다. 국제법정은 아르헨티나의 포클랜드 인근 석유시추 중단 청구를 기각했고, 국정원은 김정은 추가 방중설 관련 동향을 주시 중입니다.",
+   "items": [
+    {
+     "title": "대만 지방선거 야당 국민당 11대 10 신승…타이베이·신베이 수성",
+     "summary": "라이칭더 총통 중간평가 성격의 지방선거에서 국민당이 6대 직할시 중 3곳을 차지하며 11대 10으로 승리했고, 민진당은 타이중·타이난·가오슝에서 선전했다.",
+     "source": "연합뉴스, 조선일보, SCMP",
+     "id": 230,
+     "link": "https://www.yna.co.kr/view/AKR20261129000800083"
+    },
+    {
+     "title": "김정은 추가 방중설…국정원 \"여러 동향 주시 중\"",
+     "summary": "지난달 말 단둥 방문 뒤 조만간 재방중할 것이라는 관측에 대해 국가정보원이 관련 동향을 예의주시하고 있다고 밝혔다.",
+     "source": "연합뉴스, Yonhap English, 경향신문",
+     "id": 231,
+     "link": "https://www.yna.co.kr/view/AKR20261128024751504"
+    },
+    {
+     "title": "러시아, 우크라이나에 460기 드론 대규모 공습…모스크바 공항 비행 제한",
+     "summary": "우크라이나가 모스크바주에 460기 드론 공격을 감행해 브누코보·도모데도보 공항 운항이 제한됐고, 러시아는 162기 드론으로 반격해 10명 사망·55명 부상시켰다.",
+     "source": "Kyiv Independent, SCMP",
+     "id": 413,
+     "link": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/"
+    },
+    {
+     "title": "미얀마 군부 결혼식장 공습…최소 20명 사망",
+     "summary": "미얀마 군용기가 분쟁지역 결혼식장을 공습해 어린이 포함 20여 명이 숨졌으며, 사흘 전에도 유사 공습으로 21명 사망한 바 있다.",
+     "source": "Al Jazeera, SCMP",
+     "id": 106,
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+    },
+    {
+     "title": "아프가니스탄 학교 인근 폭발…최소 7명 사망·90여 명 부상",
+     "summary": "쿤두즈주 학교 근처에서 폭발이 발생해 학생 7명이 숨지고 99명까지 다쳤으며, 당국은 인근 폭약 창고 부주의를 원인으로 지목했다.",
+     "source": "Al-Monitor, ABC News, BBC",
+     "id": 289,
+     "link": "https://www.al-monitor.com/originals/2026/11/afghanistan-school-blast-kills-7-students-injures-99"
+    },
+    {
+     "title": "국제법정, 아르헨티나 포클랜드 석유시추 중단 청구 기각",
+     "summary": "유엔 산하 국제법정이 아르헨티나의 포클랜드 제도 인근 영국-이스라엘 합작 석유개발 중단 가처분 신청을 기각했다.",
+     "source": "연합뉴스, BBC, The Guardian",
+     "id": 329,
+     "link": "https://www.yna.co.kr/view/AKR20261129001000098"
+    },
+    {
+     "title": "예멘 북부 후티 통제지역 \"수백만 명 기아 직면\" NGO 경고",
+     "summary": "후티 반군 지역 제한으로 구호물자 반입이 차단돼 예멘 북부 주민 수백만 명이 기아 위기에 처했다고 복수 NGO가 전했다.",
+     "source": "Al-Monitor, Middle East Eye",
+     "id": 74,
+     "link": "https://www.al-monitor.com/originals/2026/11/millions-starving-yemens-north-ngo-head-tells-afp"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "overview": "코스피와 코스닥이 증안펀드 투입 기대감에 각각 4%, 8% 급등했으나, 외국인은 고금리와 AI 거품 우려로 코스피에서만 224조 원을 순매도했습니다. 개인투자자 10명 중 7명이 손실을 본 가운데 전문가들 사이에서 코스피 바닥론이 제기되고 있으며, 국민연금 1~9월 국내주식 수익률은 66%로 상반기 대비 절반 수준으로 떨어졌습니다. 엔비디아 블랙웰 칩이 중국 데이터센터 2곳에 설치된 사실이 처음 확인됐고, 뉴욕증시 3대 지수는 추수감사절 휴장 후 일제히 상승했습니다. GS그룹은 동해 AI 데이터센터 착공에 1단계 15조 원을 투자합니다.",
+   "items": [
+    {
+     "title": "코스피 4%·코스닥 8% 급등…증안펀드 기대감 반영",
+     "summary": "국내 증시가 증권시장안정펀드 투입 기대감에 힘입어 코스피 4%, 코스닥 8% 각각 급등하며 반등했다.",
+     "source": "한겨레",
+     "id": 358,
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289304"
+    },
+    {
+     "title": "외국인 224조 원 순매도…당국 증안펀드 승부수",
+     "summary": "AI 거품·피크아웃 우려와 고금리로 외국인이 코스피에서만 224조 원어치를 순매도하자 당국이 증안펀드 카드를 꺼내 들었다.",
+     "source": "매일경제",
+     "id": 344,
+     "link": "https://www.mk.co.kr/news/stock/12220735"
+    },
+    {
+     "title": "개미 10명 중 7명 손실…'코스피 바닥론' 고개",
+     "summary": "개인투자자 10명 중 7명이 손실을 본 가운데 전문가들 사이에서 코스피 저점 인식 확산으로 바닥론이 제기되고 있다.",
+     "source": "한국경제",
+     "id": 28,
+     "link": "https://www.hankyung.com/article/2026112862667"
+    },
+    {
+     "title": "국민연금 1~9월 국내주식 수익률 66%…상반기 대비 반토막",
+     "summary": "국민연금 기금운용본부의 올해 1~9월 국내주식 수익률이 66%로 상반기 대비 절반 수준으로 떨어졌다.",
+     "source": "한겨레",
+     "id": 254,
+     "link": "https://www.hani.co.kr/arti/economy/finance/1289492.html"
+    },
+    {
+     "title": "엔비디아 블랙웰 칩, 중국 데이터센터 탑재 첫 확인",
+     "summary": "미국 수출통제 대상인 엔비디아 최첨단 AI 칩 '블랙웰'이 중국 창장삼각주 데이터센터 2곳에 설치된 사실이 처음 확인됐다.",
+     "source": "경향신문",
+     "id": 153,
+     "link": "https://www.khan.co.kr/article/202611281034001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "미 뉴욕증시 3대 지수 일제히 상승…추수감사절 휴장 후 반등",
+     "summary": "추수감사절 휴장 후 열린 뉴욕증시에서 다우·S&P500·나스닥 3대 지수가 모두 상승 마감했다.",
+     "source": "경향신문",
+     "id": 354,
+     "link": "https://www.khan.co.kr/article/202611280807001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "GS그룹, 동해 AI 데이터센터 착공…15조 원 투자",
+     "summary": "GS그룹이 총 30조 원 규모 AI 데이터센터 사업의 첫 삽을 떴으며, 1단계로 15조 원을 투자해 동해에 메가프로젝트를 추진한다.",
+     "source": "한국경제, 연합뉴스",
+     "id": 430,
+     "link": "https://www.hankyung.com/article/202611285956i"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "overview": "비트코인이 6만 달러 선을 재돌파했으나 11월 한 달간 극심한 변동성을 보였고, 바이낸스는 10월 해킹 사고 이후 걸어둔 출금 정지를 전면 해제했습니다. 테더는 비트디어 주식 372만 주를 약 1,000만 달러에 매입했고, 국제 금값은 2.42% 급등해 국내 금시세도 강세를 기록했습니다. 원/달러 환율은 증시 반등과 월말 네고 물량으로 4.8원 하락한 1,337.9원에 마감했으며, 아세안+3는 국경 간 디지털 결제 협력을 위한 실무그룹을 구성하기로 합의했습니다.",
+   "items": [
+    {
+     "title": "비트코인 6만 달러 재돌파…변동성 장세 지속",
+     "summary": "비트코인이 6만 달러 선을 다시 돌파했으나 11월 한 달간 6만 달러를 중심으로 극심한 변동성을 보이고 있다.",
+     "source": "블록미디어",
+     "id": 159,
+     "link": "https://www.blockmedia.co.kr/archives/1171730?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "바이낸스, 해킹 관련 출금 정지 전면 해제",
+     "summary": "바이낸스가 10월 29일 63억 달러 해킹 사고 이후 걸어뒀던 출금 정지 조치를 모두 풀었으나 일부 네트워크는 여전히 점검 중이다.",
+     "source": "블록미디어, Bitcoin Magazine, The Block",
+     "id": 444,
+     "link": "https://www.blockmedia.co.kr/archives/1171720?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "테더, 비트디어 주식 1,000만 달러 매입",
+     "summary": "테더가 비트디어 클래스 A 보통주 372만 주를 약 1,000만 달러에 매입하며 주가 하락기에 지분을 늘렸다.",
+     "source": "CoinDesk, The Block",
+     "id": 375,
+     "link": "https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554"
+    },
+    {
+     "title": "국제 금값 2.42% 상승…국내 금시세도 강세",
+     "summary": "국제 금값이 11월 27일 2.42% 급등했으며 국내 순금·18K·14K 가격도 상승세를 기록했다.",
+     "source": "USA Today, CBC뉴스, 굿모닝경제",
+     "id": 65,
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2lCRFlOSHY2TG43WmpHMmFfTWxhSDVmTGc2ejVOQzhSbWRGeWxQNGU3QjFWMGMyQnJKQWFzdFBQdXU5Q0xKNWYtTFFGZUxwQ2YzVTAzQmNjTmhKRU5yYUwxMnFDTjNyVWdWbHI0Vm9aM18wcWpGOExnR3Z3RktTejJPb1BfWEhaTHlvS3dBRHVlNFl6SDc3eWM4eWdCVHFmQlJN?oc=5"
+    },
+    {
+     "title": "원/달러 환율 1,337.9원 마감…증시 반등·월말 네고 영향",
+     "summary": "원/달러 환율이 증시 반등과 월말 네고 물량 출회로 4.8원 하락한 1,337.9원에 마감했다.",
+     "source": "연합인포맥스, 산경투데이, 연합뉴스",
+     "id": 282,
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVNWdZc2FhYXB0U3BUMHJBQ1BjNWRGUHdISW9RbzZwUFUyQTRZXzJISEJtS21GNVZoaWUzTFJvTUpvZUNVRG5FSi1lT1luQ1VZRzhtX0QzVzg3ME1OdDBPZ1pDd1Z6RzExVHVMc09GWTDSAXRBVV95cUxOUUdkeEFlWGlsb21xS0tCeGp3bE5QX2M0QlZGQkpVbkpYZVMtX2dJd1Z2WHhzOC1PLTRuZFVQWmJkbmZab21FMnB2V01sVllTS1BLdFktQTRmbTVmc0VhY0c4RXVvN0k3SlZkakFRcDNldG9IaQ?oc=5"
+    },
+    {
+     "title": "아세안+3, 국경 간 디지털 결제 협력 실무그룹 구성",
+     "summary": "한·중·일과 아세안 회원국이 자국 결제 수단을 국경 너머에서도 쓸 수 있도록 연결하는 공동 정책 마련을 위해 실무그룹을 꾸리기로 합의했다.",
+     "source": "블록미디어, Cointelegraph",
+     "id": 264,
+     "link": "https://www.blockmedia.co.kr/archives/1171727?utm_source=general&utm_medium=rss"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "overview": "국내에서는 원로 테너 안형일 서울대 명예교수가 향년 100세로 별세했고, 제72회 현대문학상 소설 부문에 배수아, 시 부문에 안태운이 선정됐습니다. 국가유산진흥원의 '궁, 바퀴를 달다' 순회 행사가 영남권 24곳에서 6,721명 참여로 전년 대비 154% 증가했습니다. 해외에서는 후르 알 카시미가 베니스 비엔날레 2028년 큐레이터로 최초의 아랍인 큐레이터가 됐고, 메트 박물관은 에드워드 사이드 '오리엔탈리즘' 출간 34년 만에 동양주의 재현을 비판하는 전시를 열었습니다. 런던 V&A 박물관 직원들은 파업 끝에 임금·근로조건 개선을 합의했고, 프릭 컬렉션에서는 크리족 화가 켄트 멍크만이 베르메르 작품을 제도 비판적으로 재해석한 신작을 선보였으며, 런던 뮤지엄이 빅토리아 시대 스미스필드 시장을 리노베이션해 개관했습니다.",
+   "items": [
+    {
+     "title": "원로 테너 안형일 별세…한국 오페라 1세대 35년 주역",
+     "summary": "1958년 '리골레토'로 데뷔해 1992년 '라 보엠'까지 35년간 오페라 주역으로 활약한 테너 안형일 서울대 명예교수가 28일 향년 100세로 별세했다.",
+     "source": "연합뉴스, 헤럴드경제",
+     "id": 4,
+     "link": "https://www.yna.co.kr/view/AKR20240220126700505"
+    },
+    {
+     "title": "제72회 현대문학상 소설 배수아·시 안태운 수상",
+     "summary": "현대문학은 2025년 12월~2026년 11월 발표작 중 소설 부문 배수아 '결혼기념일', 시 부문 안태운 '얼굴들 님들 장면들' 외 6편을 수상작으로 선정했다.",
+     "source": "헤럴드경제, 조선일보",
+     "id": 502,
+     "link": "https://biz.heraldcorp.com/article/10952436"
+    },
+    {
+     "title": "'궁, 바퀴를 달다' 영남권 24곳 순회 6721명 참여",
+     "summary": "국가유산진흥원이 4~11월 인구소멸지역 24곳을 순회한 궁궐 문화 체험 행사에 총 6721명이 참여해 전년 대비 154% 증가했다.",
+     "source": "뉴시스",
+     "id": 251,
+     "link": "https://www.newsis.com/view/NISX20261127_0003886600"
+    },
+    {
+     "title": "베니스 비엔날레 2028년 큐레이터에 후르 알 카시미 선임",
+     "summary": "샤르자 아트재단 디렉터 후르 알 카시미(Hoor Al Qasimi)가 베니스 비엔날레 62회(2028) 큐레이터로 임명돼 최초의 아랍인 큐레이터가 됐다.",
+     "source": "NYT, ARTnews, Artsy",
+     "id": 365,
+     "link": "https://www.nytimes.com/2026/11/26/arts/design/venice-biennale-2028-curator-hoor-al-qasimi.html"
+    },
+    {
+     "title": "메트 박물관 '오리엔탈리즘' 전시, 에드워드 사이드 비평과 함께 선보여",
+     "summary": "MIT 대학원 세미나와 연계해 에드워드 사이드 '오리엔탈리즘' 출간 34년 만에 메트가 동양주의 재현을 비판적으로 조명하는 전시를 열었다.",
+     "source": "ARTnews",
+     "id": 69,
+     "link": "https://www.artnews.com/art-in-america/aia-reviews/met-orientalism-edward-said-osman-hamdi-bey-jean-leon-gerome-1234808013/"
+    },
+    {
+     "title": "V&A 직원 파업 끝에 임금·근로조건 개선 합의",
+     "summary": "런던 빅토리아앤알버트 박물관 직원들이 파업 끝에 더 나은 임금과 근로조건을 확보했으며 유럽 주요 미술관 인사 변동도 함께 보도됐다.",
+     "source": "Artnet News",
+     "id": 70,
+     "link": "https://news.artnet.com/market/va-staff-secure-better-pay-and-working-conditions-following-strike-action-2842701"
+    },
+    {
+     "title": "프릭 컬렉션에서 크리 화가 켄트 멍크만 베르메르 재해석 전시",
+     "summary": "크리족 출신 화가 켄트 멍크만(Kent Monkman)이 베르메르 '장교와 웃는 소녀'를 제도 비판적으로 재해석한 신작을 프릭에서 선보인다.",
+     "source": "NYT",
+     "id": 51,
+     "link": "https://www.nytimes.com/2026/11/26/arts/design/kent-monkman-cree-painter-vermeer-frick.html"
+    },
+    {
+     "title": "런던 뮤지엄, 빅토리아 시대 스미스필드 시장에 개관",
+     "summary": "1880년대 스미스필드 종합시장을 10년간 리노베이션해 두 개의 메인 갤러리를 갖춘 런던 뮤지엄이 이번 주 문을 열었다.",
+     "source": "Dezeen",
+     "id": 311,
+     "link": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week/"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "overview": "유발 하라리는 5~20년 내 AI가 인간 지능을 넘어설 때 '집단적 치매'가 올 수 있다고 경고했습니다. 국내 대학 논술·국가시험·임용고사에서 AI 부정행위 방지를 위해 전파탐지기, 바디캠, 구술평가 의무화 등 고강도 감시 조치가 시행됐습니다. 앤스로픽은 기업공개와 병행 사모투자를 마감했고, 일본 사카나 AI는 300억 파라미터 추론 모델 '나마즈 스몰'을 공개해 4배 큰 120B 모델 평균 성능을 넘어섰다고 밝혔습니다. 구글은 제미나이 API에 '툴 리트리벌' 프리뷰를 추가해 수백 개 도구 저토큰 접근을 가능하게 했고, 딥마인드는 에이전트와 형식 검증으로 양자 알고리즘을 고속화하는 연구 결과를 발표했습니다. 엔비디아는 미 제재 강화로 동남아 4국 서버 칩 출하를 일시 중단했고, 독일 Q.ANT는 빛 파동으로 AI 연산하는 광자 칩을 개발 중이며, 메타는 영국 FCA의 '뮤즈' 공동 테스트 요청을 거절해 규제 당국 경고를 받았습니다.",
+   "items": [
+    {
+     "title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'…인류 세상 이해 못 할 것\"",
+     "summary": "역사학자 유발 하라리가 MS 무스타파 술레이만과 대담에서 5~20년 내 핵심 시스템이 인간 지능을 넘어설 때 인류가 상황을 이해 못하는 '집단적 치매'가 올 수 있다고 경고했다.",
+     "source": "AI타임스",
+     "id": 7,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=217900"
+    },
+    {
+     "title": "국내 대학 논술·국가시험·임용고사 AI 부정행위 비상…전파탐지기·바디캠 총동원",
+     "summary": "경북대·부산대 논술고사와 보건의료인 국가시험·교사 임용시험에서 AI 컨닝 방지를 위해 전파탐지기, 금속탐지기, 바디캠, 구술평가 의무화 등 고강도 감시 조치를 시행했다.",
+     "source": "연합뉴스, 연합뉴스TV, 뉴시스",
+     "id": 124,
+     "link": "https://www.yna.co.kr/view/AKR20261128023351053"
+    },
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its…",
+     "source": "Anthropic, AI타임스",
+     "id": 10,
+     "link": "https://www.anthropic.com/news/ipo-close"
+    },
+    {
+     "title": "사카나 AI, 30B 추론 모델 '나마즈 스몰' 공개…웹 검색서 120B 모델 압도",
+     "summary": "일본 사카나 AI가 엔비디아 네모트론 3 나노 기반 300억 파라미터 추론 모델을 공개, 자체 평가에서 4배 큰 120B 모델 평균 성능을 넘어섰다고 밝혔다.",
+     "source": "AI타임스, TechCrunch AI",
+     "id": 493,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=217892"
+    },
+    {
+     "title": "구글 제미나이 API '툴 리트리벌' 프리뷰 공개…수백 개 도구 저토큰 접근",
+     "summary": "제미나이 API에 툴 리트리벌 기능을 프리뷰로 추가해 에이전트가 수백 개 도구에 접근하면서 토큰 사용을 줄일 수 있게 했다.",
+     "source": "Google AI",
+     "id": 237,
+     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+    },
+    {
+     "title": "구글 딥마인드, 에이전트·형식 검증으로 양자 알고리즘 고속화 연구",
+     "summary": "에이전트 팀과 형식 검증을 결합해 핵융합·화학용 양자 알고리즘을 개선하는 연구 결과를 발표했다.",
+     "source": "Google DeepMind",
+     "id": 126,
+     "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    },
+    {
+     "title": "엔비디아, 미 제재 강화로 동남아 4국 서버 칩 출하 일시 중단",
+     "summary": "미국이 AI 칩의 중국 유입을 막기 위해 압박을 강화하자 엔비디아가 말레이시아·싱가포르·태국·인도네시아향 서버 출하를 중단시켰다.",
+     "source": "TechCrunch AI",
+     "id": 129,
+     "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+    },
+    {
+     "title": "독일 Q.ANT, 빛 파동으로 AI 연산하는 광자 칩 개발…에너지 대폭 절감",
+     "summary": "독일 스타트업 Q.ANT가 빛을 이용해 가장 어려운 계산을 수행함으로써 AI 모델 실행 에너지를 크게 줄이는 새로운 칩을 개발 중이다.",
+     "source": "Wired AI",
+     "id": 14,
+     "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
+    },
+    {
+     "title": "메타 '뮤즈' 어시스턴트 UK 출시 전 FCA 공동 테스트 거부…규제 당국 경고",
+     "summary": "영국 금융감독청(FCA)이 메타 개인 비서 '뮤즈' 출시를 앞두고 공동 테스트를 요청했으나 메타가 거절해 '또 다른 공격 벡터'가 될 수 있다고 경고했다.",
+     "source": "Wired AI",
+     "id": 130,
+     "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "overview": "이재명 대통령은 강원 주문진시장을 방문해 온누리상품권으로 수산물을 구입하며 상인들을 격려하고 물가를 살폈으며, 병원 성형 후기 조작 사건을 '중대 불법행위'로 규정하고 엄정 대응을 지시했습니다. 여야는 예산안 법정 처리 시한 나흘을 앞두고 미래대응기금 신설을 놓고 민주당은 '재정 안정 방파제', 국민의힘은 '빚잔치'라며 격돌해 합의가 불투명합니다. 한덕수 총리는 삼성·SK하이닉스 등 대기업 관계자들을 만나 청년 채용 확대를 당부했습니다.",
+   "items": [
+    {
+     "title": "이재명 대통령, 강원 주문진시장 방문해 민생 점검",
+     "summary": "이 대통령이 GS AI 데이터센터 착공식 참석 후 주문진 건어물시장을 찾아 온누리상품권으로 수산물을 구입하며 상인들을 격려하고 물가를 살폈습니다.",
+     "source": "한겨레, 경향신문",
+     "id": 150,
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1289541.html"
+    },
+    {
+     "title": "이 대통령, 병원 성형 후기 조작에 \"중대 불법행위\" 엄정 대응 지시",
+     "summary": "일부 병원이 환자 개인정보를 악용해 후기를 조작한 사실이 적발되자 이 대통령이 국민 기만 행위라며 강력 대응을 주문했습니다.",
+     "source": "연합뉴스, 한겨레",
+     "id": 234,
+     "link": "https://www.yna.co.kr/view/AKR20261128048200001"
+    },
+    {
+     "title": "여야, 예산안 시한 나흘 앞두고 미래대응기금 놓고 격돌",
+     "summary": "민주당은 재정 안정 '방파제'라며 기금 신설을 주장하고, 국민의힘은 '빚잔치'라며 반대해 법정 처리 시한(12월 2일) 내 합의가 불투명합니다.",
+     "source": "경향신문",
+     "id": 259,
+     "link": "https://www.khan.co.kr/article/202611281406001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    },
+    {
+     "title": "한덕수 총리, 삼성·SK하이닉스에 청년 채용 확대 당부",
+     "summary": "한 총리가 청년미래콘서트에서 대기업 관계자들을 만나 청년 일자리 창출을 위한 적극적 채용을 요청했습니다.",
+     "source": "경향신문",
+     "id": 41,
+     "link": "https://www.khan.co.kr/article/202611281802001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "overview": "영국 노동연금부(DWP)가 사이버 사고로 온라인 연금·복지 포털을 중단했으며 전직 정부 CTO는 해킹 가능성을 제기했습니다. 오픈AI는 애플을 상대로 영업비밀 탈취와 하드웨어 공급업체 압박 혐의로 반소를 제기했습니다. 중국 유비테크는 로프 하강, 전력 질주, 포복 이동이 가능한 차세대 휴머노이드 로봇 '워커 S3'를 공개했습니다.",
+   "items": [
+    {
+     "title": "영국 DWP 사이버 공격으로 연금·복지 서비스 중단",
+     "summary": "영국 노동연금부(DWP)가 사이버 사고로 온라인 연금·복지 포털을 중단했으며 전직 정부 CTO는 해킹 가능성을 제기했다.",
+     "source": "BBC, The Guardian",
+     "id": 89,
+     "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "오픈AI, 애플 상대 영업비밀 탈취 혐의로 반소 제기",
+     "summary": "오픈AI가 애플을 상대로 영업비밀 탈취와 하드웨어 공급업체 압박 혐의로 반소를 제기하며 양사 분쟁이 격화되고 있다.",
+     "source": "The Guardian, Decrypt",
+     "id": 400,
+     "link": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+    },
+    {
+     "title": "중국 유비테크, 차세대 휴머노이드 로봇 '워커 S3' 공개",
+     "summary": "중국 로봇 기업 유비테크가 로프를 타고 벽면을 내려오고 전력 질주·포복 이동이 가능한 차세대 휴머노이드 로봇 워커 S3를 시연했다.",
+     "source": "전자신문",
+     "id": 263,
+     "link": "https://www.etnews.com/20261127000283"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "overview": "한국 여자 축구대표팀이 신상우 감독 체제로 스페인 원정 평가전에서 카탈루냐 선발팀과 2-2로 비긴 뒤 승부차기에서 승리했습니다. 피겨 신지아는 쇼트프로그램 2위에서 프리스케이팅 역전으로 생애 첫 시니어 그랑프리 대회 금메달을 차지했습니다.",
+   "items": [
+    {
+     "title": "여자축구 대표팀, 카탈루냐와 2-2 뒤 승부차기 승리",
+     "summary": "신상우 감독 체제의 한국 여자 축구대표팀이 2027 월드컵 대비 스페인 원정 평가전에서 카탈루냐 선발팀과 비긴 뒤 승부차기에서 이겼습니다.",
+     "source": "연합뉴스",
+     "id": 26,
+     "link": "https://www.yna.co.kr/view/AKR20261128053500007"
+    },
+    {
+     "title": "피겨 신지아, 시니어 그랑프리 데뷔전서 역전 금메달",
+     "summary": "쇼트프로그램 2위였던 신지아가 프리스케이팅에서 선두로 올라서며 생애 첫 시니어 그랑프리 대회 우승을 차지했습니다.",
+     "source": "연합뉴스",
+     "id": 139,
+     "link": "https://www.yna.co.kr/view/AKR20261128049051007"
+    }
+   ]
+  }
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "뉴시스",
+   "뉴스N연합",
+   "한국경제",
+   "매일경제",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Yonhap English",
+   "CBC뉴스",
+   "연합인포맥스",
+   "연합뉴스TV",
+   "게임톡",
+   "굿모닝경제",
+   "대학신문",
+   "파이낸셜뉴스",
+   "산경투데이",
+   "머니투데이",
+   "금강일보",
+   "YTN",
+   "대전MBC"
+  ],
+  "미국": [
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "Hugging Face",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "EdSurge",
+   "Howl.Link",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "USA Today",
+   "WTVB",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "ARTnews",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "LA Times",
+   "Axios",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "조선일보",
+   "Livemint",
+   "구글뉴스(dollar·forex)",
+   "Bangkok Post",
+   "News.com.au",
+   "BullionVault",
+   "매일경제"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ],
+  "기타 해외": [
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "ArtAsiaPacific",
+   "Designboom",
+   "ArchDaily"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-11-29",
+   "sky": "대체로 맑음",
+   "now": "0°",
+   "lo": "-3°",
+   "hi": "5°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −3°, 최저 −4°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "구름 조금 4°/14°"
+  },
+  {
+   "city": "대구",
+   "date": "2026-11-29",
+   "sky": "대체로 맑음",
+   "now": "3°",
+   "lo": "0°",
+   "hi": "7°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −4°, 최저 −4°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "맑음 0°/17°"
+  },
+  {
+   "city": "LA",
+   "date": "2026-11-28",
+   "sky": "흐림",
+   "now": "15°",
+   "lo": "13°",
+   "hi": "23°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −6°, 최저 0°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "약한 이슬비 14°/20°"
+  }
+ ],
+ "message": {
+  "ko": "작은 일에 마음이 흔들려도, 잘 해내지 않아도 괜찮아요, 해 보는 것이 중요해요. 천천히, 그러나 힘차게.",
+  "en": "Even if small things shake you, you needn't do it perfectly; trying is what matters. Slowly, but with strength."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 522,
+  "outlets": 100,
+  "failed_feeds": [
+   "Import AI",
+   "토큰포스트",
+   "Hyperallergic"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-11-28T16:20:03.551125+00:00"
+}
