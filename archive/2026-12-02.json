@@ -1,0 +1,500 @@
+{
+ "headline": "무료 AI가 한도·혼잡으로 응답하지 못해 오늘은 헤드라인만 제공합니다 (잠시 뒤 자동으로 다시 시도하며, 안 되면 다음 발송부터 요약이 돌아옵니다)",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "items": [
+    {
+     "title": "As peace talks continue, Putin signs budget locking in record military spending",
+     "summary": "Russia will allocate 17.1 trillion rubles (around $206 billion) to national defense in 2027, more than in any previous y…",
+     "source": "Kyiv Independent",
+     "link": "https://kyivindependent.com/as-peace-talks-continue-putin-signs-budget-locking-in-record-military-spending/"
+    },
+    {
+     "title": "경기 시민단체, 청해부대 우회 파병 철회 국보법 폐지 촉구",
+     "summary": "경기민중행동, 경기자주통일평화연대 등의 시민단체가 1일 더불어민주당 경기도당 앞에서 기자회견을 열어 청해 부대 호르무즈 우회 파병안 부결과 국가보안법 폐지를 촉구했다. 시민단체는 최근 국회 국방위원회가 의결한 '국군…",
+     "source": "오마이뉴스",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290371"
+    },
+    {
+     "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
+     "summary": "The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchang…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html"
+    },
+    {
+     "title": "김정은 방중 수행단에 당교류·외교담당 두루 포진…군부는 없어(종합)",
+     "summary": "김정은 북한 국무위원장의 첫 중국 국빈방문에 노동당 지도부와 외교 분야 핵심 인사들이 대거 동행하면서 ...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261201075451504"
+    },
+    {
+     "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
+     "summary": "Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with…",
+     "source": "The Guardian 교육",
+     "link": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide"
+    },
+    {
+     "title": "北비핵화 또 외면한 중국…전략적 북중 밀착에 커지는 안보 우려",
+     "summary": "중국 베이징에서 1일 개최된 6개월만의 북중 정상회담에서 북한의 비핵화 또는 한반도 비핵화 관련 논의는 전혀 ...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261201191100504"
+    },
+    {
+     "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+     "summary": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netany…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "items": [
+    {
+     "title": "벤처 심사역 출신 박현주 장남, 미래에셋증권 합류 1년 만에 팀장",
+     "summary": "박준범, 자기자본투자 부문 성장투자팀장 선임 미래에셋 “올해 투자성과로 역량 입증”박현주 미래에셋그룹 회장의 장남 박준범 수석매니저(33)가 미래에셋증권에 합류한 지 1년 만에 성..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/stock/12223302"
+    },
+    {
+     "title": "Fed May Need 20% Stock Drop to Worry: T. Rowe's Uruci",
+     "summary": "Blerina Uruci, chief US economist at T. Rowe Price, says a stock-market correction of roughly 20% could erase the wealth…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-01/fed-may-need-20-stock-drop-to-worry-t-rowe-s-uruci-video"
+    },
+    {
+     "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+     "summary": "These 15 stocks trade at less than half the S&P 500’s forward price-to-sales valuation, and analysts are unanimously bul…",
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories"
+    },
+    {
+     "title": "“증안펀드 가동으로 바닥 지지…FOMC 이후 본격 반등 가능성” [머니닥터 시장진단]",
+     "summary": "머니닥터 8인의 12월 증시 전망급락한 국내 증시가 12월 바닥을 다지고 반등할 수 있다는 기대가 커지고 있다. 증시안정펀드 가동이 시장의 하방을 지지하는 가운데, 미국 연방준비제..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/stock/12223201"
+    },
+    {
+     "title": "블랙록 “美 국채금리 충분히 높아…추가 손실 크지 않을 것”[월가 업&다운]",
+     "summary": "",
+     "source": "한국경제",
+     "link": "https://www.hankyung.com/article/202612012982i"
+    },
+    {
+     "title": "유로존, 11월 인플레이션 완화…그래도 금리인상 가능성 \"96%\"",
+     "summary": "",
+     "source": "한국경제",
+     "link": "https://www.hankyung.com/article/202612012947i"
+    },
+    {
+     "title": "‘고신용’ 기업도 대출금리 6%대…기업 자금조달 양극화 심화 우려",
+     "summary": "주식 발행·회사채 조달 여건 악화“대출 재원 한정, 총량 조절 불가피”기업의 자금조달 창구가 올해 들어 크게 축소됐다. 주가가 하락하고 회사채 발행 시장이 식으면서 은행을 찾는 기업이 늘고 있지만 신용도 높은 기업의…",
+     "source": "경향신문",
+     "link": "https://www.khan.co.kr/article/202612012035035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "items": [
+    {
+     "title": "앤트로픽 “해독 위협 없다” 해명에…비트코인 6만달러 회복",
+     "summary": "인공지능(AI) 기업 앤트로픽이 최근 암호화 기술 연구 결과가 실제 보안 시스템에 즉각적인 위협을 가하지 않는다고 밝히면서 디지털자산(가상자산) 시장이 반등했다. 비트코인(BTC)은 6만달러선을 회복했으며 주요 디지…",
+     "source": "블록미디어",
+     "link": "https://www.blockmedia.co.kr/archives/1172876?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "금(금값, 금시세) 순금 한돈 얼마?…18K 14K 등 가격은",
+     "summary": "",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pYmFTX1gtOGtUaW9DdnVYZkpueHY0VG5OUGFrcGwza0Y5Ynpvd0RjXzNGRUx6TVJFN1ZmWEZzVkFXVmtya1BMV0xQczJ0UGxOdFdsZHJpd08xSW1RT040MzgwZTV0MWpo?oc=5"
+    },
+    {
+     "title": "[금시세]금값 1일 얼마?",
+     "summary": "",
+     "source": "게임톡",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BQi1JQmRMUTUxcl9BakM4Q0EtUzMwSmxpdFlSOExZZEt1UVBMblR1QjMzelpwSVljMEQ5ZUFGTzZQTDlVTm1QUWFwekZPX0Z5LWQzOWVHV3hwWno4b1pCRDNBeFNRVXFVbEZ0eg?oc=5"
+    },
+    {
+     "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+     "summary": "",
+     "source": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead"
+    },
+    {
+     "title": "Here’s what happened in crypto today",
+     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price,…",
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "[오늘 금시세]美 경제지표 호조에 금값 ‘뚝’…국내 금 1.28% ↓",
+     "summary": "",
+     "source": "남도일보",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vV2xJd0lTNTVPTUZMUUZEcGFyelV2dDZaUlNTMnQxMTBIQXktbXdwSzJqY3pGVDR4SnQzQTZYamcwWUxpS3FyLUo3VjhSTUprZXN1NnQ5N2FTMTkxZHQ4RC1qMWhmbkpZWUdPMEdIN3TSAXBBVV95cUxPb1dsSXdJUzU1T01GTFFGRHBhcnpVdnQ2WlJTUzJ0MTEwSEF5LW13cEsyamN6RlQ0eEp0M0E2WGpnMFlMaUtxci1KN1Y4Uk1Ka2VzdTZ0OTdhUzE5MWR0OEQtajFoZm5KWVlHTzBHSDd0?oc=5"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "items": [
+    {
+     "title": "빵집·놀이터 품은 미술관…브뤼셀 퐁피두센터의 파격 실험",
+     "summary": "미술관 한복판에 빵집이 들어섰다. 아이들이 뛰어노는 실내 놀이터도 있다. 전시를 보지 않아도 하루를 보낼 수 있는 미술관이 벨기에 브뤼셀에 등장했다. 지난달 28일(현지시간) 문을 연 현대미술관 '카날-퐁피두센터(K…",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261201_0003891371"
+    },
+    {
+     "title": "Zona Maco Will Bring Together 200-Plus Galleries for 2027 Edition",
+     "summary": "Zona Maco in Mexico City will bring together more than 200 galleries from 30 countries for its upcoming 2027 edition, sc…",
+     "source": "ARTnews",
+     "link": "https://www.artnews.com/art-news/market/zona-maco-2027-exhibitor-list-1234808170/"
+    },
+    {
+     "title": "Many Artists Can’t Afford Their Own Work. This Artist Has a Plan to Change That",
+     "summary": "At the Untitled art fair in Miami, the April Bey is offering steep, steep discounts. The post Many Artists Can’t Afford…",
+     "source": "Artnet News",
+     "link": "https://news.artnet.com/market/april-bey-equity-in-collecting-untitled-miami-2840704"
+    },
+    {
+     "title": "Artists Reimagine a Historic Ukrainian Mosaic with Salvaged Materials from Ruined Buildings",
+     "summary": "As Russia’s war against Ukraine marches closer to its five-year mark, a group of artists in Kyiv preserve the memory of…",
+     "source": "Colossal",
+     "link": "https://www.thisiscolossal.com/2026/12/historic-ukraine-mosaic-tree-of-life/"
+    },
+    {
+     "title": "The 25 Defining Art Events of 2026",
+     "summary": "If you thought, after 2025, that 2026 might be a chill year, think again. It was a year in the art world—to use one apoc…",
+     "source": "ARTnews",
+     "link": "https://www.artnews.com/list/art-news/news/2026-defining-art-events-1234807889/"
+    },
+    {
+     "title": "Staying for Tomorrow: Public Art in Taipei’s Social Housing",
+     "summary": "When Taiwan wrote public art into law in 1992, the wording was plain: owners of public buildings were to install artwork…",
+     "source": "ArtAsiaPacific",
+     "link": "https://www.artasiapacific.com/partnerships/staying-for-tomorrow-public-art-in-taipeis-social-housing/"
+    },
+    {
+     "title": "‘끝판대장’의 못다 한 이야기…오승환, 마운드 떠나 공연장서 팬들과 만난다",
+     "summary": "‘끝판대장’ 오승환이 마운드가 아닌 공연장 무대에 오른다. 화려했던 현역 시절의 기억부터 그라운드 밖에서는 좀처럼 들을 수 없었던 이야기를 팬들과 나눈다.행복북구문화재단(이사장 이근수)은 오는 16일 오후 2시 어울…",
+     "source": "조선일보",
+     "link": "https://www.chosun.com/sports/baseball/2026/12/02/GA4GGZTCGNRTSN3BMY2TONTCMM/"
+    },
+    {
+     "title": "144p 화질에 3시간6분…흐릿한데 위로가 된다",
+     "summary": "리뷰 | 영화 ‘마른 잎’영화 <마른 잎>(알렉상드르 코베리제 감독) 한 장면. 주인공 ‘이라클리’를 연기한 다비드 코베리제는 알렉상드르 코베리제 감독의 아버지다. 시네마토그래프 제공예매하면 ‘저해상도 원본’ 문구…",
+     "source": "경향신문",
+     "link": "https://www.khan.co.kr/article/202612012040015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "items": [
+    {
+     "title": "OpenAI and AWS expand partnership at re:Invent",
+     "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into productio…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+     "title": "Netomi unlocks the agentic web for the enterprise",
+     "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each…",
+     "source": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+     "title": "We're rolling out a new model training control for Search Services History.",
+     "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Sho…",
+     "source": "Google AI",
+     "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+     "title": "Introducing Mistral Multimodal Embed",
+     "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with f…",
+     "source": "Mistral AI",
+     "link": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+     "title": "People must remain in control of the future",
+     "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes mo…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
+    {
+     "title": "Raising the stakes for enterprise networks with AI modernization",
+     "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quic…",
+     "source": "MIT Technology Review AI",
+     "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+    },
+    {
+     "title": "Amazon takes another shot at productivity software, this time with AI agents",
+     "summary": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses. Quick Docs, Qu…",
+     "source": "Ars Technica AI",
+     "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    },
+    {
+     "title": "‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
+     "summary": "Director insists that using artificial intelligence to adjust the appearance of Brad Pitt’s wig isn’t ‘hurting cinema’ a…",
+     "source": "The Guardian AI",
+     "link": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth"
+    },
+    {
+     "title": "Anthropic Discovers Flaws in Some Encryption Used To Protect Sensitive Data",
+     "summary": "Anthropic says its Claude AI model discovered flaws in some advanced cybersecurity protocols — but no imminent threat wa…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-flaws-in-some-encryption-video"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "items": [
+    {
+     "title": "'예산 처리시한 D-1' 여야 자정까지 막판 담판…\"계속 논의\"(종합2보)",
+     "summary": "여야는 내년도 정부 예산안 법정처리 시한을 하루 앞둔 1일 심야까지 담판 협상을 ...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261201087652001"
+    },
+    {
+     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
+     "summary": "The education secretary says the curriculum overhaul is the \"biggest transformation in a generation\".",
+     "source": "BBC 교육",
+     "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "Think you know primary school spelling and grammar? Try our quiz and find out",
+     "summary": "To mark the government’s decision to scrap KS2 tests for 10- and 11-year-olds, we’ve put our own together for you News t…",
+     "source": "The Guardian 교육",
+     "link": "https://www.theguardian.com/education/2026/dec/01/primary-school-spelling-grammar-quiz"
+    },
+    {
+     "title": "시진핑 “국경 연결 인프라 건설” 김정은 “경제교류 진전 뚜렷”",
+     "summary": "",
+     "source": "한겨레",
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1290075.html"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "items": [
+    {
+     "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+     "summary": "The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair wh…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+    },
+    {
+     "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+     "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"
+    },
+    {
+     "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+     "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO sinc…",
+     "source": "Wired",
+     "link": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "items": [
+    {
+     "title": "한국 U-17 축구, 일본에 0-3 완패…월드컵 16강행 무산",
+     "summary": "한국 17세 이하(U-17) 축구대표팀이 2026 국제축구연맹(FIFA) 카타르 U-17 월드컵 한일전에서 완...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261202000700007"
+    },
+    {
+     "title": "Man Utd director of football Wilcox leaves club",
+     "summary": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League s…",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "ai": false,
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "KBS 뉴스",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Korea Times",
+   "Yonhap English",
+   "CBC뉴스",
+   "MBC 뉴스",
+   "교수신문",
+   "게임톡",
+   "중부일보",
+   "국제뉴스",
+   "연합인포맥스",
+   "시사저널e",
+   "남도일보",
+   "데일리팜",
+   "중앙일보",
+   "BBS불교방송",
+   "JTBC",
+   "https://www.seoulilbo.co.kr/"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Hugging Face",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "One Useful Thing",
+   "EdSurge",
+   "The Korea Times",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "Kitco",
+   "CNBC",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "ARTnews",
+   "Artforum",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "New York Post",
+   "USA Today",
+   "The Dark Side Of The Boom",
+   "동아일보",
+   "Fortune",
+   "Bloomberg.com",
+   "Yonhap News Agency",
+   "Livemint",
+   "BigGo Finance",
+   "Korea JoongAng Daily"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "ArtAsiaPacific",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-02",
+   "sky": "약한 이슬비",
+   "now": "2°",
+   "lo": "2°",
+   "hi": "10°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −2°, 최저 −1°",
+   "precip": "강수 가능성 낮음(34%)",
+   "tomorrow": "약한 비 3°/10°"
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-02",
+   "sky": "구름 조금",
+   "now": "7°",
+   "lo": "6°",
+   "hi": "16°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −1°, 최저 −2°",
+   "precip": "강수 가능성 낮음(4%)",
+   "tomorrow": "이슬비 6°/19°"
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-01",
+   "sky": "강한 비",
+   "now": "17°",
+   "lo": "13°",
+   "hi": "18°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −2°, 최저 −3°",
+   "precip": "비 예보(강수확률 100%, 약 68.0mm)",
+   "tomorrow": "약한 이슬비 13°/18°"
+  }
+ ],
+ "message": {
+  "ko": "오늘 일정이 빽빽해도, 호기심 하나만 있으면 하루는 흥미로워져요. 당신의 하루를 응원해요.",
+  "en": "Even with a packed schedule today, with a single curiosity the day becomes interesting. Rooting for your day."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 523,
+  "outlets": 114,
+  "failed_feeds": [
+   "Import AI",
+   "토큰포스트",
+   "Hyperallergic"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-01T17:41:19.684910+00:00"
+}
