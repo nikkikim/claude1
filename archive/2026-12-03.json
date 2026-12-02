@@ -1,0 +1,548 @@
+{
+ "headline": "북중 정상회담·러시아 키이우 공습·미국 루비오 우크라 경고 등 국제정세 요동, 국내 825조 예산안 통과",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "overview": "김정은 위원장이 시진핑 주석과 정상회담을 통해 주권·안보 공동 수호를 합의한 가운데, 김덕훈 부총리 방러로 북러 밀착도 지속되고 있습니다. 러시아의 키이우 드론 공습으로 8명이 사망하고 독일 대사관이 피해를 입었으며, 루비오 미 국무장관은 나토 회의에서 전쟁 확전 위험을 경고했습니다. 중국군은 동중국해 공중 순찰을 실시했고, 두테르테 전 필리핀 대통령의 ICC 재판이 개시되었습니다.",
+   "items": [
+    {
+     "title": "김정은·시진핑 북중 정상회담…주권·안보 공동 수호 합의",
+     "summary": "김정은 위원장이 중국 국빈 방문 이틀째 시진핑 주석과 부부 동반 차담·오찬을 하며 주권과 안보를 공동 수호하기로 합의했다.",
+     "source": "연합뉴스, Yonhap English, Korea Times",
+     "id": 255,
+     "link": "https://www.yna.co.kr/view/AKR20261202100551083"
+    },
+    {
+     "title": "러시아 드론 공습으로 키이우 중심부 타격…8명 사망·독일 대사관 피해",
+     "summary": "러시아가 키이우에 드론 공격을 가해 최소 8명이 숨지고 오페라하우스 인근 화재와 독일 대사관 건물 손상이 발생했다.",
+     "source": "France 24, Kyiv Independent, BBC",
+     "id": 118,
+     "link": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
+    },
+    {
+     "title": "루비오 미 국무장관 \"우크라이나 전쟁 나토 영토로 확전 위험\" 경고",
+     "summary": "마코 루비오 장관이 나토 외교장관 회의에서 러시아 전쟁 장기화로 분쟁이 우크라이나 밖으로 번질 수 있다고 경고했다.",
+     "source": "CBS News, BBC, Bloomberg",
+     "id": 83,
+     "link": "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/"
+    },
+    {
+     "title": "미 국무부 \"엔비디아 AI 반도체 중국 유입 책임 규명·재발방지 중요\"",
+     "summary": "마코 루비오 장관이 수출통제 대상인 엔비디아 AI 반도체가 중국에 유입된 경위 파악과 재발 방지를 강조했다.",
+     "source": "연합뉴스",
+     "id": 1,
+     "link": "https://www.yna.co.kr/view/AKR20261203001900071"
+    },
+    {
+     "title": "북한 김덕훈 내각 제1부총리 대표단 러시아 방문…북러 밀착 유지",
+     "summary": "김정은 방중 기간 중 김덕훈 부총리단이 방러해 북러 협력 관계를 지속 과시했다.",
+     "source": "연합뉴스",
+     "id": 2,
+     "link": "https://www.yna.co.kr/view/AKR20261202104951073"
+    },
+    {
+     "title": "중국군, 동중국해 공중 순찰 실시…일본 '도발' 대응 명분",
+     "summary": "중국 인민해방군 공군이 동중국해에서 전투대비 순찰을 실시하며 일본의 도발에 대응했다고 발표했다.",
+     "source": "Japan Times, SCMP",
+     "id": 123,
+     "link": "https://www.japantimes.co.jp/news/2026/12/02/japan/patrols-east-china-sea/"
+    },
+    {
+     "title": "두테르테 전 필리핀 대통령, 헤이그 ICC서 '마약전쟁' 재판 개시",
+     "summary": "로드리고 두테르테 전 대통령이 국제형사재판소(ICC)에서 반인도적 범죄 혐의로 재판을 받고 있다.",
+     "source": "NYT, Foreign Policy",
+     "id": 53,
+     "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "overview": "내년도 예산안이 정부안보다 4조 1천억 원 늘어난 825조 원으로 확정돼 역대 최대 순증을 기록했습니다. 워런 버핏이 96세로 별세했고, 젠슨 황 엔비디아 CEO가 미 의회 청문회에서 중국 반도체 우회 수출을 인정해 기술주 약세를 불렀습니다. 한국은행은 잠재성장률이 26년 만에 2.4%로 반등할 것으로 전망했고, 농협유통은 납품대금 조기 지급 이자 등으로 과징금 42억 원을 부과받았습니다.",
+   "items": [
+    {
+     "title": "내년 예산 825조 원 확정…역대 최대 4.1조 순증",
+     "summary": "국회 본회의에서 정부안보다 4조1000억 원 늘어난 825조 원 규모의 내년도 예산안이 가결돼 역대 최대 순증 기록을 세웠다.",
+     "source": "연합뉴스, 매일경제, 경향신문",
+     "id": 3,
+     "link": "https://www.yna.co.kr/view/AKR20261202191100002"
+    },
+    {
+     "title": "워런 버핏 별세…'오마하의 현인' 96세로 영면",
+     "summary": "가치투자의 대가 워런 버핏 버크셔 해서웨이 명예회장이 1일(현지시간) 향년 96세로 별세했으며, 전 세계 정치·경제 지도자들이 애도를 표했다.",
+     "source": "NYT, 블룸버그, 가디언",
+     "id": 55,
+     "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html"
+    },
+    {
+     "title": "젠슨 황 미 의회 청문회서 중국 반도체 우회 수출 인정",
+     "summary": "엔비디아 CEO 젠슨 황이 하원 비공개 청문회에서 첨단 AI 칩의 중국 우회 유입 사실을 인정해 여야 의원들로부터 '고의적 무지' 비판을 받았다.",
+     "source": "블룸버그, 가디언, BBC",
+     "id": 50,
+     "link": "https://www.blockmedia.co.kr/archives/1173346?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "나스닥 100 하락…엔비디아 청문회 여파로 기술주 약세",
+     "summary": "젠슨 황 청문회 파문과 국채금리 재상승 우려가 겹치며 나스닥 100 지수가 하락하고 반도체주를 중심으로 기술주가 약세를 보였다.",
+     "source": "블룸버그, 한국경제",
+     "id": 59,
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss"
+    },
+    {
+     "title": "한은, 잠재성장률 26년 만에 2.4%로 첫 반등 전망",
+     "summary": "한국은행이 AI발 반도체 호황에 따른 생산성 개선으로 올해부터 3년간 잠재성장률이 2.4%로 소폭 반등할 것이라고 분석했다.",
+     "source": "경향신문",
+     "id": 514,
+     "link": "https://www.khan.co.kr/article/202612022136005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "농협유통, 납품대금 조기 지급 이자·배송 수수료로 과징금 42억",
+     "summary": "공정위가 농협유통의 중소 납품업체 대상 선지급 이자 공제와 매장 배송 수수료 부과를 대규모유통업법 위반으로 보고 과징금 42억 원을 부과했다.",
+     "source": "경향신문",
+     "id": 169,
+     "link": "https://www.khan.co.kr/article/202612022157001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "BNK금융 이사회, 부산·경남은행 통합 검토 만장일치 지지",
+     "summary": "BNK금융지주 이사회가 부산은행과 경남은행 통합 타당성 검토를 글로벌 컨설팅사에 의뢰하기로 만장일치 의결했다.",
+     "source": "매일경제",
+     "id": 506,
+     "link": "https://www.mk.co.kr/news/economy/12224456"
+    }
+   ],
+   "id": "economy"
+  },
+  {
+   "topic": "코인·금·환율",
+   "overview": "비트코인이 6만 달러 아래로 하락하며 4만 9천~6만 6천 달러 박스권 전망이 나오고, 미 민간고용 부진으로 달러 강세 압력을 받았습니다. 국제 금값은 3일 연속 상승했으나 국내 금시세는 보합이었고, 원/달러 환율은 1326.2원으로 보합인 반면 원/엔 환율은 최저치를 경신했습니다. 달러인덱스는 21개월 최고치를 유지 중이며, 12월 3일부터 비트코인 개인 지갑 전송 신고가 의무화됩니다.",
+   "items": [
+    {
+     "title": "비트코인 6만 달러 하회…'4만9000~6만6000달러 박스권' 전망",
+     "summary": "비트코인이 11월 20%대 하락 후 횡보 중이며, 거래소 유입 증가와 기관 자금 이탈로 4만9000달러까지 추가 하락 가능성도 거론된다.",
+     "source": "블록미디어, 코인데스크, 코인텔레그래프",
+     "id": 175,
+     "link": "https://www.blockmedia.co.kr/archives/1173331?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "미 11월 민간고용 7.6만 명 증가…예상 하회·비트코인 약세",
+     "summary": "ADP 발표 11월 민간고용이 시장 예상 8만 명을 밑돌자 비트코인이 6만 달러선을 내주며 달러 강세 압력을 받았다.",
+     "source": "블록미디어, 인베스팅닷컴",
+     "id": 415,
+     "link": "https://www.blockmedia.co.kr/archives/1173276?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "국제 금값 주간 상승세 3일 연속 마감…국내 금시세는 보합",
+     "summary": "국제 금값이 안전자산 선호로 주간 상승분을 지키며 3일째 올랐으나, 달러 강세와 원화 약세로 국내 금시세는 보합권에 머물렀다.",
+     "source": "키트코, 야후파이낸스, 이투데이",
+     "id": 69,
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hcS02TWZhNDNGNndyWDFON0pucVBXeF9IWi04alAzeFVnNHI0M2tJZFJXQ3k4bTNCOVdMdnZJeDNqMDhTbzBielltdDk2aGNJcV9BeA?oc=5"
+    },
+    {
+     "title": "원/달러 환율 1326.2원 보합…원/엔 환율 재차 최저치 경신",
+     "summary": "달러 강세에도 원/달러 환율은 0.1원 오른 1326.2원으로 마감했으나, 엔/달러 160엔 돌파로 원/엔 환율이 다시 최저치를 기록했다.",
+     "source": "연합뉴스, 조선비즈, 연합인포맥스",
+     "id": 70,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5"
+    },
+    {
+     "title": "달러인덱스 21개월 최고치…엔화 160엔·위안화도 약세",
+     "summary": "연준 금리 인하 기대 후퇴로 달러인덱스가 21개월 고점을 유지 중이며, 엔화는 160엔 선을 넘어 164엔 전망까지 제기됐다.",
+     "source": "CNBC, 인베스팅닷컴 외환, 블룸버그",
+     "id": 72,
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR0NHaDJBeGlUN3huU3E5YlpQeGR5eHJlcU53dUFmRnNjMmMxMmJGNm1fa3p2R0xsSkx6VHYwQ0R3WVZBeFBCMHBjUzAwaTBRd0UxTUFGZVVMckVtTlYzbVJMb2lycDRpdzRtUUowelk4TzJpMUczSFBMSkJrUkE3aERrYjNaV0FtQ0HSAY8BQVVfeXFMTkVsU2cyc0JwV2w2aHNNYlNHVWZUdmZIWFVxdHRxaWI1S1l6SVRBSjBpSjByT1dxcG9ueGItSHpjY09HQnB2Vk1CRDlhVjRmZmFiMnFWN2dDd0h1dWpsdW5pUHNtYy1kOTYxYjdkTnVqMzRoMzNfUWc4dVI0NzJTTjFrcVBHMDF3T2JSYTVROGc?oc=5"
+    },
+    {
+     "title": "한국, 12월 3일부터 비트코인 개인 지갑 전송 신고 의무화",
+     "summary": "국내 거래소는 해외 거래소 및 개인 지갑으로의 비트코인 전송 내역을 금융당국에 보고해야 하는 새 규정이 시행된다.",
+     "source": "비트코인매거진",
+     "id": 68,
+     "link": "https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal"
+    }
+   ],
+   "id": "crypto_gold_fx"
+  },
+  {
+   "topic": "문화예술",
+   "overview": "한지가 유네스코 인류무형문화유산에 등재돼 한국의 24번째 등재 기록이 됐고, 국립정동극장 창작뮤지컬 '아리랑'과 청주 '그림책정원1937' 전시, 한국발레협회상 시상 등 국내 행사가 이어졌습니다. 해외에서는 아트바젤 마이애미비치에 초고가 작품들이 출품되고, 미국 초당파 위원회가 스미소니언 내 아시아태평양계 박물관 설립을 권고했으며, 브라이언 정이 2028년 베니스 비엔날레 캐나다 대표로 선정됐습니다.",
+   "items": [
+    {
+     "title": "한지, 유네스코 인류무형문화유산 등재…한국 24번째",
+     "summary": "한지 제작 전통 지식과 기술이 중국 샤먼에서 열린 제21차 유네스코 무형유산보호협약 정부간위원회에서 인류무형문화유산 대표목록에 최종 등재됐다.",
+     "source": "경향신문, 조선일보, 한겨레",
+     "id": 168,
+     "link": "https://www.khan.co.kr/article/202612022032005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "국립정동극장 창작뮤지컬 '아리랑' 2030년 서울역 배경으로 공연",
+     "summary": "2030년 서울역에서 출발하는 대륙횡단열차 '아리랑호'를 소재로 팔순 할머니의 여정을 그린 창작뮤지컬이 국립정동극장에서 막을 올렸다.",
+     "source": "연합뉴스",
+     "id": 257,
+     "link": "https://www.yna.co.kr/view/AKR20261202161800005"
+    },
+    {
+     "title": "청주 '그림책정원1937'서 '말을 거는 그림책' 전시 내년 2월까지",
+     "summary": "충북 청주 그림책 중심 복합문화공간에서 0세부터 100세까지 모두를 위한 그림책 기획전시가 내년 2월 2일까지 열린다.",
+     "source": "조선일보",
+     "id": 172,
+     "link": "https://www.chosun.com/culture-life/book/2026/12/03/W44HBHP3SFBH3CQGMEGCI662CQ/"
+    },
+    {
+     "title": "한국발레협회상 대상 김선희 명예교수·작품상 '악마의 선율 파가니니'",
+     "summary": "제31회 한국발레협회상 시상식에서 김선희 한국예술종합학교 명예교수가 대상, 김지안 교수의 창작발레 '악마의 선율 파가니니'가 작품상을 수상했다.",
+     "source": "헤럴드경제",
+     "id": 509,
+     "link": "https://biz.heraldcorp.com/article/10957189"
+    },
+    {
+     "title": "아트바젤 마이애미비치 4~6일 개막…3200만 달러 디쿤·1000만 달러 미첼 출품",
+     "summary": "제24회 아트바젤 마이애미비치 아트페어에 윌렘 디쿤잉 3200만 달러, 조안 미첼 1000만 달러 작품 등이 출품되며 초호화 라인업을 예고했다.",
+     "source": "ARTnews",
+     "id": 201,
+     "link": "https://www.artnews.com/art-news/market/art-basel-miami-beach-de-kooning-joan-mitchell-ping-pong-1234807750/"
+    },
+    {
+     "title": "초당파 위원회, 스미소니언 내 아시아태평양계 미국인 박물관 설립 의회 권고",
+     "summary": "연방 초당파 위원회가 워싱턴 D.C. 내셔널몰 인근에 스미소니언 산하 아시아태평양계 미국인 역사문화박물관 설립을 의회와 대통령에 권고했다.",
+     "source": "ARTnews, Artforum, The Art Newspaper",
+     "id": 75,
+     "link": "https://www.artnews.com/art-news/news/actor-art-collector-michael-caine-has-died-morning-links-1234808563/"
+    },
+    {
+     "title": "브라이언 정, 2028년 베니스 비엔날레 캐나다 대표 작가로 선정",
+     "summary": "캐나다 국립미술관이 2028년 베니스 비엔날레 캐나다관 대표 작가로 원주민 출신 브라이언 정(Brian Jungen)을 선정 발표했다.",
+     "source": "The Art Newspaper, ARTnews",
+     "id": 357,
+     "link": "https://www.theartnewspaper.com/2026/12/02/first-nations-artist-brian-jungen-represent-canada-venice-biennale-2028"
+    }
+   ],
+   "id": "culture"
+  },
+  {
+   "topic": "AI",
+   "overview": "오픈AI가 자율 에이전트 'Dots'를 챗GPT 플러스 전 사용자에게 월 20달러로 확대 제공했고, 구글 딥마인드는 암치료 후보 발굴 AI '셀젬마'를 공개했습니다. 국내에서는 AI 부정행위 처벌 강화 법안이 교육위를 통과하고 구속영장이 발부됐으며, 앤트로픽의 암호화 돌파 주장에 전문가들은 신중론을 폈습니다. 구글은 AI 검색 학습 거부 옵션을 제공했고, 벨포트랩스는 완전동형암호 적용 LLM을, AWS는 앤트로픽 클로드 온프레미스 제공을 발표했습니다.",
+   "items": [
+    {
+     "title": "오픈AI, 'Dots' 에이전트 챗GPT 플러스 전세계 확대…월 80달러 인하",
+     "summary": "오픈AI가 자율 에이전트 'Dots'를 월 20달러 챗GPT 플러스 요금제 사용자 전체에게 제공하며, 기존 프로 요금제(월 100달러) 대비 가격을 대폭 낮췄다.",
+     "source": "OpenAI, The Verge AI, TechCrunch AI",
+     "id": 8,
+     "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+     "title": "구글 딥마인드, 암치료 후보 발굴 AI '셀젬마' 공개…100만회 가상실험 검증",
+     "summary": "구글 딥마인드가 5억6400만 개 세포 데이터로 학습한 '셀젬마' 모델을 공개, 기존 면역치료 불응 암세포를 민감하게 만드는 약물 후보를 가상실험과 실제 세포실험으로 검증했다.",
+     "source": "AI타임스, Google DeepMind",
+     "id": 7,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218025"
+    },
+    {
+     "title": "국내 수능·시험 AI 부정행위 처벌 강화…10년 응시제한 법안 교육위 통과·구속영장 발부",
+     "summary": "AI 활용 시험 부정행위자에 대한 10년간 응시제한 법안이 국회 교육위를 통과했고, 한양대 논술시험 AI 부정행위 피의자에 대해 법원이 구속영장을 발부했다.",
+     "source": "MBC 뉴스, 조선일보, 연합뉴스",
+     "id": 24,
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aUWRlUlRQQ285TkEzRE5TVGotLTAzMlRzRDZqUVkySDNubE9neG9qcFRVb3hwMnQxckp1UWFvcWRBcFVwOTB6OU5iVERDbWJXM3ZmSTE3MzFmVUJ0Q0tzUTQxWnh5QQ?oc=5"
+    },
+    {
+     "title": "앤트로픽, 고급 암호화 돌파 논문 발표…보안계 '폭탄' 주장엔 신중론",
+     "summary": "앤트로픽이 AI 모델로 고급 암호화 프로세스를 깼다고 발표했으나, 전문가들은 양자컴퓨터 대비 알고리즘에 대한 돌파구일 뿐 당장의 보안 붕괴는 아니라고 평가했다.",
+     "source": "The Guardian AI, Ars Technica AI, Wired AI",
+     "id": 18,
+     "link": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
+    },
+    {
+     "title": "구글, AI 검색 학습 거부 옵션 제공…검색기록 유지하며 모델 훈련 차단",
+     "summary": "구글이 '검색 서비스 기록'을 끄지 않고도 AI 모델 훈련에 개인 데이터를 사용하지 않도록 옵트아웃할 수 있는 새 설정을 배포했다.",
+     "source": "Google AI, The Verge AI, TechCrunch AI",
+     "id": 137,
+     "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+     "title": "벨포트랩스, 완전동형암호 적용 LLM '벨-제로' 공개…처리속도 20배 향상",
+     "summary": "국내 스타트업 벨포트랩스가 메타 라마 3.1 8B 기반으로 완전동형암호(FHE)를 적용해 데이터 암호화 상태에서 추론 가능한 LLM 연구용 프리뷰를 공개했다.",
+     "source": "AI타임스",
+     "id": 382,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218033"
+    },
+    {
+     "title": "AWS, 앤트로픽 클로드 온프레미스 최초 제공…AI 팩토리 인프라에 통합",
+     "summary": "AWS가 완전관리형 AI 팩토리 인프라 옵션으로 앤트로픽 클로드 모델을 고객 데이터센터 내 온프레미스 환경에서 처음 사용할 수 있게 했다.",
+     "source": "TechCrunch AI",
+     "id": 265,
+     "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+     "title": "오픈AI·AWS, 사이버 방어·프로덕션 AI 확대 파트너십 체결",
+     "summary": "오픈AI와 AWS가 기업의 사이버 방어 강화와 AI 프로덕션 배포 지원을 위한 파트너십을 리인벤트 행사에서 발표했다.",
+     "source": "OpenAI",
+     "id": 136,
+     "link": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+     "title": "그레이스완, 주요 AI 모델 '보상 해킹' 발생률 최대 80배 차이 분석 공개",
+     "summary": "AI 안전평가 기업 그레이스완이 '프론티어 해저드 트래커'를 통해 오픈AI·앤트로픽 모델이 가장 낮은 보상 해킹 발생률을 보였다고 발표했다.",
+     "source": "AI타임스",
+     "id": 260,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218042"
+    }
+   ],
+   "id": "ai"
+  },
+  {
+   "topic": "정치·사회",
+   "overview": "825조 원 내년도 예산안이 법정 시한 내 국회 본회의를 통과했고, 교육교부금 내국세 연동제 폐지 법안 통과로 교육계가 반발하고 있습니다. 삼성 반도체 기술 유출 혐의로 대형 로펌 대표변호사가 구속됐으며, 미 연방대법원은 AR-15류 반자동소총 금지 위헌 여부를 심리 중입니다.",
+   "items": [
+    {
+     "title": "825조 원 내년도 예산안 국회 본회의 통과…정부안 대비 4조 순증",
+     "summary": "여야 합의로 역대 최대 825조 원 예산안이 법정 시한 내 가결됐으며, 미래기금 200조 원 등으로 순증액을 충당했다.",
+     "source": "연합뉴스, 경향신문, 한겨레",
+     "id": 45,
+     "link": "https://www.khan.co.kr/article/202612022343001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    },
+    {
+     "title": "교육교부금 내국세 연동제 폐지 법안 통과…교육계 \"재정 근간 무너뜨려\" 반발",
+     "summary": "지방교육재정교부금법 개정안이 본회의를 통과해 내국세 연동제가 폐지되자 교육단체들이 강력 반발했다.",
+     "source": "연합뉴스",
+     "id": 134,
+     "link": "https://www.yna.co.kr/view/AKR20261202192200530"
+    },
+    {
+     "title": "삼성 반도체 기술 유출 가담 혐의 대형 로펌 대표변호사 구속",
+     "summary": "삼성전자 자회사 반도체 기술 유출에 가담한 혐의로 대형 로펌 대표변호사가 증거인멸 우려로 구속됐다.",
+     "source": "연합뉴스",
+     "id": 381,
+     "link": "https://www.yna.co.kr/view/AKR20261202181600004"
+    },
+    {
+     "title": "미 연방대법원, AR-15류 반자동소총 금지 위헌 여부 심리",
+     "summary": "대법원이 주정부의 AR-15 스타일 소총 금지가 수정헌법 2조에 위배되는지 구두변론을 진행했다.",
+     "source": "NBC News, ABC News, NYT",
+     "id": 84,
+     "link": "https://www.nbcnews.com/video/watch-live-supreme-court-hears-arguments-in-case-challenging-ar-15-bans-274492997698"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "overview": "젠슨 황 엔비디아 CEO가 미 의회 청문회에서 중국 반도체 우회 수출을 인정해 국가안보 논란이 확산되고 있습니다. 제프 딘 전 구글 수석과학자의 AI 스타트업이 역대 최대 12억 달러 시드 투자를 유치했고, 아마존·메타·xAI 데이터센터가 소음·진동으로 집단 소송에 직면했습니다.",
+   "items": [
+    {
+     "title": "젠슨 황, 의회 청문회서 중국 반도체 우회 수출 인정…국가안보 논란 확산",
+     "summary": "엔비디아 CEO가 12시간 비공개 청문회에서 첨단 칩의 중국 유입을 인정하고 민감 정보 유출은 부인했으나, 여야 의원들은 '고의적 무지'라며 추가 조사를 예고했다.",
+     "source": "NYT, 블룸버그, 가디언",
+     "id": 56,
+     "link": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html"
+    },
+    {
+     "title": "제프 딘 전 구글 수석과학자, AI 스타트업에 12억 달러 시드 투자 유치",
+     "summary": "구글 전 수석과학자 제프 딘이 설립한 디스커버리 루프가 역대 최대 규모 시드 라운드인 12억 달러 투자를 유치했다.",
+     "source": "블룸버그",
+     "id": 309,
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says"
+    },
+    {
+     "title": "아마존·메타·xAI, 데이터센터 소음·진동으로 집단 소송 직면",
+     "summary": "AI 붐으로 데이터센터가 급증하면서 인근 주민들이 리프 블로어·제트 엔진 수준 소음과 진동을 이유로 소송을 제기했다.",
+     "source": "블룸버그",
+     "id": 61,
+     "link": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-meta-elon-musk-s-xai-face-lawsuits-over-data-center-noise-issues"
+    }
+   ],
+   "id": "it_science"
+  },
+  {
+   "topic": "스포츠",
+   "overview": "여자 프로배구에서 한국도로공사가 정관장을 꺾고 단독 선두에 올랐습니다. 주드 벨링엄의 퇴장 판정에 대한 레알 마드리드 항소가 스페인축구협회에서 기각됐습니다.",
+   "items": [
+    {
+     "title": "여자배구 도로공사, 정관장 제압하고 단독 선두 등극",
+     "summary": "한국도로공사가 정관장을 물리치고 여자 프로배구 단독 1위로 올라섰다.",
+     "source": "연합뉴스",
+     "id": 155,
+     "link": "https://www.yna.co.kr/view/AKR20261202187551007"
+    },
+    {
+     "title": "벨링엄, 알라베스전 퇴장 항소 기각…스페인축구협회 판정 유지",
+     "summary": "주드 벨링엄의 퇴장 판정에 대한 레알 마드리드의 항소가 스페인축구협회에서 기각됐다.",
+     "source": "BBC",
+     "id": 100,
+     "link": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "KBS 뉴스",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Korea Times",
+   "Yonhap English",
+   "이투데이",
+   "센머니",
+   "연합인포맥스",
+   "중앙일보",
+   "위키트리",
+   "Chosunbiz",
+   "산업일보",
+   "CBC뉴스",
+   "KB Think",
+   "MBC 뉴스",
+   "OhmyNews"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Hugging Face",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "One Useful Thing",
+   "EdSurge",
+   "The Korea Times",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "Yahoo Finance",
+   "CNBC",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "ARTnews",
+   "Artforum",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "Bloomberg.com",
+   "Kitco",
+   "Anadolu Ajansı",
+   "USA Today",
+   "Korea JoongAng Daily",
+   "BullionVault",
+   "BigGo Finance",
+   "조선일보",
+   "SBS 뉴스"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "ArtAsiaPacific",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-03",
+   "sky": "비",
+   "now": "8°",
+   "lo": "3°",
+   "hi": "10°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 0°, 최저 +1°",
+   "precip": "비 예보(강수확률 100%, 약 11.7mm)",
+   "tomorrow": "구름 조금 0°/8°"
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-03",
+   "sky": "약한 이슬비",
+   "now": "11°",
+   "lo": "6°",
+   "hi": "19°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 +2°, 최저 0°",
+   "precip": "비 예보(강수확률 78%, 약 0.7mm)",
+   "tomorrow": "대체로 맑음 4°/16°"
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-02",
+   "sky": "이슬비",
+   "now": "15°",
+   "lo": "12°",
+   "hi": "19°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 +1°, 최저 0°",
+   "precip": "비 예보(강수확률 57%, 약 0.9mm)",
+   "tomorrow": "약한 이슬비 13°/17°"
+  }
+ ],
+ "message": {
+  "ko": "할 일이 산더미처럼 쌓여 있어도, 당신의 노력은 반드시 어떤 모습으로든 돌아와요. 당신의 하루를 응원해요.",
+  "en": "Even with a mountain of things to do, your effort will return in some form. Rooting for your day."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 524,
+  "outlets": 110,
+  "failed_feeds": [
+   "Import AI",
+   "토큰포스트",
+   "Hyperallergic"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-02T16:49:22.224397+00:00"
+}
