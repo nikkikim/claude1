@@ -1,0 +1,556 @@
+{
+ "headline": "트럼프-루비오 '러 평화 의지' 엇박자 속 젠슨 황 청문회 파장, 12·3 내란 2주년 정치권 공방 격화",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "overview": "마코 루비오 미국 국무장관이 트럼프 대통령의 낙관론과 달리 러시아가 우크라이나 평화 협상에 진지하지 않다고 평가했습니다. 김정은 북한 국무위원장은 방중 기간 톈진의 유제품 기업과 도시개발 모델을 시찰하며 내수 경제 개선 의지를 보였습니다. 우크라이나 군 지휘관들은 드론이 가득한 전장에서 피해를 최소화하며 진격할 새로운 작전 구상을 제시했습니다. 엔비디아 CEO 젠슨 황은 상원 청문회에서 중국 칩 밀수 방조와 중국 스파이 연루 의혹 등으로 강도 높은 질의를 받았습니다. 이스라엘 야당들은 베냐민 네타냐후 총리 축출을 위한 새 연정 구성에 근접했습니다. 베네수엘라 야권 지도자 에드문도 곤살레스가 2년간의 망명 생활을 마치고 귀국했습니다. 예멘 후티 반군은 시리아 내 사우디 군기지 공격이 자신들의 소행이라고 주장했고 시리아 당국도 이를 확인했습니다.",
+   "items": [
+    {
+     "title": "루비오 \"러시아, 평화 협상 진지하지 않아\"…트럼프와 엇박자",
+     "summary": "마코 루비오 미 국무장관이 트럼프 대통령의 낙관론과 달리 러시아가 우크라이나 전쟁 종식을 위한 평화 협상에 진지하지 않다고 평가했습니다.",
+     "source": "연합뉴스",
+     "id": 1,
+     "link": "https://www.yna.co.kr/view/AKR20261204005800071"
+    },
+    {
+     "title": "김정은, 중국 톈진 유제품 기업 시찰…내수 경제 개선 행보",
+     "summary": "김정은 북한 국무위원장이 방중 기간 톈진의 유제품 기업과 도시개발 모델을 참관하며 낙후된 내수 경제 개선 의지를 보였습니다.",
+     "source": "연합뉴스",
+     "id": 2,
+     "link": "https://www.yna.co.kr/view/AKR20261203142951083"
+    },
+    {
+     "title": "우크라이나 전선 교착 타개책 모색…드론 전장 돌파 구상",
+     "summary": "우크라이나 군 지휘관들이 드론이 가득한 전장에서 피해를 최소화하며 진격할 수 있는 새로운 작전 구상을 제시했습니다.",
+     "source": "NYT",
+     "id": 53,
+     "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html"
+    },
+    {
+     "title": "젠슨 황, 상원 청문회서 중국 칩 밀수·스파이 연루 의혹 집중 추궁",
+     "summary": "엔비디아 CEO 젠슨 황이 상원 은행위원회 청문회에서 중국 칩 밀수 방조, 중국 스파이와의 불륜 관계, 트럼프 행정부 개입 의혹 등으로 강도 높은 질의를 받았습니다.",
+     "source": "NYT, BBC, Al Jazeera",
+     "id": 94,
+     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "이스라엘 야당, 네타냐후 총리 축출 위한 연정 구성 근접",
+     "summary": "이스라엘 야당들이 베냐민 네타냐후 총리의 장기 집권을 끝내기 위한 새 연정 구성에 근접했습니다.",
+     "source": "LA Times",
+     "id": 88,
+     "link": "https://www.latimes.com/world-nation/story/2026-12-03/israel-opposition-races-to-build-coalition-to-end-netanyahus-rule"
+    },
+    {
+     "title": "베네수엘라 대선 승리 주장 에드문도 곤살레스, 2년 망명 끝 귀국",
+     "summary": "지난 대선 승리자로 인정받는 야권 지도자 에드문도 곤살레스가 2년간의 망명 생활을 마치고 베네수엘라로 귀환했습니다.",
+     "source": "NYT, SCMP",
+     "id": 178,
+     "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+    },
+    {
+     "title": "시리아 내 사우디 기지 공격…후티 \"우리가 했다\" 주장",
+     "summary": "예멘 후티 반군이 시리아 내 사우디 군기지를 공격해 시리아 장교들이 사망했다고 주장했으며, 시리아 당국도 후티 소행으로 확인했습니다.",
+     "source": "BBC, 연합뉴스",
+     "id": 337,
+     "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "id": "world"
+  },
+  {
+   "topic": "경제·증시",
+   "overview": "NSA와 빅테크의 암호체계 전환 경고로 양자컴퓨터·AI 보안 리스크가 부각되며 기술주, 은행주, 비트코인이 동반 하락했습니다. 젠슨 황 엔비디아 CEO는 상원 청문회에서 중국 칩 밀수출 인정, 보안 인가 미보고, 중국 정보원 연루 의혹 등으로 양당 의원들로부터 강도 높은 질의를 받았습니다. 서울 아파트값이 140주 만에 하락 전환해 강남3구에서 시작된 하락세가 마포 등 한강벨트로 확산됐습니다. 39세 이하 청년가구 평균 부채가 1억 284만 원으로 처음 1억 원을 넘어 역대 최대를 기록했습니다. 내년 예산안 825조 원이 여야 합의로 법정시한 내 통과됐으며 여야 지도부 지역구 예산이 정부안보다 327억 원 증액됐습니다. 신세계그룹이 미국 투자법인을 통해 제프 베이조스 설립 AI 스타트업 프로메테우스에 지분 투자했습니다. 원/달러 환율이 반도체 수출기업 달러 매도로 장중 1310원대까지 하락해 2년 2개월 만에 최저치를 기록했습니다.",
+   "items": [
+    {
+     "title": "AI·양자컴퓨터 보안 우려에 기술주·은행주·비트코인 급락",
+     "summary": "미 NSA와 빅테크의 암호체계 전환 경고로 양자컴퓨터·AI 보안 리스크가 부각되며 기술주와 은행주, 비트코인이 동반 하락했다.",
+     "source": "한국경제",
+     "id": 32,
+     "link": "https://www.hankyung.com/article/202612038507i"
+    },
+    {
+     "title": "엔비디아 황 CEO, 상원 청문회서 칩 밀수출·보안인가·중국 스파이 의혹 집중 추궁",
+     "summary": "젠슨 황이 상원 청문회에서 중국으로의 칩 밀수출 인정, 보안 인가 보유 미보고, 중국 정보원 연루 여성과의 관계 등 안보 이슈로 양당 의원들로부터 강도 높은 질의를 받았다.",
+     "source": "NYT, 가디언, 블룸버그",
+     "id": 55,
+     "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html"
+    },
+    {
+     "title": "서울 아파트값 140주 만에 하락 반전…강남3구발 하락세 한강벨트로 확산",
+     "summary": "11월 마지막 주 서울 아파트값이 전주 대비 0.01% 하락해 2년 8개월 만에 하락 전환했으며, 강남3구에서 시작된 하락세가 마포 등 한강벨트로 번졌다.",
+     "source": "경향신문",
+     "id": 45,
+     "link": "https://www.khan.co.kr/article/202612032153005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "청년가구 부채 1년 새 7.7%↑ 역대 최대…주택 구입·전월세 대출 증가 주도",
+     "summary": "39세 이하 가구 평균 부채가 1억 284만 원으로 처음 1억 원을 넘었고, 전체 가구 평균 부채도 9679만 원으로 역대 최대를 기록했다.",
+     "source": "한겨레, 경향신문",
+     "id": 41,
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290448.html"
+    },
+    {
+     "title": "내년 예산안 825조 원 여야 합의 처리…여야 실세 지역구 예산 327억 증액",
+     "summary": "총지출 825조 원 규모 내년 예산안이 법정시한 내 통과됐으며, 여야 지도부 지역구 예산이 정부안보다 327억 원 늘어나 69%가 신규 사업이었다.",
+     "source": "매일경제",
+     "id": 36,
+     "link": "https://www.mk.co.kr/news/economy/12225739"
+    },
+    {
+     "title": "신세계그룹, 美 투자법인으로 베이조스 설립 AI 스타트업 '프로메테우스' 지분 투자",
+     "summary": "신세계그룹이 미국 투자법인을 통해 제프 베이조스가 설립한 AI 스타트업 프로메테우스 등에 지분 투자를 단행했다.",
+     "source": "연합뉴스",
+     "id": 130,
+     "link": "https://www.yna.co.kr/view/AKR20261203188800030"
+    },
+    {
+     "title": "원/달러 환율 장중 1310원대…반도체 수출기업 달러 매도에 2년여 만에 최저",
+     "summary": "반도체 수출기업의 달러 매도 공세로 원/달러 환율이 장중 1310원대까지 하락해 2년 2개월 만에 최저치를 기록했다.",
+     "source": "매일경제",
+     "id": 161,
+     "link": "https://www.mk.co.kr/news/economy/12225738"
+    }
+   ],
+   "id": "economy"
+  },
+  {
+   "topic": "코인·금·환율",
+   "overview": "NSA와 빅테크의 암호체계 전환 경고로 비트코인이 11%대 하락해 5만 2000달러대로 떨어졌습니다. 지캐시(ZEC)는 양자내성 암호 '본사이' 업그레이드 임박 소식에 비트코인 폭락장에서도 15% 이상 급등했습니다. JP모건은 비트코인 숏커버링 시작과 ETF 유출 둔화로 비트코인과 금의 단기 회복 가능성을 분석했습니다. 국제 금값은 연준 금리 인하 기대와 암호화폐 매도 자금 유입으로 3% 이상 올라 2주 만의 고점을 기록했습니다. 원/달러 환율은 반도체 수출기업 달러 매도와 당국 개입 경계감으로 1320원 아래로 떨어져 2년 2개월 만의 최저치를 경신했습니다. 달러 인덱스는 미국 경제 호조와 연준 금리 인하 지연 전망으로 21개월 만의 고점을 기록하며 엔화·파운드화 대비 강세를 보였습니다.",
+   "items": [
+    {
+     "title": "비트코인, AI·양자컴퓨터 보안 공포에 10~13% 급락…5만 2000달러대 붕괴",
+     "summary": "NSA와 빅테크의 암호체계 전환 경고로 기존 암호화폐 보안 우려가 확산되며 비트코인이 11%대 하락해 5만 2000달러대로 떨어졌다.",
+     "source": "블록미디어, 연합뉴스, 블룸버그",
+     "id": 51,
+     "link": "https://www.blockmedia.co.kr/archives/1174238?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "지캐시(ZEC) 15% 급등…양자내성 암호 '본사이' 업그레이드 임박에 매수세",
+     "summary": "양자컴퓨터 공격을 방어하는 격자 기반 서명 체계 '본사이' 12월 배포 합의 소식에 지캐시가 비트코인 폭락장에서도 15% 이상 상승했다.",
+     "source": "디크립트, 블록미디어",
+     "id": 66,
+     "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
+    },
+    {
+     "title": "JP모건 \"비트코인 숏커버링 시작…ETF 유출 둔화로 반등 가능성\"",
+     "summary": "극단적 약세 포지션 청산과 ETF 자금 유출 둔화 조짐이 비트코인과 금의 단기 회복을 도울 수 있다고 JP모건이 분석했다.",
+     "source": "더블록",
+     "id": 67,
+     "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739"
+    },
+    {
+     "title": "국제 금값 2주래 고점…연준 금리 인하 기대·암호화폐 자금 유입에 강세",
+     "summary": "연준 완화적 전망과 암호화폐 매도 자금이 안전자산으로 이동하며 금값이 3% 이상 올라 2주 만의 고점을 기록했다.",
+     "source": "로이터, 야후파이낸스, CNBC",
+     "id": 71,
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5"
+    },
+    {
+     "title": "원/달러 환율 장중 1320원 하회…반도체 달러 매도·당국 개입 경계에 26개월 만 최저",
+     "summary": "반도체 수출기업의 달러 매도와 외환당국 개입 경계감으로 원/달러 환율이 1320원 아래로 떨어져 2년 2개월 만에 최저치를 경신했다.",
+     "source": "MBC, 연합뉴스, 경향신문",
+     "id": 70,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2VnQ2eFFLRVo4UGlBTllnLW81ZmxkVmFYZS1ldmVSOUVMTDV1LVhTdzZ1aGVjM1lQS0N1ZG9sRkFGUnc1VjJ1cHlncmRXUF82OFZPT2hLNG9YTzZncEltVHVEelBQRF91bWNXbFJPYkVYTVJs0gF0QVVfeXFMTXNhOGh3ZndpeWpQcmltZGFKMktCWXNfWU0za2N2SWhxSEpOR3ZMUTd2UWVIbnVFNkQxSHltSlJ0VzZ3VVExTUFuemRTQmpqS1RtSU8xNjQ5ZkFFVWw3VTRDRFh6dW0zc3BnRDdRMW8tNmRpeHc?oc=5"
+    },
+    {
+     "title": "달러 인덱스 21개월래 고점…미 경제 성장세·금리 인하 지연 베팅에 강세",
+     "summary": "미국 경제 호조와 연준 금리 인하 속도 조절 전망으로 달러 인덱스가 21개월 만의 고점을 기록하며 엔화·파운드화 대비 강세를 보였다.",
+     "source": "인베스팅닷컴 외환, 블룸버그, FX스트리트",
+     "id": 73,
+     "link": "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674"
+    }
+   ],
+   "id": "crypto_gold_fx"
+  },
+  {
+   "topic": "문화예술",
+   "overview": "한국의 한지 제작 전통이 유네스코 인류무형유산 대표목록에 24번째로 등재됐습니다. 제3회 월드 웹툰 어워즈 대상에 네이버웹툰 '전지적 독자 시점'이 선정됐습니다. 태권도 남북 공동등재는 무산되고 북한 단독 신청 태권도만 대표목록에 등재됐습니다. 바티칸 미성년자보호위원회는 수녀·수사 다수가 상급자로부터 학대를 받고 있다고 보고하고 대책 마련을 촉구했습니다. 아트바젤 마이애미 비치 2026이 개막해 AI·디지털 아트 섹션 'Zero 10'과 대형 LED 설치작 등이 주목받고 있습니다. 싱가포르 2026 문화훈장에 멀티미디어 작가 밍 웡이 최연소 시각예술인 수상자로 선정됐습니다. 영국 군인 유족이 2,350년 전 이집트 관뚜껑을 이집트 정부에 자발 반환했습니다. 세라믹 작가 론 네이글이 87세로 별세했습니다.",
+   "items": [
+    {
+     "title": "한지 제작 전통, 유네스코 인류무형유산 대표목록 등재",
+     "summary": "한국의 '한지 제작의 전통 지식과 기술 및 문화적 실천'이 제21차 유네스코 무형유산보호협약 정부간위원회에서 24번째 인류무형유산으로 최종 등재됐다.",
+     "source": "조선일보",
+     "id": 173,
+     "link": "https://www.chosun.com/culture-life/cultural-heritage/2026/12/04/LEX7YE5O4FES3IXCCPNUHFSHNE/"
+    },
+    {
+     "title": "제3회 월드 웹툰 어워즈 대상에 '전지적 독자 시점' 선정",
+     "summary": "올해 월드 웹툰 어워즈에서 네이버웹툰 연재작 '전지적 독자 시점'이 대상을 수상했다.",
+     "source": "연합뉴스",
+     "id": 374,
+     "link": "https://www.yna.co.kr/view/AKR20261203187500005"
+    },
+    {
+     "title": "태권도 남북 유네스코 공동등재 무산…북한 단독 등재",
+     "summary": "제21차 유네스코 무형유산보호협약 정부간위원회에서 북한 신청 태권도가 대표목록에 등재됐으며, 한국이 제안한 공동등재는 성사되지 못했다.",
+     "source": "뉴시스",
+     "id": 38,
+     "link": "https://www.newsis.com/view/NISX20261203_0003895097"
+    },
+    {
+     "title": "바티칸 미성년자보호위원회, 수녀·수사 상급자 학대 실태 보고",
+     "summary": "교황청 자문기구인 미성년자보호위원회가 수도회 소속 수녀·수사 다수가 상급자로부터 학대를 받고 있다고 밝히고 대책 마련을 촉구했다.",
+     "source": "연합뉴스",
+     "id": 131,
+     "link": "https://www.yna.co.kr/view/AKR20261203194000109"
+    },
+    {
+     "title": "아트바젤 마이애미 비치 2026 개막…AI·디지털 아트 섹션 'Zero 10' 주목",
+     "summary": "아트바젤 마이애미 비치가 개막해 디지털 시대 예술을 다루는 'Zero 10' 섹션과 대형 LED 스크린 설치작 등이 화제가 되고 있다.",
+     "source": "ARTnews",
+     "id": 75,
+     "link": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-zero-10-digital-ai-art-1234809019/"
+    },
+    {
+     "title": "싱가포르 2026 문화훈장에 멀티미디어 작가 밍 웡(Ming Wong) 선정",
+     "summary": "싱가포르 국가예술위원회가 1971년생 멀티미디어 작가 밍 웡을 최연소이자 독립 후 출생 첫 시각예술인 수상자로 선정했다.",
+     "source": "Artforum, ArtAsiaPacific",
+     "id": 77,
+     "link": "https://www.artforum.com/news/ming-wong-receives-singapores-2026-cultural-medallion-1234765101/"
+    },
+    {
+     "title": "영국 가족, 2,350년 전 이집트 관뚜껑 자발 반환",
+     "summary": "영국 군인 '타이거' 사를의 유품에서 발견된 고대 이집트 나무 관뚜껑이 가족에 의해 이집트 정부에 반환됐다.",
+     "source": "ARTnews",
+     "id": 200,
+     "link": "https://www.artnews.com/art-news/news/uk-family-returns-sarcophagus-lid-egypt-1234809022/"
+    },
+    {
+     "title": "세라믹 작가 론 네이글(Ron Nagle) 별세, 향년 87세",
+     "summary": "작고 유혹적인 세라믹 조각으로 공예를 현대미술로 격상시킨 론 네이글이 87세로 별세했다.",
+     "source": "Artnet News",
+     "id": 78,
+     "link": "https://news.artnet.com/art-world/ron-nagle-cermacist-died-obit-2844926"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "overview": "오픈AI·앤트로픽·구글 등 미국 주요 AI 기업 8곳이 NIST 양자내성암호 표준으로의 신속 전환을 촉구하는 공동성명을 발표했습니다. NSA와 클라우드플레어·프론티어랩스는 양자·AI 위협에 대응해 암호화 시스템을 포스트퀀텀 표준으로 즉시 이전하라는 최고 경보를 발령했습니다. 국내 국가시험에서 AI 부정행위가 연쇄 적발됐으며 세무사 수석합격자의 구속영장이 기각되고 여당은 국가시험 전반 조사를 추진 중입니다. 구글은 제미나이 4 라이브와 라이브 번역 모델을 공개해 기존 버전을 대체하고 속도를 대폭 향상시켰습니다. 구글은 제미나이 4 기반 AI 협업 게임 제작 도구 '필로우포트'를 실험적 출시했습니다. 오픈AI와 인튜이트는 사이버보안 에이전트 '나이트팔콘'을 공동 개발했습니다. 사카나 AI는 뇌 기억을 모방한 '연속 기억 머신'과 '플라스틱 CTM' 아키텍처를 공개했습니다. 앤트로픽 전 연구원은 안전 명분 개발 경쟁이 업계 전체 경쟁을 가속화한다고 비판했습니다. 엔비디아 B300 서버가 중국 암시장에서 미국 시세 4배 수준인 대당 40억 원에 거래되고 있습니다.",
+   "items": [
+    {
+     "title": "오픈AI·앤트로픽·구글 등 8개사, 양자내성암호(PQC) 전환 공동성명 발표",
+     "summary": "미국 주요 AI 기업 8곳이 NIST 양자내성암호 표준으로의 신속 전환을 촉구하는 공동성명을 내고, AI 발전이 기존 암호체계에 중대 위협이 된다고 경고했다.",
+     "source": "AI타임스, OpenAI, Anthropic",
+     "id": 7,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218082"
+    },
+    {
+     "title": "NSA·클라우드플레어·프론티어랩스, '포스트 AI' 암호화 기준 즉각 전환 경고",
+     "summary": "NSA와 하이퍼스케일러들이 양자·AI 위협에 대응해 암호화 시스템을 포스트퀀텀(포스트 AI) 표준으로 즉시 이전하라는 최고 경보를 발령했다.",
+     "source": "Latent Space, Simon Willison",
+     "id": 21,
+     "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+    },
+    {
+     "title": "국내 국가시험 AI 부정행위 연쇄 적발…세무사 수석합격자 구속영장 기각",
+     "summary": "세무사 시험 수석합격자가 AI 커닝을 자수했으나 법원이 증거인멸 우려가 적다며 구속영장을 기각했고, 여당은 국가시험 전반 AI 부정행위 조사를 추진 중이다.",
+     "source": "세계일보, 한겨레, 경향신문",
+     "id": 25,
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43STBEczlDOWRnZnVUdm1MSklwU0RaZ2VrQkhzR3FpN2p0YkpBRUxxUU05NEdZNU9JVzRSdlNnRHBueE15ZTdwYjRQZ0F6TlhQU2JzUXJPQnDSAVRBVV95cUxOTnRTcEFyYnZkVERVckJMdHl0NlVDdVpWOVpGY3FteDlWOWRoR2l2WmZrWFRwUS1UUWJDLTBBUm1IdENuemJJaE9FSGk5dWlWajBaZkw?oc=5"
+    },
+    {
+     "title": "구글, 제미나이 4 라이브·라이브 번역 모델 공개…속도 대폭 향상",
+     "summary": "구글이 제미나이 4 텍스트 모델에 이어 오디오 모델인 제미나이 4 라이브와 라이브 번역을 출시해 기존 3.8/3.5 버전을 대체한다.",
+     "source": "The Verge AI, Ars Technica AI",
+     "id": 143,
+     "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+    },
+    {
+     "title": "구글, AI 협업 게임 제작 도구 '필로우포트(Pillowfort)' 실험적 출시",
+     "summary": "제미나이 4 모델 기반으로 2D·3D 게임을 빌드·반복·배포할 수 있는 공동창작 도구 필로우포트를 발표했다.",
+     "source": "The Verge AI",
+     "id": 142,
+     "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+    },
+    {
+     "title": "오픈AI·인튜이트, 사이버보안 에이전트 '나이트팔콘(NightFalcon)' 공동 개발",
+     "summary": "인튜이트의 비즈니스 컨텍스트와 오픈AI의 사이버 역량을 결합해 조사 자동화와 복구 가이드를 제공하는 에이전트를 구축했다.",
+     "source": "OpenAI",
+     "id": 135,
+     "link": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+     "title": "사카나 AI, 뇌 기억 모방 '연속 기억 머신(CMM)'·'플라스틱 CTM' 아키텍처 공개",
+     "summary": "단기·장기 기억 분리 및 추론 중 신경망 연결 강도 변경으로 새로운 상황에 적응하는 두 가지 새 아키텍처를 발표했다.",
+     "source": "AI타임스",
+     "id": 134,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218071"
+    },
+    {
+     "title": "앤트로픽 전 연구원, '안전 명분 개발 경쟁 가속' 비판…내부 갈등 표출",
+     "summary": "전 연구 인프라팀 리더가 안전한 AI 개발을 위한 경쟁 우위 전략이 오히려 업계 전체 개발 경쟁을 부추긴다고 공개 비판했다.",
+     "source": "AI타임스",
+     "id": 488,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218078"
+    },
+    {
+     "title": "엔비디아 B300 서버 중국 암시장서 대당 40억 원…미국가 4배 폭등",
+     "summary": "미 수출규제 강화로 중국 암시장에서 엔비디아 최신 AI 서버 가격이 수개월 새 50% 급등해 미국 시세 4배 수준인 300만 달러(약 40억 원)에 거래된다.",
+     "source": "AI타임스",
+     "id": 258,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218077"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "overview": "12·3 내란 2주년 기념식에서 이재명 대통령은 내란 가담자 단죄와 사회 대개혁을 강조한 반면 국민의힘은 당 차원 사과 없이 '지금이 진짜 내란'이라며 맞섰습니다. 우원식 국회의장은 내란 2주년을 맞아 여당이 반성 대신 권력 다툼만 하고 있다고 비판했습니다. 한준호 행정안전부 장관 후보자는 인사청문요청안에 원광보건대 졸업 이력을 누락한 사실이 드러나 사과했습니다. 임웅순 외교부 장관 후보자는 장모 집에 무상 거주하며 배우자 명의 아파트를 임대 준 사실이 드러나 도덕성 논란이 일었습니다.",
+   "items": [
+    {
+     "title": "12·3 내란 2주년…여야 극한 대치 속 이재명 \"사회 대개혁 속도\"",
+     "summary": "비상계엄 2주년 기념식에서 이재명 대통령이 내란 가담자 단죄와 사회 대개혁을 강조한 반면, 국민의힘은 당 차원의 사과 없이 '지금이 진짜 내란'이라며 맞섰습니다.",
+     "source": "한겨레, 경향신문, 연합뉴스",
+     "id": 167,
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1290466.html"
+    },
+    {
+     "title": "우원식 \"국민이 민주주의 지켰는데 여당은 권력다툼만\"",
+     "summary": "우원식 국회의장이 내란 2주년을 맞아 여당이 반성 대신 권력 다툼만 하고 있다고 비판했습니다.",
+     "source": "한겨레",
+     "id": 42,
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1290472.html"
+    },
+    {
+     "title": "한준호 행안부 장관 후보자, 원광보건대 졸업 이력 누락 사과",
+     "summary": "한준호 후보자가 인사청문요청안에 연세대 편입 전 원광보건대 졸업 이력을 누락한 사실이 드러나 사과했습니다.",
+     "source": "경향신문",
+     "id": 46,
+     "link": "https://www.khan.co.kr/article/202612032207001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    },
+    {
+     "title": "임웅순 외교부 장관 후보자, 장모 집 무상 거주·아파트 임대 논란",
+     "summary": "임웅순 후보자가 잠실 장모 집에 월세 없이 거주하며 배우자 명의 고덕 아파트는 임대 준 사실이 드러나 도덕성 논란이 일었습니다.",
+     "source": "연합뉴스",
+     "id": 132,
+     "link": "https://www.yna.co.kr/view/AKR20261203189300001"
+    }
+   ],
+   "id": "politics"
+  },
+  {
+   "topic": "IT·과학",
+   "overview": "미 NSA와 아마존·구글·앤스로픽 등 빅테크는 AI 급속 발전으로 현행 암호화가 조만간 깨질 수 있다며 격자 기반 등 포스트퀀텀 암호로 신속 전환할 것을 긴급 권고했습니다. AWS 최고보안책임자는 AI 도입으로 사이버 공격이 8배 폭증했다고 밝혔으며 최신 AI 모델이 없어도 하네스 등 체계적 방어가 가능하다고 강조했습니다. 엔비디아 젠슨 황 CEO는 상원 청문회에서 자사 칩의 중국 밀수출 사실과 본인 보안 인가 미보고를 인정했습니다.",
+   "items": [
+    {
+     "title": "NSA·빅테크 \"AI·양자컴퓨터가 기존 암호체계 위협\"…포스트퀀텀 암호 전환 긴급 권고",
+     "summary": "미 NSA와 아마존·구글·앤스로픽 등 빅테크가 AI 급속 발전으로 현행 암호화가 조만간 깨질 수 있다며 격자 기반 등 포스트퀀텀 암호로 신속 전환할 것을 경고했다.",
+     "source": "NYT, 와이어드, 블룸버그",
+     "id": 92,
+     "link": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/"
+    },
+    {
+     "title": "AWS CISO \"AI 시스템 공격 800% 증가…최첨단 모델 없어도 방어 가능\"",
+     "summary": "AWS 최고보안책임자가 AI 도입으로 사이버 공격이 8배 폭증했다고 밝혔으며, 최신 AI 모델이 없어도 하네스 등 체계적 방어가 가능하다고 강조했다.",
+     "source": "연합뉴스, 전자신문",
+     "id": 30,
+     "link": "https://www.yna.co.kr/view/AKR20261204003600017"
+    },
+    {
+     "title": "엔비디아 황 CEO, 상원 청문회서 칩 중국 밀수출 인정·보안인가 미보고 시인",
+     "summary": "젠슨 황이 자사 칩이 중국으로 밀수출되고 있음을 인정하고, 본인이 보안 인가를 보유했으나 관계 당국에 보고하지 않았다고 증언했다.",
+     "source": "코인텔레그래프, NYT, 블룸버그",
+     "id": 65,
+     "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "id": "it_science"
+  },
+  {
+   "topic": "스포츠",
+   "overview": "강원FC가 신민하·최병찬의 골로 캄보디아 프놈펜 크라운을 2-0으로 꺾고 AFC 챔피언스리그2 16강에 진출했습니다. 프로농구 고양 소노가 국가대표 휴식기 후 재개된 경기에서 베테랑 정희재·이재도의 활약으로 서울 SK를 제압했습니다.",
+   "items": [
+    {
+     "title": "강원FC, 프놈펜 2-0 격파하고 ACL2 16강 진출",
+     "summary": "신민하·최병찬의 골로 강원FC가 캄보디아 프놈펜 크라운을 2-0으로 꺾고 아시아축구연맹 챔피언스리그2 16강에 올랐습니다.",
+     "source": "연합뉴스",
+     "id": 31,
+     "link": "https://www.yna.co.kr/view/AKR20261203198800007"
+    },
+    {
+     "title": "프로농구 소노, 베테랑 정희재·이재도 활약으로 SK 제압",
+     "summary": "국가대표 휴식기 후 재개된 경기에서 고양 소노가 베테랑들의 저력을 앞세워 서울 SK를 이겼습니다.",
+     "source": "연합뉴스",
+     "id": 275,
+     "link": "https://www.yna.co.kr/view/AKR20261203197100007"
+    }
+   ],
+   "id": "sports"
+  }
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "세계일보",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Yonhap English",
+   "CBC뉴스",
+   "MBC 뉴스",
+   "이투데이",
+   "강원일보",
+   "국제뉴스",
+   "YTN",
+   "금강일보",
+   "연합인포맥스",
+   "cpbc News",
+   "KBS 뉴스",
+   "연합뉴스TV"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "Hugging Face",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "One Useful Thing",
+   "EdSurge",
+   "조선일보",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "Reuters",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "ARTnews",
+   "Artforum",
+   "Artnet News",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "The Week",
+   "Yahoo Finance",
+   "Bloomberg.com",
+   "upi",
+   "USA Today",
+   "CNBC",
+   "Anadolu Ajansı",
+   "Seeking Alpha",
+   "FXStreet"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "ArtAsiaPacific",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-04",
+   "sky": "대체로 맑음",
+   "now": "0°",
+   "lo": "0°",
+   "hi": "10°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −1°, 최저 −3°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "비 4°/9°"
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-04",
+   "sky": "대체로 맑음",
+   "now": "4°",
+   "lo": "3°",
+   "hi": "14°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −3°, 최저 −3°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "강한 비 5°/10°"
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-03",
+   "sky": "이슬비",
+   "now": "19°",
+   "lo": "12°",
+   "hi": "19°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −1°, 최저 0°",
+   "precip": "비 예보(강수확률 28%, 약 0.6mm)",
+   "tomorrow": "대체로 맑음 9°/18°"
+  }
+ ],
+ "message": {
+  "ko": "자신감이 조금 부족해도, 당신이 있으니 오늘은 괜찮은 하루가 될 거예요. 오늘도 파이팅!",
+  "en": "Even if your confidence is running low, with you in it, today will be a good day. You've got this today!"
+ },
+ "notices": [],
+ "meta": {
+  "articles": 524,
+  "outlets": 108,
+  "failed_feeds": [
+   "Import AI",
+   "토큰포스트",
+   "Korea Times",
+   "Hyperallergic",
+   "Artsy"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-03T21:01:33.728362+00:00"
+}
