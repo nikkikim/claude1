@@ -1,0 +1,549 @@
+{
+ "headline": "트럼프 G20 푸틴 불참 시사·러 핵시설 폭발·한국 내란특수본 수사 본격화",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "overview": "트럼프 미국 대통령은 푸틴 러시아 대통령이 G20 정상회의에 불참할 것으로 예상한다고 밝혔습니다. 러시아 니즈니노브고로드주 핵 연구시설에서 폭발로 실험실 근로자 5명이 사망했으나 방사능 위협은 없다고 당국이 발표했습니다. 우크라이나는 '고래 작전'으로 러시아군 약 1만6천 명을 제거하고 37개 정착지를 해방시켰다고 주장했습니다. 이란은 미국의 해상 봉쇄에 맞서 테헤란에서 제1차 유라시아 정상회의를 열고 육로 교역 활성화를 모색했습니다. 북한은 김정은 위원장의 중국 국빈방문 기록영화를 귀환 당일 즉시 방영하며 북중 밀착을 과시했습니다. 국정원은 김정은 위원장에게 딸 주애보다 많은 아들이 있더라도 현재 후계자로 지정된 상황은 아니라고 밝혔습니다. 파키스탄 총리는 이란과 미국 간 긴장 완화를 위해 이슬라마바드에서 중재 회담을 개최하겠다고 제안했습니다.",
+   "items": [
+    {
+     "title": "트럼프 \"푸틴 G20 정상회의 불참할 듯\"",
+     "summary": "트럼프 미국 대통령이 플로리다 마이애미에서 열리는 G20 정상회의에 푸틴 러시아 대통령이 참석하지 않을 것으로 예상한다고 밝혔습니다.",
+     "source": "연합뉴스, Yonhap English",
+     "id": 1,
+     "link": "https://www.yna.co.kr/view/AKR20261205001500071"
+    },
+    {
+     "title": "러시아 핵 연구시설 폭발로 5명 사망",
+     "summary": "러시아 니즈니노브고로드주 핵 연구개발시설에서 화약 충전물 폭발로 실험실 근로자 5명이 사망했으며, 당국은 방사능 위협은 없다고 밝혔습니다.",
+     "source": "BBC, NYT, Daily Mail",
+     "id": 94,
+     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "우크라이나 '고래 작전'으로 러시아군 1만6천 명 제거 주장",
+     "summary": "우크라이나 공중강습군이 '고래 작전'으로 러시아군 약 1만6천 명을 제거하고 37개 정착지를 해방시켰다고 발표했습니다.",
+     "source": "Kyiv Independent",
+     "id": 120,
+     "link": "https://kyivindependent.com/ukraines-air-assault-forces-commander-reveals-details-of-operation-whale-which-liberated-37-settlements/"
+    },
+    {
+     "title": "이란, 미국 해상봉쇄 돌파 위해 유라시아 정상회의 개최",
+     "summary": "이란이 미국의 해상 봉쇄와 제재에 맞서 테헤란에서 제1차 유라시아 정상회의를 열고 육로 교역 활성화를 모색했습니다.",
+     "source": "연합뉴스",
+     "id": 367,
+     "link": "https://www.yna.co.kr/view/AKR20261204178500079"
+    },
+    {
+     "title": "북한, 김정은 방중 다큐멘터리 즉시 방영…북중 밀착 과시",
+     "summary": "북한 조선중앙TV가 김정은 위원장의 중국 국빈방문 기록영화를 귀환 당일 바로 방영하며 시진핑 주석과의 친밀함을 부각했습니다.",
+     "source": "연합뉴스",
+     "id": 368,
+     "link": "https://www.yna.co.kr/view/AKR20261204159400504"
+    },
+    {
+     "title": "국정원 \"김정은, 김주애보다 많은 아들 있어도 후계자 상황 아냐\"",
+     "summary": "국가정보원은 김정은 위원장에게 딸 주애보다 나이가 많은 아들이 있더라도 현재 후계자로 지정된 상황은 아니라고 밝혔습니다.",
+     "source": "연합뉴스, Yonhap English",
+     "id": 2,
+     "link": "https://www.yna.co.kr/view/AKR20261204169700001"
+    },
+    {
+     "title": "파키스탄 총리, 이란-미국 이슬라마바드 중재 회담 제안",
+     "summary": "파키스탄 셰바즈 샤리프 총리가 이란과 미국 간 긴장 완화를 위해 이슬라마바드에서 중재 회담을 개최하겠다고 제안했습니다.",
+     "source": "Al-Monitor",
+     "id": 81,
+     "link": "https://www.al-monitor.com/originals/2026/12/pakistan-pm-offers-host-iran-us-talks-islamabad"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "overview": "월스트리트저널의 오픈AI 매출 부진 보도와 엔비디아 분기보고서 제출 지연 소식이 겹치며 뉴욕증시 기술주 중심 매도세가 확산됐습니다. 미국 11월 비농업 고용이 시장 예상 9만 명 증가를 크게 하회한 6천 명 감소로 나타나 노동시장 둔화 신호가 뚜렷해졌습니다. OECD는 반도체 호황과 내수 회복을 반영해 한국 올해 성장률 전망을 3.8%, 내년 3.1%로 0.1%p 상향했으나 한은 전망치 4.1%와는 격차가 여전합니다. SK하이닉스는 미국 뉴욕주 450억 달러 규모 낸드공장 건설 계획을 철회했습니다. 코스피는 외국인 매도 폭탄에 5% 급락해 5241선으로 밀리며 6일 상승분을 모두 반납했습니다. 증권사 3분기 순이익은 코스피 하락과 거래대금 급감으로 전분기 대비 60% 감소한 2.1조 원을 기록했습니다. 산업은행 해킹으로 퇴직연금 가입정보 유출 가능성이 제기돼 금융권 보안 비상이 걸렸습니다.",
+   "items": [
+    {
+     "title": "오픈AI 매출 부진·엔비디아 10-Q 지연에 뉴욕증시 기술주 주도 하락",
+     "summary": "월스트리트저널이 오픈AI 내부 매출 목표 미달을 보도하고 엔비디아 분기보고서 제출 지연 소식이 겹치며 나스닥 등 기술주 중심 매도세가 확산됐다.",
+     "source": "Bloomberg, MarketWatch, 한국경제",
+     "id": 512,
+     "link": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
+    },
+    {
+     "title": "미국 11월 비농업 고용 6000명 감소…실업률 4.0%로 하락",
+     "summary": "시장 예상 9만명 증가를 크게 하회한 6000명 감소로 노동시장 둔화 신호가 뚜렷해졌으며, 임금상승률도 예상치를 밑돌았다.",
+     "source": "NYT, Bloomberg, 연합뉴스",
+     "id": 157,
+     "link": "https://www.hankyung.com/article/2026120408737"
+    },
+    {
+     "title": "OECD, 한국 올해 3.8%·내년 3.1% 성장 전망 상향",
+     "summary": "반도체 호황과 내수 회복을 반영해 3개월 만에 성장률을 0.1%p 추가 상향했으나, 한은 전망치 4.1%와는 격차가 여전하다.",
+     "source": "한국경제, 한겨레, 경향신문",
+     "id": 37,
+     "link": "https://www.mk.co.kr/news/economy/12226479"
+    },
+    {
+     "title": "SK하이닉스, 미 뉴욕주 60조원 규모 낸드공장 건설 계획 철회",
+     "summary": "로이터 보도로 450억달러 투자 계획 철회가 확인됐으며, ADR 주가 5%대 하락과 함께 반도체 투자 심리에 찬물을 끼얹었다.",
+     "source": "매일경제, 한국경제, 로이터",
+     "id": 36,
+     "link": "https://www.mk.co.kr/news/stock/12226648"
+    },
+    {
+     "title": "코스피 5% 급락 5241선…외국인 매도 폭탄에 6일 상승분 반납",
+     "summary": "장중 5600선 돌파 후 오픈AI발 악재와 엔비디아 우려로 상승분 전량 반납하며 5200선까지 밀렸다.",
+     "source": "경향신문, 매일경제",
+     "id": 398,
+     "link": "https://www.khan.co.kr/article/202612041557001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "증권사 3분기 순이익 2.1조원…전분기比 60% 감소",
+     "summary": "코스피 20% 하락과 거래대금 40% 급감으로 수탁수수료가 직격탄을 맞으며 2분기 5.2조원에서 대폭 줄었다.",
+     "source": "매일경제",
+     "id": 160,
+     "link": "https://www.mk.co.kr/news/stock/12226639"
+    },
+    {
+     "title": "산업은행 해킹으로 퇴직연금 가입정보 유출 가능성",
+     "summary": "산업은행 시스템 침해 사고로 개인정보 유출 우려가 제기돼 금융권 보안 비상이 걸렸다.",
+     "source": "한겨레",
+     "id": 166,
+     "link": "https://www.hani.co.kr/arti/economy/finance/1290615.html"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "overview": "미국 11월 비농업 고용이 예상치 9만 명 증가를 크게 하회한 6천 명 감소하고 실업률이 4.0%로 떨어지며 달러인덱스와 미 국채금리가 동반 하락했습니다. 비트코인은 양자컴퓨터 암호 해독 우려와 엔비디아발 AI주 매도, 달러 강세 겹악재로 5만 달러를 하회했다가 5만2천 달러선으로 반등했으며 ETF에서 7억1천6백만 달러 순유출과 역대 최대 거래량이 기록됐습니다. 이더리움 재단은 2027년 예정됐던 중심 업그레이드를 연기하고 양자 내성 암호 전환을 최우선 과제로 삼기로 했습니다. 에스프레소 시스템즈는 메인넷에서 해시 기반 PQSB 방식으로 양자 내성 비트코인 지출 트랜잭션을 평균 17초 만에 처리했다고 밝혔습니다. 스탠다드차타드는 AI·양자 리스크를 이유로 2026년 말 비트코인 가격 전망을 기존 12만 달러에서 6만 달러로 낮췄습니다. 리플·하이퍼리퀴드·메타플래닛 등 주요 주체들이 포스트퀀텀 암호 전환을 가속화하고 있습니다.",
+   "items": [
+    {
+     "title": "미 11월 비농업 고용 6천 명 감소·실업률 4.0%…달러·국채금리 하락",
+     "summary": "미 노동부 발표에서 11월 비농업 고용이 전월 대비 6천 명 줄어 시장 예상(9만 명 증가)을 크게 하회했고, 실업률은 4.0%로 떨어졌으며 임금상승률도 둔화돼 달러인덱스와 미 국채금리가 동반 하락했다.",
+     "source": "블록미디어, 연합인포맥스, CoinDesk",
+     "id": 175,
+     "link": "https://www.blockmedia.co.kr/archives/1174708?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "비트코인 5만 달러선 등락…양자 위협·강달러·AI주 급락 '삼중고'",
+     "summary": "비트코인이 양자컴퓨터 암호 해독 우려와 엔비디아발 AI주 매도, 달러 강세 겹악재로 5만 달러를 하회했다가 5만2천 달러선으로 반등했으며, ETF에서는 7억1천6백만 달러 순유출과 역대 최대 거래량이 기록됐다.",
+     "source": "블록미디어, CoinDesk, The Block",
+     "id": 505,
+     "link": "https://www.blockmedia.co.kr/archives/1174681?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "이더리움 2027 업그레이드 핵심 미루고 양자 보안 최우선으로",
+     "summary": "이더리움 재단이 2027년 예정됐던 중심 업그레이드를 연기하고 양자 내성 암호 전환을 최우선 과제로 삼기로 했다.",
+     "source": "CoinDesk",
+     "id": 64,
+     "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade"
+    },
+    {
+     "title": "에스프레소 시스템즈, 비트코인 양자 내성 트랜잭션 17초 만에 시연",
+     "summary": "에스프레소 시스템즈가 메인넷에서 해시 기반 PQSB 방식으로 양자 내성 비트코인 지출 트랜잭션을 평균 17초 만에 처리했다고 밝혔다.",
+     "source": "Cointelegraph, The Block, Bitcoin Magazine",
+     "id": 65,
+     "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "스탠다드차타드, 비트코인 2026년 말 6만 달러로 전망 절반 하향",
+     "summary": "스탠다드차타드가 AI·양자 리스크를 이유로 2026년 말 비트코인 가격 전망을 기존 12만 달러에서 6만 달러로 낮췄다.",
+     "source": "Decrypt",
+     "id": 66,
+     "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
+    },
+    {
+     "title": "리플·하이퍼리퀴드·메타플래닛 등 주요 주체 PQC 전환 가속",
+     "summary": "리플이 XRP 양자 내성 계획을 앞당기고, 하이퍼리퀴드는 2027년 1분기 포스트퀀텀 기술 제안을 예고했으며, 메타플래닛은 보유 비트코인 15% 매각 가능성을 시사했다.",
+     "source": "The Block, Cointelegraph, Decrypt",
+     "id": 307,
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165"
+    }
+   ],
+   "items_count": 8
+  },
+  {
+   "topic": "문화예술",
+   "overview": "브로드웨이 뮤지컬 '해밀턴'이 한국에서 초연 개막했으며, 가수 이승철이 데뷔 40주년 기념 콘서트를 열었습니다. 대구간송미술관 겸재 정선 특별전이 개관 68일 만에 누적 관람객 10만 명을 돌파했습니다. PKM갤러리가 아트바젤 마이애미 비치 2026에 한국 작가 6명의 작품 20여 점을 출품합니다. 조각가 이종애 개인전이 인사동 선화랑에서 열리고 있으며, 애니메이션 감독 에릭 오가 서울시무용단과 협업 공연을 선보입니다. 월간미술대상 수상자로 홍이현숙 작가와 윤원화 평론가 등이 선정됐습니다. 해외에서는 아트바젤 마이애미 비치 2026이 VIP 프리뷰를 시작했으나 새로운 레이아웃과 함께 예년보다 판매 속도가 느린 것으로 전해졌습니다.",
+   "items": [
+    {
+     "title": "브로드웨이 뮤지컬 '해밀턴' 한국 초연 개막",
+     "summary": "미국 건국사와 힙합을 결합한 뮤지컬 '해밀턴'이 한국에서 처음으로 무대에 오르며, 빠른 랩 가사는 영어 모국어 화자에게도 어렵다는 점이 화제가 됐다.",
+     "source": "한겨레, 조선일보",
+     "id": 41,
+     "link": "https://www.hani.co.kr/arti/culture/music/1290600.html"
+    },
+    {
+     "title": "가수 이승철 데뷔 40주년 기념 콘서트 개최",
+     "summary": "데뷔 40주년을 맞은 이승철이 콘서트를 열며 자신의 노래가 관객에게 작은 쉼터와 위로가 되길 바란다고 밝혔다.",
+     "source": "연합뉴스",
+     "id": 4,
+     "link": "https://www.yna.co.kr/view/AKR20261204174700005"
+    },
+    {
+     "title": "대구간송미술관 겸재 정선 특별전 누적 관람객 10만 명 돌파",
+     "summary": "겸재 탄신 350주년 기념 특별전 '겸재 정선 – 조선의 눈으로 조선을 그리다'가 개관 68일 만에 누적 관람객 10만 명을 넘어섰다.",
+     "source": "뉴시스",
+     "id": 279,
+     "link": "https://www.newsis.com/view/NISX20261204_0003896727"
+    },
+    {
+     "title": "PKM갤러리 아트바젤 마이애미 비치 2026 참가",
+     "summary": "PKM갤러리가 윤형근, 정현, 코디 최, 이원우, 이근민, 샘바이펜 등 한국 작가 6명의 작품 20여 점을 아트바젤 마이애미 비치에서 선보인다.",
+     "source": "뉴시스",
+     "id": 495,
+     "link": "https://www.newsis.com/view/NISX20261204_0003896701"
+    },
+    {
+     "title": "조각가 이종애 개인전 '유기적 공간' 인사동 선화랑서 개최",
+     "summary": "이종애의 아홉 번째 개인전이 1981년작부터 올해 신작까지 조각·설치 43점을 선보이며 서울 종로구 선화랑에서 19일까지 열린다.",
+     "source": "뉴시스",
+     "id": 39,
+     "link": "https://www.newsis.com/view/NISX20261204_0003895632"
+    },
+    {
+     "title": "애니메이션 감독 에릭 오, 서울시무용단과 협업 공연",
+     "summary": "에릭 오 감독이 서울시무용단과 협업해 애니메이션과 무용이 같은 언어임을 보여주는 작업을 선보인다.",
+     "source": "연합뉴스",
+     "id": 370,
+     "link": "https://www.yna.co.kr/view/AKR20261204159200005"
+    },
+    {
+     "title": "월간미술대상 수상자 발표…홍이현숙 작가·윤원화 평론가 등",
+     "summary": "홍이현숙 작가와 윤원화 평론가 등이 월간미술대상 수상자로 선정됐다.",
+     "source": "한겨레",
+     "id": 393,
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290515.html"
+    },
+    {
+     "title": "아트바젤 마이애미 비치 2026 개막…VIP 첫날 판매 완만",
+     "summary": "아트바젤 마이애미 비치가 VIP 프리뷰를 시작했으며, 새로운 레이아웃과 함께 예년보다 판매 속도가 느린 것으로 전해졌다.",
+     "source": "ARTnews, Artnet News",
+     "id": 76,
+     "link": "https://www.artnews.com/list/art-news/market/best-booths-art-basel-miami-beach-1234808925/"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "overview": "앤트로픽 클로드가 90년 된 수학 난제인 ℓ² 공간 불변 부분공간 문제에 반례를 제시하고 깃허브에 논문을 공개했습니다. 전북대학교가 생성형 AI를 활용한 과제·시험 부정행위 학생에게 무기정학 이상의 중징계를 내렸습니다. 한양대 재학생이 AI로 과제·시험을 대리 수행해 에세이 대행 사업을 벌이다 적발돼 구속됐으며 성균관대·가천대에서도 유사 사례가 확인됐습니다. 한 고교생이 생성형 AI로 수학을 제외한 전 과목 1등급을 받았다고 폭로해 경찰이 수사에 나섰습니다. 공인중개사·세무사 등 국가자격시험까지 AI 부정행위가 확산되며 생체인증·AI 탐지 솔루션 등 보안 기술 기업 주가가 급등했습니다. 미니맥스가 중국산 AI 칩에 최적화한 2조7400억 매개변수 규모의 'M4' 모델을 공개했습니다. MS가 1시간 음성을 6초 만에 텍스트로 변환하는 'MAI 트랜스크라이브 2.5'를 출시했습니다. 구글이 코딩 없이 2D·3D 게임 제작·협업 가능한 AI 도구 '필로우포트'를 공개했습니다. 오픈AI가 캘리포니아 주·지방 공공기관에 챗GPT 엔터프라이즈 월 플랫폼 요금 면제와 사용량 50% 할인을 제공합니다.",
+   "items": [
+    {
+     "title": "앤트로픽 클로드, 90년 된 수학 난제 'ℓ² 공간 불변 부분공간 문제'에 반례 제시",
+     "summary": "클로드가 오픈AI 모델의 선행 연구를 활용해 1930년대부터 미해결이던 함수해석학 난제에 반례를 찾아냈으며 깃허브에 논문을 공개해 AI 간 지식 전이와 과학 발견 가속 가능성을 보였다.",
+     "source": "AI타임스",
+     "id": 7,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218102"
+    },
+    {
+     "title": "전북대, AI 부정행위 학생 '무기정학 이상' 중징계 처분",
+     "summary": "전북대학교가 생성형 AI를 활용한 과제·시험 부정행위 학생에게 무기정학 이상의 중징계를 내리며 대학가 첫 강력한 제재 사례로 기록됐다.",
+     "source": "KBS 뉴스",
+     "id": 26,
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjbzZSaWhqLWxsc0hKV2ZpNHJwTTZBazh4THJoVGpBYzZ1UkJjSkNkOENySjlGOFBpZmpEdDFtN0FkRDJXRlNfelpaOUdlZ3UzR3N1d09FT3lWa3RGQlpHZEp6MldSdw?oc=5"
+    },
+    {
+     "title": "한양대생 AI 컨닝으로 에세이 대필 플랫폼 구축하려다 적발·구속",
+     "summary": "한양대 재학생이 AI로 과제·시험을 대리 수행해 에세이 대행 사업을 벌이다 적발돼 구속됐으며, 성균관대·가천대에서도 유사 사례가 확인됐다.",
+     "source": "조선일보",
+     "id": 27,
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNDBwa3ZKUFZFU2tDd1BZTTBqR3ZBNTVOOUJXR1BuT1pzTzZWQzNvNDAtMVdCOFlPNEpRMjhXX0dEYlNhMlFfTjlyRWdQVmsxQUVYdWVoelVzTXJCcDYtUmYweDZLeUdJTllIN1VqSjV4MGlQMUliRzlhWFdGRU43Z2RSR25NcHNR?oc=5"
+    },
+    {
+     "title": "고교생 'AI로 수학 빼고 전 과목 1등급' 부정행위 폭로…경찰 수사 착수",
+     "summary": "한 고교생이 생성형 AI를 이용해 내신·모의고사에서 수학을 제외한 전 과목 1등급을 받았다고 폭로해 교육 당국과 경찰이 수사에 나섰다.",
+     "source": "주간조선",
+     "id": 150,
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MdThmOThXbFF1MGNDQ0ZvaTdHSU9kMUZWc3lSek9FbVVDaWFjM3pUbGVyRUc5TlEzRlpSM29UNEUyNkF2MTNhSEpCTWZ4cHFIOGJEU19EQmFyRE1tdjVTblFVNlNGQ0hfT0Rn?oc=5"
+    },
+    {
+     "title": "공인중개사·세무사 등 국가자격시험까지 AI 부정행위 확산…보안 기술 관련주 주목",
+     "summary": "수능·국가자격시험·내신 전반으로 AI 컨닝이 퍼지자 생체인증·AI 탐지 솔루션 등 보안 기술 기업 주가가 급등했다.",
+     "source": "뉴스핌",
+     "id": 523,
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11OXd2MFZxcWRsNnVCWVdONnlTa1BEM1Rpb0RZVlRJODgzTFR5bDQwYXBNYzNfcTVRd2U5elRPSHFSdGNONUNkZGdHWTNkZXhIQXE0UzM1VVE5TTho?oc=5"
+    },
+    {
+     "title": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수",
+     "summary": "미니맥스가 중국산 AI 반도체에 최적화한 2조7400억개 매개변수 규모의 초대형 모델을 선보였다. 미국의 반도체 수출 규제로 첨단 AI 칩 확보가 어려운 상황에서도 모델 아키텍처와 추론 기술 개선을 통해 엔비디아 G…",
+     "source": "AI타임스",
+     "id": 257,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218100"
+    },
+    {
+     "title": "MS, 1시간 음성 6초 만에 텍스트 변환 'MAI 트랜스크라이브 2.5' 출시",
+     "summary": "경쟁 모델 대비 최대 8.7배 빠른 처리 속도와 65개 언어 지원, 단어 오류율 23% 감소, 화자 분리 정확도 향상을 달성했다고 밝혔다.",
+     "source": "AI타임스",
+     "id": 373,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218121"
+    },
+    {
+     "title": "구글, 코딩 없이 2D·3D 게임 제작·협업 가능한 AI 도구 '필로우포트' 공개",
+     "summary": "제미나이 4 기반 브라우저 도구로 텍스트·스케치·이미지 업로드로 게임을 만들고 화면에 직접 그려 수정 사항을 전달할 수 있다.",
+     "source": "AI타임스",
+     "id": 482,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218120"
+    },
+    {
+     "title": "오픈AI, 캘리포니아 주·지방 공공기관에 챗GPT 엔터프라이즈 월 플랫폼 요금 면제·사용량 50% 할인 제공",
+     "summary": "자격 요건을 갖춘 캘리포니아 공공기관이 엔터프라이즈 플랜을 저렴하게 도입할 수 있도록 견적 요청 절차를 안내했다.",
+     "source": "OpenAI",
+     "id": 8,
+     "link": "https://openai.com/index/expanding-ai-access-california-government"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "overview": "선관위 특검팀이 150억 원 규모 입찰비리 혐의로 업체 대표 3명에 대해 청구한 구속영장이 법원에서 기각됐습니다. 이재명 대통령이 내란사건 특별수사본부를 방문해 12·3 비상계엄 2주년을 맞아 내란 가담자 철저 단죄를 당부했습니다. 전국 법원장들이 여권의 대법원장 탄핵 추진을 재판 독립 침해로 규정하고 만장일치로 반대 입장을 밝혔습니다.",
+   "items": [
+    {
+     "title": "선거용품 입찰비리 150억 원대 업체 대표 3명 구속영장 기각",
+     "summary": "선관위 특검팀이 150억 원 규모 입찰비리 혐의로 업체 대표 3명에 대해 청구한 구속영장이 법원에서 기각됐습니다.",
+     "source": "연합뉴스, 한겨레",
+     "id": 5,
+     "link": "https://www.yna.co.kr/view/AKR20261204178652004"
+    },
+    {
+     "title": "이 대통령, 내란특수본 방문해 \"누구도 내란 꿈꿀 수 없도록 철저히 수사\" 지시",
+     "summary": "이재명 대통령이 내란사건 특별수사본부를 방문해 12·3 비상계엄 2주년을 맞아 내란 가담자 철저 단죄를 당부했습니다.",
+     "source": "한겨레, 경향신문",
+     "id": 283,
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1290620.html"
+    },
+    {
+     "title": "전국 법원장들 \"대법원장 탄핵 추진 단호히 반대\" 만장일치 결의",
+     "summary": "전국 법원장들이 여권의 대법원장 탄핵 추진을 재판 독립 침해로 규정하고 만장일치로 반대 입장을 밝혔습니다.",
+     "source": "연합뉴스, 한겨레, 조선일보",
+     "id": 372,
+     "link": "https://www.yna.co.kr/view/AKR20261204172300004"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "overview": "엔비디아 젠슨 황 CEO의 하원 청문회 증언이 의원들을 설득하지 못해 여야 모두 추가 조사를 예고했고 분기보고서 10-Q 제출 지연 보도까지 겹치며 주가가 9% 넘게 급락했습니다. 영국 가디언 분석에 따르면 계획된 140개 데이터센터가 가동되면 연간 153TWh를 소비해 2025년 영국 전체 전력수요의 절반 이상을 차지할 수 있습니다. 중국 정부가 사람이 로봇과 사랑에 빠지거나 과도한 정서적 의존을 하는 것을 막기 위한 관계 규제 초안을 발표했습니다.",
+   "items": [
+    {
+     "title": "엔비디아 젠슨 황 청문회 '미흡' 평가…여야 추가 조사 예고·주가 9%↓",
+     "summary": "하원 청문회에서 젠슨 황 CEO의 증언이 의원들을 설득하지 못해 민주·공화 양당 모두 추가 조사를 예고했고, 분기보고서 10-Q 제출 지연 보도까지 겹치며 주가가 9% 넘게 급락했다.",
+     "source": "블록미디어, NYT, Bloomberg",
+     "id": 51,
+     "link": "https://www.blockmedia.co.kr/archives/1174742?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "영국 데이터센터 140곳 건설 시 2025년 전력소비 절반 차지 전망",
+     "summary": "가디언 분석에 따르면 영국 내 계획된 140개 데이터센터가 가동되면 연간 153TWh를 소비해 2025년 영국 전체 전력수요의 절반 이상을 차지할 수 있다.",
+     "source": "The Guardian",
+     "id": 106,
+     "link": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
+    },
+    {
+     "title": "중국, 인간-로봇 '과도한 정서적 교류' 금지 규제안 마련",
+     "summary": "중국 정부가 사람이 로봇과 사랑에 빠지거나 과도한 정서적 의존을 하는 것을 막기 위한 관계 규제 초안을 발표했다.",
+     "source": "BBC",
+     "id": 221,
+     "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "items_count": 9
+  },
+  {
+   "topic": "스포츠",
+   "overview": "프로농구 서울 삼성이 부산 KCC와의 경기에서 25점 차 열세를 극복하고 역전승을 거두며 신동혁이 결정적인 역전 득점을 올렸습니다. 프로농구 데뷔전을 치른 1순위 신인 이동근이 꿈만 같다는 소감을 밝혔습니다.",
+   "items": [
+    {
+     "title": "프로농구 삼성, KCC에 25점 차 역전승…신동혁 역전포",
+     "summary": "서울 삼성이 부산 KCC와의 경기에서 25점 차 열세를 극복하고 역전승을 거두며 신동혁이 결정적인 역전 득점을 올렸다.",
+     "source": "연합뉴스",
+     "id": 272,
+     "link": "https://www.yna.co.kr/view/AKR20261204172651007"
+    },
+    {
+     "title": "프로농구 데뷔전 치른 1순위 신인 이동근 \"아직도 꿈만 같아요\"",
+     "summary": "\"꿈이었던 무대에서 뛸 수 있어서 사실 아직도 꿈만 같습니다.\"",
+     "source": "연합뉴스",
+     "id": 32,
+     "link": "https://www.yna.co.kr/view/AKR20261204174000007"
+    }
+   ]
+  }
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "KBS 뉴스",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "블록미디어",
+   "Yonhap English",
+   "CBC뉴스",
+   "Chosunbiz",
+   "주간조선",
+   "센머니",
+   "연합인포맥스",
+   "농민신문",
+   "남도일보",
+   "매일경제 마켓",
+   "경제정의실천시민연합",
+   "국제뉴스",
+   "산경투데이",
+   "더스쿠프",
+   "경기신문",
+   "매일신문",
+   "뉴스핌"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "Hugging Face",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Import AI",
+   "Interconnects",
+   "One Useful Thing",
+   "EdSurge",
+   "조선일보",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "Yahoo Finance",
+   "FXStreet",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "ARTnews",
+   "Artforum",
+   "Artnet News",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "CoinGeek",
+   "Reuters",
+   "CNBC",
+   "아시아경제",
+   "USA Today",
+   "Bloomberg.com",
+   "Kitco",
+   "매일경제",
+   "파이낸셜뉴스"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "ArtAsiaPacific",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-05",
+   "sky": "강한 비",
+   "now": "4°",
+   "lo": "4°",
+   "hi": "10°",
+   "mood": "어제보다 따뜻함",
+   "diff": "최고 0°, 최저 +4°",
+   "precip": "비 예보(강수확률 100%, 약 52.8mm)",
+   "tomorrow": "비 10°/12°"
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-05",
+   "sky": "강한 비",
+   "now": "6°",
+   "lo": "6°",
+   "hi": "11°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −4°, 최저 +2°",
+   "precip": "비 예보(강수확률 100%, 약 53.4mm)",
+   "tomorrow": "약한 비 10°/14°"
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-04",
+   "sky": "구름 조금",
+   "now": "14°",
+   "lo": "10°",
+   "hi": "18°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −2°, 최저 −2°",
+   "precip": "강수 가능성 낮음(1%)",
+   "tomorrow": "흐림 7°/19°"
+  }
+ ],
+ "message": {
+  "ko": "몸과 마음이 지친 날에도, 지금까지 해 온 노력은 사라지지 않아요. 좋은 하루 보내요.",
+  "en": "Even on a day when body and mind are tired, the effort you've made so far does not disappear. Have a good day."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 524,
+  "outlets": 113,
+  "failed_feeds": [
+   "전자신문",
+   "토큰포스트",
+   "Artsy",
+   "Hyperallergic"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-04T16:16:42.854015+00:00"
+}
