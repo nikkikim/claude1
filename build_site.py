@@ -7,6 +7,7 @@
 - _site/config.js                     : 저장소 이름·브랜치(이메일 보내기 버튼이 사용)
 - _site/data/index.json               : [{"d": 날짜, "h": 한 줄 요약}] 최신순 (달력에 표시)
 - _site/data/YYYY-MM-DD.json          : 그날의 브리핑 본문(브라우저가 필요할 때 불러옴)
+- _site/data/search.json              : 기사 검색용 색인 [[날짜, 카테고리, 제목, 요약, 출처, 링크], ...] 최신순(검색창을 열 때만 불러옴)
 """
 from __future__ import annotations
 
@@ -50,12 +51,17 @@ def build(src: Path, out: Path) -> int:
         "window.SITE_CONFIG={repo:%s,workflow:%s,ref:%s};\n" % (
             _js_string(os.environ.get("GITHUB_REPOSITORY", "")), _js_string("daily-news.yml"),
             _js_string(os.environ.get("GITHUB_REF_NAME", "main"))), encoding="utf-8")
-    index = []
+    index, search = [], []
     for day, digest in items:
         (out / "data" / f"{day}.json").write_text(
             json.dumps(digest, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         index.append({"d": day, "h": str(digest.get("headline", ""))[:120]})
+        for sec in digest.get("sections", []) or []:
+            for it in sec.get("items", []) or []:
+                search.append([day, str(sec.get("topic", "")), str(it.get("title", "")), str(it.get("summary", "")),
+                               str(it.get("source", "")), str(it.get("link", ""))])
     (out / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (out / "data" / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return len(items)
 
 

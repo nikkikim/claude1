@@ -276,6 +276,77 @@
       .then(function () { btn.disabled = !state.current; });
   });
 
+  /* ---------- 검색 ---------- */
+  var sdlg = $("searchDialog"), SEARCH_PAGE = 60;
+  var sstate = { rows: null, loading: false, shown: 0, hits: [], terms: [], timer: 0 };
+  function escRe(t) { return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+  function highlight(text, terms) {
+    var frag = document.createDocumentFragment(); text = String(text || "");
+    if (!terms.length) { frag.appendChild(document.createTextNode(text)); return frag; }
+    var parts = text.split(new RegExp("(" + terms.map(escRe).join("|") + ")", "gi"));
+    parts.forEach(function (p, i) { if (i % 2 === 1) frag.appendChild(el("mark", null, p)); else if (p) frag.appendChild(document.createTextNode(p)); });
+    return frag;
+  }
+  function searchRows(rows, query) {
+    var terms = query.toLowerCase().split(/\s+/).filter(Boolean), out = [];
+    if (!terms.length) return { terms: terms, hits: out };
+    rows.forEach(function (r, idx) {
+      var title = String(r[2] || "").toLowerCase(), rest = (String(r[3] || "") + " " + String(r[4] || "") + " " + String(r[1] || "")).toLowerCase(), score = 0, ok = true;
+      for (var i = 0; i < terms.length; i++) {
+        var inT = title.indexOf(terms[i]) >= 0, inR = rest.indexOf(terms[i]) >= 0;
+        if (!inT && !inR) { ok = false; break; }
+        score += (inT ? 3 : 0) + (inR ? 1 : 0);
+      }
+      if (ok) out.push({ r: r, score: score, idx: idx });
+    });
+    out.sort(function (a, b) { return b.score - a.score || a.idx - b.idx; });   // 점수 높은 순, 같으면 최신 순(색인이 최신순)
+    return { terms: terms, hits: out };
+  }
+  function renderResults(append) {
+    var ul = $("searchResults"); if (!append) { ul.textContent = ""; sstate.shown = 0; }
+    var end = Math.min(sstate.hits.length, sstate.shown + SEARCH_PAGE);
+    for (var i = sstate.shown; i < end; i++) {
+      var r = sstate.hits[i].r, li = el("li"), meta = el("div", "meta");
+      li.style.setProperty("--c", colorOf(r[1]));
+      var chip = el("span", "chip", r[1]); chip.style.setProperty("--c", colorOf(r[1]));
+      meta.appendChild(el("span", null, /^\d{4}-\d{2}-\d{2}$/.test(r[0]) ? longDate(r[0]) : r[0])); meta.appendChild(chip);
+      if (r[4]) meta.appendChild(el("span", null, r[4]));
+      li.appendChild(meta);
+      var a = el("a", "t"); a.appendChild(highlight(r[2], sstate.terms)); a.href = safeUrl(r[5]); a.target = "_blank"; a.rel = "noopener noreferrer"; li.appendChild(a);
+      if (r[3]) { var p = el("p"); p.appendChild(highlight(r[3], sstate.terms)); li.appendChild(p); }
+      var go1 = el("button", "go", "그날 브리핑 보기 →"); go1.type = "button";
+      (function (d) { go1.addEventListener("click", function () { sdlg.close(); go(d); }); })(r[0]);
+      li.appendChild(go1); ul.appendChild(li);
+    }
+    sstate.shown = end; $("searchMore").hidden = end >= sstate.hits.length;
+  }
+  function runSearch() {
+    var q = $("searchInput").value.trim(), st = $("searchStatus");
+    if (!sstate.rows) { st.textContent = sstate.loading ? "색인을 불러오는 중…" : ""; return; }
+    if (!q) { st.textContent = "보관된 기사 " + sstate.rows.length + "건에서 찾습니다."; $("searchResults").textContent = ""; $("searchMore").hidden = true; return; }
+    var res = searchRows(sstate.rows, q); sstate.hits = res.hits; sstate.terms = res.terms;
+    st.textContent = res.hits.length ? "검색 결과 " + res.hits.length + "건" + (res.hits.length > SEARCH_PAGE ? " (위에서부터 " + SEARCH_PAGE + "건씩 표시)" : "") : "검색 결과가 없습니다. 다른 단어로 찾아보세요.";
+    renderResults(false);
+  }
+  function openSearch() {
+    if (sdlg.showModal) { if (!sdlg.open) sdlg.showModal(); } else sdlg.setAttribute("open", "");
+    $("searchInput").focus(); $("searchInput").select();
+    if (!sstate.rows && !sstate.loading) {
+      sstate.loading = true; runSearch();
+      fetch("data/search.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+        .then(function (rows) { sstate.rows = rows; sstate.loading = false; runSearch(); })
+        .catch(function (e) { sstate.loading = false; $("searchStatus").textContent = "검색 색인을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요. (" + e.message + ")"; });
+    } else runSearch();
+  }
+  $("searchBtn").addEventListener("click", openSearch);
+  $("searchInput").addEventListener("input", function () { clearTimeout(sstate.timer); sstate.timer = setTimeout(runSearch, 120); });
+  $("searchMore").addEventListener("click", function () { renderResults(true); });
+  sdlg.addEventListener("click", function (e) { if (e.target === sdlg) sdlg.close(); });
+  document.addEventListener("keydown", function (e) {
+    var t = e.target && e.target.tagName;
+    if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey && t !== "INPUT" && t !== "TEXTAREA") { e.preventDefault(); openSearch(); }
+  });
+
   /* ---------- 시작 ---------- */
   fetch("data/index.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (list) {

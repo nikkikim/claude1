@@ -14,6 +14,7 @@
   <button id="menuBtn" class="icon-btn only-mobile" aria-label="달력 열기" aria-expanded="false">📅</button>
   <a class="brand" href="#" id="brand"><span class="brand-ico">📰</span><span class="brand-txt">Daily News Digest</span></a>
   <div class="top-actions">
+    <button id="searchBtn" class="icon-btn" aria-label="기사 검색" title="기사 검색 (단축키: /)">🔍</button>
     <button id="themeBtn" class="icon-btn" aria-label="밝게/어둡게 전환" title="밝게/어둡게">🌓</button>
     <button id="mailBtn" class="primary-btn">✉ <span>이메일 보내기</span></button>
   </div>
@@ -44,6 +45,16 @@
     <noscript><p>이 페이지는 JavaScript가 필요합니다.</p></noscript>
   </main>
 </div>
+
+<dialog id="searchDialog" class="dialog wide">
+  <form method="dialog" class="dialog-close"><button aria-label="닫기" class="icon-btn">✕</button></form>
+  <h2>🔍 지난 기사 검색</h2>
+  <p class="muted small">보관된 모든 브리핑의 제목·요약·출처에서 찾습니다. 단어를 띄어 쓰면 모두 들어간 기사만 나옵니다.</p>
+  <input id="searchInput" class="search-input" type="search" autocomplete="off" placeholder="예: AI 컨닝, 비트코인, 전시" aria-label="검색어">
+  <p id="searchStatus" class="muted small" role="status"></p>
+  <ul id="searchResults" class="results"></ul>
+  <div class="row"><button id="searchMore" class="ghost-btn" hidden>더 보기</button></div>
+</dialog>
 
 <dialog id="mailDialog" class="dialog">
   <form method="dialog" class="dialog-close"><button aria-label="닫기" class="icon-btn">✕</button></form>

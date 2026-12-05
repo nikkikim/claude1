@@ -2076,3 +2076,25 @@ def test_core_category_missing_from_ai_answer_marks_digest_partial_so_retry_happ
     SKIP[0] = "스포츠"
     out2 = nd.summarize(arts, "openrouter")
     assert any(s["topic"] == "스포츠" and s.get("backfilled") for s in out2["sections"]) and not out2.get("partial")   # 사소한 카테고리는 제외
+
+
+# ---------- 2026-12-05: 사이트 검색 ----------
+
+def test_site_builds_search_index_and_search_ui(tmp_path):
+    import json as _json
+    import build_site
+    arc = tmp_path / "archive"
+    arc.mkdir()
+    for day, title in (("2026-12-04", "수능 AI 컨닝 적발"), ("2026-12-05", "비트코인 급락")):
+        (arc / f"{day}.json").write_text(_json.dumps({"headline": "h", "sections": [
+            {"topic": "AI", "items": [{"title": title, "summary": "요약 <b>", "source": "A, B", "link": "https://ex.com/" + day}]}]},
+            ensure_ascii=False), encoding="utf-8")
+    out = tmp_path / "_site"
+    assert build_site.build(arc, out) == 2
+    rows = _json.loads((out / "data" / "search.json").read_text(encoding="utf-8"))
+    assert rows[0] == ["2026-12-05", "AI", "비트코인 급락", "요약 <b>", "A, B", "https://ex.com/2026-12-05"]    # 최신순
+    assert len(rows) == 2 and rows[1][2] == "수능 AI 컨닝 적발"
+    html_ = (out / "index.html").read_text(encoding="utf-8")
+    js = (out / "app.js").read_text(encoding="utf-8")
+    assert 'id="searchBtn"' in html_ and 'id="searchDialog"' in html_ and 'id="searchInput"' in html_
+    assert "data/search.json" in js and "innerHTML" not in js                    # 기사 글이 HTML로 해석되지 않음(textContent·mark 요소만 사용)

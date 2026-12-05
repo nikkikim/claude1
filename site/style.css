@@ -129,6 +129,21 @@ button{font:inherit;color:inherit;cursor:pointer}
 .token input{flex:1;min-width:180px;height:36px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:var(--panel);color:var(--text);font:inherit}
 code{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:0 5px;font-size:.9em}
 
+/* 검색 */
+.dialog.wide{width:min(760px,calc(100vw - 24px))}
+.search-input{width:100%;height:44px;border:1px solid var(--line);border-radius:12px;padding:0 14px;background:var(--panel2);color:var(--text);font:inherit;font-size:16px}
+.results{list-style:none;margin:6px 0 10px;padding:0;max-height:55vh;overflow:auto;display:flex;flex-direction:column;gap:8px}
+.results li{border:1px solid var(--line);border-left:4px solid var(--c,#667);border-radius:10px;padding:10px 12px;background:var(--panel2)}
+.results .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin-bottom:3px}
+.results .meta .chip{padding:1px 8px;font-size:11.5px}
+.results a.t{font-weight:800;line-height:1.45;color:var(--text);text-decoration:none;word-break:keep-all}
+.results a.t:hover{text-decoration:underline;color:var(--accent)}
+.results p{margin:4px 0 6px;font-size:14px}
+.results .go{border:0;background:transparent;color:var(--accent);font-weight:700;padding:0;font-size:13px}
+mark{background:#ffe066;color:#222;border-radius:3px;padding:0 1px}
+:root[data-theme="dark"] mark{background:#8a6d00;color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) mark{background:#8a6d00;color:#fff}}
+
 /* 모바일 */
 @media (max-width:880px){
   .only-mobile{display:inline-flex;align-items:center;justify-content:center}
