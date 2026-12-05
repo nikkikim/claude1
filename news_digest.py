@@ -1179,6 +1179,96 @@ def refine_overviews(digest: dict, articles: list[Article], provider: str) -> di
     return {**digest, "sections": sections}
 
 
+WEEKLY_PROMPT = """당신은 한 사람의 독자를 위한 개인 뉴스 에디터입니다. 아래는 지난 7일간 보낸 일일 브리핑의 카테고리별 '오늘의 핵심'입니다
+(각 줄: - 날짜: 그날의 핵심). 카테고리마다 **이번 한 주의 큰 흐름**을 2문장 이내(150자 안팎)로 정리하세요.
+- 아래 글에 있는 사실만 쓰세요. 새로운 사실·숫자·원인·전망을 덧붙이지 마세요.
+- 날짜별 내용을 나열하지 말고, 주 초와 주 후반의 '변화'나 이어지는 흐름이 보이면 짚어 주세요.
+- 한국어로만 쓰세요(한자·일본어 금지). 입력된 카테고리 이름을 그대로 쓰세요.
+- headline에는 이번 주 전체를 한 줄(40자 안팎)로 쓰세요.
+- 반드시 아래 JSON만 출력하세요 (설명, 코드펜스 없이):
+{"headline": "이번 주 한 줄", "weekly": {"카테고리 이름": "이번 주 흐름 1~2문장"}}"""
+WEEKLY_MIN_TOPICS = 5   # 이 수보다 적은 카테고리만 쓸 만하면 이번 주 요약은 싣지 않는다
+_LEGACY_TOPIC = {"코인": "코인·금·환율"}
+
+
+def week_inputs(archive_dir: str, today: date, digest: dict) -> dict[str, list[tuple[str, str]]]:
+    """카테고리 → [(날짜 표시, 그날의 핵심)] : 지난 6일 보관본 + 오늘 브리핑. AI가 빠뜨려 헤드라인으로 채운 칸은 제외한다."""
+    out: dict[str, list[tuple[str, str]]] = {}
+
+    def add(day: date, sections) -> None:
+        label = f"{day.month}/{day.day}({'월화수목금토일'[day.weekday()]})"
+        for sec in sections or []:
+            ov = str(sec.get("overview") or "").strip()
+            if not ov or sec.get("backfilled"):
+                continue
+            topic = _LEGACY_TOPIC.get(sec.get("topic", ""), sec.get("topic", ""))
+            out.setdefault(topic, []).append((label, ov[:500]))
+
+    for back in range(6, 0, -1):
+        day = today - timedelta(days=back)
+        path = Path(archive_dir) / f"{day:%Y-%m-%d}.json"
+        try:
+            add(day, json.loads(path.read_text(encoding="utf-8")).get("sections"))
+        except (OSError, ValueError, AttributeError):
+            continue
+    add(today, digest.get("sections"))
+    return out
+
+
+def summarize_week(archive_dir: str, today: date, digest: dict, provider: str) -> dict | None:
+    """일요일 편지용 '이번 주 흐름'. 한 주의 일일 핵심 요약을 AI가 한 번 더 묶어 카테고리별 1~2문장으로 쓴다.
+    실패·근거 없는 내용이면 None(편지는 그대로 나간다)."""
+    data = week_inputs(archive_dir, today, digest)
+    topics = [t for t in CATEGORIES if len(data.get(t, [])) >= 2]
+    if len(topics) < WEEKLY_MIN_TOPICS or time.monotonic() - _RUN_START > REFINE_DEADLINE:
+        return None
+    user = "\n\n".join(f"## {t}\n" + "\n".join(f"- {d}: {o}" for d, o in data[t]) for t in topics)
+
+    def check(text: str) -> dict:
+        obj = parse_json(text)
+        wk = obj.get("weekly")
+        if not isinstance(wk, dict):
+            raise ValueError("weekly 없음")
+        good = {}
+        for t in topics:
+            v = wk.get(t)
+            if isinstance(v, str) and 20 <= len(v.strip()) <= 320:
+                v = v.strip()
+                evidence = " ".join(o for _, o in data[t])
+                if not _garbled(v) and not _unsupported_numbers(v, evidence):
+                    good[t] = v
+        if len(good) < WEEKLY_MIN_TOPICS:
+            raise ValueError(f"쓸 만한 주간 요약이 적습니다({len(good)}개)")
+        head = str(obj.get("headline") or "").strip()
+        return {"headline": head if 5 <= len(head) <= 100 and not _garbled(head) else "", "good": good}
+
+    global LAST_MODEL_USED
+    keep_model = LAST_MODEL_USED
+    try:
+        if provider == "openrouter":
+            text = _call_openrouter(WEEKLY_PROMPT, user, check, budget=REFINE_BUDGET_SECONDS, request_seconds=REFINE_REQUEST_SECONDS)
+        else:
+            text = {"anthropic": _call_anthropic, "gemini": _call_gemini}[provider](WEEKLY_PROMPT, user)
+        res = check(text)
+    except Exception as err:  # noqa: BLE001 - 주간 요약 실패는 치명적이지 않다
+        print(f"[warn] 이번 주 흐름 요약 실패, 이번 편지에는 싣지 않습니다: {err}", file=sys.stderr)
+        return None
+    finally:
+        LAST_MODEL_USED = keep_model
+    first = today - timedelta(days=6)
+    print(f"이번 주 흐름 요약: {len(res['good'])}/{len(topics)}개 카테고리")
+    return {"range": f"{first.month}/{first.day}~{today.month}/{today.day}", "headline": res["headline"],
+            "items": [{"topic": t, "text": res["good"][t]} for t in topics if t in res["good"]]}
+
+
+def _weekly_block(digest: dict) -> dict | None:
+    w = digest.get("weekly")
+    if not isinstance(w, dict) or not isinstance(w.get("items"), list) or not w["items"]:
+        return None
+    return {"range": str(w.get("range", "")), "headline": str(w.get("headline", "")),
+            "items": [(str(i.get("topic", "")), str(i.get("text", ""))) for i in w["items"] if i.get("text")]}
+
+
 BATCHES = (("세계 이슈", "정치·사회", "스포츠"), ("경제·증시", "코인·금·환율", "IT·과학"), ("문화예술", "AI"))
 BATCH_MIN_ARTICLES = 150   # 기사가 이 수 이상이면 요청을 카테고리 묶음별로 쪼개서 동시에 보낸다(무료 모델이 큰 요청 하나에 멈추는 일이 실측으로 잦았음)
 
@@ -1559,6 +1649,14 @@ def render_html(digest: dict, date: datetime) -> str:
         parts.extend(f'<div style="margin:0 0 12px;font-size:14px;line-height:1.6"><div style="font-weight:700;margin-bottom:1px">{e(_cat(t))}</div>{e(o)}</div>'
                      for t, o in overviews)
         parts.append("</div>")
+    wk = _weekly_block(digest)
+    if wk:
+        parts.append('<div style="background:#f6f0ff;color:#222;border-radius:8px;padding:14px 16px 6px;margin:0 0 8px">'
+                     f'<div style="font-weight:700;font-size:15px;margin-bottom:6px">📆 이번 주 흐름 ({e(wk["range"])})</div>'
+                     + (f'<div style="font-size:14px;margin-bottom:10px"><b>{e(wk["headline"])}</b></div>' if wk["headline"] else ""))
+        parts.extend(f'<div style="margin:0 0 12px;font-size:14px;line-height:1.6"><div style="font-weight:700;margin-bottom:1px">{e(_cat(t))}</div>{e(x)}</div>'
+                     for t, x in wk["items"])
+        parts.append("</div>")
     for sec in digest.get("sections", []):
         parts.append(
             f'<h2 style="font-size:16px;border-bottom:2px solid #222;padding-bottom:4px;'
@@ -1612,6 +1710,13 @@ def render_text(digest: dict) -> str:
     if overviews:
         out.append("[카테고리별 오늘의 핵심]")
         out.extend(f"- {t}: {o}" for t, o in overviews)
+        out.append("")
+    wk = _weekly_block(digest)
+    if wk:
+        out.append(f"[이번 주 흐름 ({wk['range']})]")
+        if wk["headline"]:
+            out.append(wk["headline"])
+        out.extend(f"- {t}: {x}" for t, x in wk["items"])
         out.append("")
     for sec in digest.get("sections", []):
         out.append(f"■ {sec.get('topic', '')}")
@@ -1674,6 +1779,10 @@ def render_telegram(digest: dict, date: datetime) -> list[str]:
     if overviews:
         blocks.append("📌 <b>카테고리별 오늘의 핵심</b>\n\n" + "\n\n".join(
             f"<b>{e(_cat(t))}</b>\n{e(o)}" for t, o in overviews))
+    wk = _weekly_block(digest)
+    if wk:
+        blocks.append(f"📆 <b>이번 주 흐름 ({e(wk['range'])})</b>\n" + (f"<b>{e(wk['headline'])}</b>\n\n" if wk["headline"] else "")
+                      + "\n\n".join(f"<b>{e(_cat(t))}</b>\n{e(x)}" for t, x in wk["items"]))
     for sec in digest.get("sections", []):
         blocks.append(f"\n<b>■ {e(_cat(sec.get('topic', '')))}</b>")
         for it in sec.get("items", []):
@@ -1756,12 +1865,22 @@ def render_markdown(digest: dict, date: datetime) -> str:
     if ko:
         out.extend(["## ☀️ 오늘의 한마디", f"> {_md(ko)}  ", f"> _{_md(en)}_", ""])
     overviews = _overviews(digest)
-    if overviews:
-        out.append("## 📌 카테고리별 오늘의 핵심")
-        for i, (t, o) in enumerate(overviews):   # 카테고리 이름을 윗줄에 따로 두고 본문은 아랫줄 → 길어도 구분됨
-            if i:
-                out.extend([BLANK_LINE, ""])     # 카테고리 사이에 눈에 보이는 빈 줄 한 줄
-            out.extend([f"**{_md(_cat(t))}**  ", _md(o), ""])
+    wk = _weekly_block(digest)
+    if overviews or wk:
+        if overviews:
+            out.append("## 📌 카테고리별 오늘의 핵심")
+            for i, (t, o) in enumerate(overviews):   # 카테고리 이름을 윗줄에 따로 두고 본문은 아랫줄 → 길어도 구분됨
+                if i:
+                    out.extend([BLANK_LINE, ""])     # 카테고리 사이에 눈에 보이는 빈 줄 한 줄
+                out.extend([f"**{_md(_cat(t))}**  ", _md(o), ""])
+        if wk:   # 일요일 편지에만: 지난 한 주의 흐름
+            out.extend([f"## 📆 이번 주 흐름 ({wk['range']})", ""])
+            if wk["headline"]:
+                out.extend([f"**{_md(wk['headline'])}**", ""])
+            for i, (t, x) in enumerate(wk["items"]):
+                if i:
+                    out.extend([BLANK_LINE, ""])
+                out.extend([f"**{_md(_cat(t))}**  ", _md(x), ""])
         out.extend(["---", ""])
     for n, sec in enumerate(digest.get("sections", [])):
         if n:
@@ -1981,11 +2100,13 @@ def main(argv: list[str] | None = None) -> int:
         print("기사가 없어 발송하지 않습니다.", file=sys.stderr)
         return 1
 
+    used_provider = ""
     chain = [] if args.no_llm else provider_chain()
     if not chain:
         digest = headlines_only(articles)
     else:
         digest, last_err = None, None
+        used_provider = ""
         for round_no in range(1 + SECOND_PASS_ROUNDS):
             if round_no:  # 무료 모델의 '일시 과부하(503)·상류 제한(429)'은 몇 분 뒤 풀리는 경우가 많아, 같은 실행 안에서 한 번 더 시도
                 print(f"[warn] AI 요약 전부 실패 → {SECOND_PASS_WAIT_SECONDS}초 뒤 한 번 더 시도합니다", file=sys.stderr)
@@ -1993,6 +2114,7 @@ def main(argv: list[str] | None = None) -> int:
             for provider in chain:  # 앞 공급자가 실패하면(한도·키·무료 티어 불가 등) 다음 공급자로
                 try:
                     digest = summarize(articles, provider)
+                    used_provider = provider
                     print(f"AI 요약 완료: {provider}")
                     break
                 except Exception as err:
@@ -2015,6 +2137,13 @@ def main(argv: list[str] | None = None) -> int:
     digest["outlets"] = outlets_by_region(articles)
     now = datetime.now(KST)
     digest["weather"] = fetch_weather()
+    if used_provider and args.archive and now.weekday() == 6 and digest.get("ai") is not False and not digest.get("partial"):
+        try:   # 일요일 편지에는 지난 한 주의 흐름을 한 번 더 묶어서 싣는다(실패해도 편지는 그대로)
+            weekly = summarize_week(args.archive, now.date(), digest, used_provider)
+            if weekly:
+                digest["weekly"] = weekly
+        except Exception as err:  # noqa: BLE001
+            print(f"[warn] 이번 주 흐름을 만들지 못했습니다: {err}", file=sys.stderr)
     try:
         digest["markets"] = fetch_markets()
     except Exception as err:  # noqa: BLE001 - 시세 전체가 실패해도 편지는 그대로 보낸다

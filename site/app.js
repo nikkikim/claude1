@@ -182,6 +182,16 @@
       });
       cp.appendChild(ul); v.appendChild(cp);
     }
+    if (d.weekly && d.weekly.items && d.weekly.items.length) {
+      var wp = el("section", "panel weekly"); wp.appendChild(el("h2", null, "📆 이번 주 흐름" + (d.weekly.range ? " (" + d.weekly.range + ")" : "")));
+      if (d.weekly.headline) wp.appendChild(el("p", "whead", d.weekly.headline));
+      var wl = el("ul");
+      d.weekly.items.forEach(function (w) {
+        var li = el("li"), a = el("span", "chip", w.topic); a.style.setProperty("--c", colorOf(w.topic));
+        li.appendChild(a); li.appendChild(el("p", null, w.text)); wl.appendChild(li);
+      });
+      wp.appendChild(wl); v.appendChild(wp);
+    }
     if (secs.length) {
       var cn = el("nav", "catnav"); cn.setAttribute("aria-label", "카테고리 바로가기");
       secs.forEach(function (s, i) {

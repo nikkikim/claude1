@@ -2206,3 +2206,118 @@ def test_site_has_saved_articles_feature_without_html_injection():
     assert "starButton" in js and "saved_items_v1" in js and "innerHTML" not in js        # 기사 글은 textContent로만
     assert js.count("starButton(") >= 3                                                    # 정의 + 기사 카드 + 검색 결과
     assert ".star" in css and ".star.on" in css
+
+
+# ---------- 2026-12-05: 일요일 '이번 주 흐름' ----------
+
+def _week_archive(tmp_path):
+    arc = tmp_path / "archive"
+    arc.mkdir()
+    topics = ("세계 이슈", "경제·증시", "코인", "문화예술", "AI", "정치·사회")
+    for d in (1, 2, 4, 5):    # 12/3은 빠진 날
+        secs = [{"topic": t, "overview": f"{t} {d}일 핵심 흐름은 2%포인트 변화입니다", "items": []} for t in topics]
+        secs.append({"topic": "스포츠", "overview": "AI 요약에서 빠져 원문 헤드라인으로 보충했습니다.", "backfilled": True, "items": []})
+        (arc / f"2026-12-0{d}.json").write_text(json.dumps({"sections": secs}, ensure_ascii=False), encoding="utf-8")
+    return arc
+
+
+def _week_today():
+    return {"sections": [{"topic": t, "overview": f"{t} 오늘 핵심은 2%포인트 변화입니다", "items": []}
+                         for t in ("세계 이슈", "경제·증시", "코인·금·환율", "문화예술", "AI", "정치·사회")]}
+
+
+def test_week_inputs_merge_legacy_topic_skip_backfilled_and_missing_days(tmp_path):
+    arc = _week_archive(tmp_path)
+    data = nd.week_inputs(str(arc), nd.date(2026, 12, 6), _week_today())
+    assert [d for d, _ in data["세계 이슈"]] == ["12/1(화)", "12/2(수)", "12/4(금)", "12/5(토)", "12/6(일)"]     # 빠진 날 건너뜀, 오늘 포함
+    assert len(data["코인·금·환율"]) == 5 and "코인" not in data                                               # 예전 이름 '코인'을 합침
+    assert "스포츠" not in data                                                                                 # 헤드라인으로 채운 칸은 제외
+
+
+def _weekly_reply(topics, text_for=lambda t: f"{t}은 한 주 동안 2%포인트 변화가 이어졌습니다", head="이번 주는 변화가 컸던 한 주"):
+    return _chat(json.dumps({"headline": head, "weekly": {t: text_for(t) for t in topics}}, ensure_ascii=False))
+
+
+def test_summarize_week_returns_validated_items_and_range(monkeypatch, tmp_path):
+    arc = _week_archive(tmp_path)
+    seen = []
+    cats = ("세계 이슈", "경제·증시", "코인·금·환율", "문화예술", "AI", "정치·사회")
+    _or_fake(monkeypatch, {"m1": _weekly_reply(cats)}, seen)
+    monkeypatch.setenv("OPENROUTER_MODELS", "m1")
+    out = nd.summarize_week(str(arc), nd.date(2026, 12, 6), _week_today(), "openrouter")
+    assert out["range"] == "11/30~12/6" and out["headline"] == "이번 주는 변화가 컸던 한 주"
+    assert [i["topic"] for i in out["items"]] == list(cats)
+    user = seen[0][1]["messages"][1]["content"]
+    assert "## 세계 이슈" in user and "12/1(화)" in user and "12/6(일)" in user                   # 한 주의 날짜별 핵심을 근거로 보냄
+
+
+def test_summarize_week_drops_unsupported_numbers_and_skips_when_too_thin_or_failed(monkeypatch, tmp_path):
+    arc = _week_archive(tmp_path)
+    cats = ("세계 이슈", "경제·증시", "코인·금·환율", "문화예술", "AI", "정치·사회")
+    monkeypatch.setenv("OPENROUTER_MODELS", "m1")
+    bad = lambda t: f"{t}에서 1234억 달러 규모 변화가 있었습니다" if t == "AI" else f"{t}은 한 주 동안 2%포인트 변화가 이어졌습니다"
+    _or_fake(monkeypatch, {"m1": _weekly_reply(cats, bad)})
+    out = nd.summarize_week(str(arc), nd.date(2026, 12, 6), _week_today(), "openrouter")
+    assert out and "AI" not in [i["topic"] for i in out["items"]] and len(out["items"]) == 5                   # 근거 없는 숫자가 든 칸만 뺌
+    _or_fake(monkeypatch, {"m1": _weekly_reply(cats[:3])})
+    assert nd.summarize_week(str(arc), nd.date(2026, 12, 6), _week_today(), "openrouter") is None            # 쓸 만한 칸이 5개 미만이면 싣지 않음
+    _or_fake(monkeypatch, {"m1": RuntimeError("down")})
+    assert nd.summarize_week(str(arc), nd.date(2026, 12, 6), _week_today(), "openrouter") is None            # 실패해도 예외 없이 None
+    assert nd.summarize_week(str(tmp_path / "none"), nd.date(2026, 12, 6), _week_today(), "openrouter") is None   # 지난 보관본이 없으면 생략
+
+
+def test_weekly_block_renders_everywhere_and_only_when_present():
+    wk = {"range": "11/30~12/6", "headline": "변화가 큰 한 주", "items": [{"topic": "세계 이슈", "text": "주 초 긴장이 주 후반 협상으로 이어졌습니다"}]}
+    d = {"headline": "h", "sections": [{"topic": "세계 이슈", "overview": "오늘 핵심입니다", "items": []}], "weekly": wk}
+    day = datetime(2026, 12, 6)
+    for out in (nd.render_markdown(d, day), nd.render_html(d, day), nd.render_text(d), "\n".join(nd.render_telegram(d, day))):
+        assert "이번 주 흐름" in out and "11/30~12/6" in out and "변화가 큰 한 주" in out and "주 초 긴장이" in out
+        assert out.index("오늘의 핵심") < out.index("이번 주 흐름")
+    plain = {**d}
+    plain.pop("weekly")
+    for out in (nd.render_markdown(plain, day), nd.render_html(plain, day), nd.render_text(plain)):
+        assert "이번 주 흐름" not in out
+    assert nd._weekly_block({"weekly": {"items": []}}) is None and nd._weekly_block({"weekly": "x"}) is None
+
+
+def test_main_adds_weekly_only_on_sunday_and_survives_failure(monkeypatch, tmp_path):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(nd, "fetch_articles", lambda cfg: [_art("A", "국내", "세계 이슈")])
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setenv("GITHUB_ACTIONS", "x")
+    monkeypatch.setattr(nd, "send_github_issue", lambda title, body: None)
+    monkeypatch.setenv("GITHUB_TOKEN", "t")
+    monkeypatch.setenv("GITHUB_REPOSITORY", "o/r")
+    good = {"headline": "정상 요약", "model": "m", "sections": [{"topic": "세계 이슈", "overview": "핵심", "items": [
+        {"title": "t", "summary": "s", "source": "A", "link": "https://ex.com/1"}]}]}
+    monkeypatch.setattr(nd, "summarize", lambda articles, provider: json.loads(json.dumps(good)))   # 매번 새 사본(main이 digest에 키를 덧붙이므로)
+    calls = []
+    monkeypatch.setattr(nd, "summarize_week", lambda arc, today, digest, prov: calls.append((arc, today, prov)) or {"range": "r", "headline": "", "items": [{"topic": "세계 이슈", "text": "주간"}]})
+
+    def at(y, m, d):
+        class FixedDT(nd.datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return cls(y, m, d, 8, 0, tzinfo=tz or nd.timezone.utc)
+        monkeypatch.setattr(nd, "datetime", FixedDT)
+
+    at(2026, 12, 6)                                                     # 일요일
+    assert nd.main(["--archive", "arch"]) == 0
+    assert len(calls) == 1 and calls[0][1] == nd.date(2026, 12, 6) and calls[0][2] == "gemini"
+    assert json.loads((tmp_path / "arch" / "2026-12-06.json").read_text(encoding="utf-8"))["weekly"]["items"][0]["text"] == "주간"
+    at(2026, 12, 7)                                                     # 월요일
+    assert nd.main(["--archive", "arch"]) == 0 and len(calls) == 1
+    assert "weekly" not in json.loads((tmp_path / "arch" / "2026-12-07.json").read_text(encoding="utf-8"))
+
+    def boom(*a):
+        raise RuntimeError("weekly broke")
+    monkeypatch.setattr(nd, "summarize_week", boom)
+    at(2026, 12, 13)                                                    # 다음 일요일: 주간 요약이 터져도 편지는 정상 발송
+    assert nd.main(["--archive", "arch"]) == 0
+    assert "weekly" not in json.loads((tmp_path / "arch" / "2026-12-13.json").read_text(encoding="utf-8"))
+
+
+def test_site_renders_weekly_panel():
+    root = Path(__file__).resolve().parent.parent
+    js = (root / "site/app.js").read_text(encoding="utf-8")
+    assert "d.weekly" in js and "이번 주 흐름" in js and "innerHTML" not in js and ".weekly" in (root / "site/style.css").read_text(encoding="utf-8")
