@@ -2360,3 +2360,12 @@ def test_weather_card_gets_dust_row_and_fetch_weather_adds_it(monkeypatch):
     monkeypatch.setattr(nd.urllib.request, "urlopen", fake)
     got = _REAL_WEATHER()
     assert got and all(x.get("dust", {}).get("grade") == "좋음" for x in got)
+
+
+def test_art_opportunities_feeds_and_prompt_for_an_artist_reader():
+    root = Path(__file__).resolve().parent.parent
+    feeds = json.loads((root / "feeds.json").read_text(encoding="utf-8"))["feeds"]
+    opp = [f for f in feeds if f["category"] == "문화예술" and f.get("google_news")]
+    assert len(opp) >= 3 and any(f["region"] == "국내" for f in opp) and any("open+call" in f["url"] or "open%20call" in f["url"] for f in opp)
+    assert all(f.get("max_age_hours", 0) >= 96 for f in opp)                       # 공모 소식은 하루짜리가 아니라 며칠 유효
+    assert "기회 소식" in nd.SYSTEM_PROMPT and "레지던시" in nd.SYSTEM_PROMPT and "마감일" in nd.SYSTEM_PROMPT
