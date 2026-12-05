@@ -1,19 +1,19 @@
 :root{
   --bg:#f4f5f8; --panel:#ffffff; --panel2:#f8f9fb; --text:#1b1e27; --muted:#6a7080; --line:#e3e6ee;
   --accent:#2f5bea; --accent-ink:#ffffff; --accent-soft:#e8eeff; --shadow:0 1px 2px rgba(20,25,40,.06),0 6px 20px rgba(20,25,40,.06);
-  --sky-bg:linear-gradient(135deg,#eaf3ff,#f4f0ff); --quote-bg:linear-gradient(135deg,#fff4e0,#ffe9ef);
+  --mkt-bg:linear-gradient(135deg,#eef8f0,#f1f6ff); --sky-bg:linear-gradient(135deg,#eaf3ff,#f4f0ff); --quote-bg:linear-gradient(135deg,#fff4e0,#ffe9ef);
   --radius:14px;
 }
 :root[data-theme="dark"]{
   --bg:#0f1117; --panel:#171a22; --panel2:#1d212b; --text:#e8eaf0; --muted:#9aa1b2; --line:#2a2f3b;
   --accent:#7c9cff; --accent-ink:#0d1020; --accent-soft:#222a45; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
-  --sky-bg:linear-gradient(135deg,#1a2740,#241f3d); --quote-bg:linear-gradient(135deg,#3a2a18,#3a1f2a);
+  --mkt-bg:linear-gradient(135deg,#17301f,#1a2740); --sky-bg:linear-gradient(135deg,#1a2740,#241f3d); --quote-bg:linear-gradient(135deg,#3a2a18,#3a1f2a);
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     --bg:#0f1117; --panel:#171a22; --panel2:#1d212b; --text:#e8eaf0; --muted:#9aa1b2; --line:#2a2f3b;
     --accent:#7c9cff; --accent-ink:#0d1020; --accent-soft:#222a45; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
-    --sky-bg:linear-gradient(135deg,#1a2740,#241f3d); --quote-bg:linear-gradient(135deg,#3a2a18,#3a1f2a);
+    --mkt-bg:linear-gradient(135deg,#17301f,#1a2740); --sky-bg:linear-gradient(135deg,#1a2740,#241f3d); --quote-bg:linear-gradient(135deg,#3a2a18,#3a1f2a);
   }
 }
 *{box-sizing:border-box}
@@ -91,6 +91,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .wrow{font-size:13.5px;margin:3px 0}
 .wrow b{font-weight:700}
 .wmood.up{color:#e5484d} .wmood.down{color:#3b82f6}
+.markets{background:var(--mkt-bg)}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.mcard{background:color-mix(in srgb,var(--panel) 85%,transparent);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.mname{font-size:13px;color:var(--muted);font-weight:700}
+.mval{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:2px 0;word-break:keep-all}
+.mchg{font-size:13.5px;font-weight:700;color:var(--muted)} .mchg.up{color:#e5484d} .mchg.down{color:#3b82f6}
+.markets>p{margin:10px 0 0}
 .quote{background:var(--quote-bg)}
 .quote .ko{font-size:19px;font-weight:700;line-height:1.55;margin:0 0 6px;word-break:keep-all}
 .quote .en{font-size:15px;color:var(--muted);margin:0;font-style:italic}

@@ -116,6 +116,22 @@
     box.appendChild(g); return box;
   }
 
+  /* ---------- 시장 숫자 ---------- */
+  function renderMarkets(list) {
+    var box = el("section", "panel markets"); box.appendChild(el("h2", null, "📊 오늘의 시장 숫자"));
+    var g = el("div", "mgrid");
+    list.forEach(function (m) {
+      var chg = Number(m.chg), cls = chg > 0 ? "up" : chg < 0 ? "down" : "";
+      var c = el("div", "mcard"); c.appendChild(el("div", "mname", m.name));
+      c.appendChild(el("div", "mval", m.value));
+      c.appendChild(el("div", "mchg " + cls, (chg > 0 ? "▲ +" : chg < 0 ? "▼ −" : "– ") + Math.abs(chg).toFixed(2) + "%"));
+      g.appendChild(c);
+    });
+    box.appendChild(g);
+    box.appendChild(el("p", "muted small", "주식·환율·금은 직전 거래일 종가 기준, 코인은 현재가 기준이며 등락은 직전 종가 대비입니다."));
+    return box;
+  }
+
   /* ---------- 본문 ---------- */
   function colorOf(topic) { return CATS[topic] || "#667085"; }
   function metaLine(d) {
@@ -149,6 +165,7 @@
     v.appendChild(hero);
 
     if (d.weather && d.weather.length) v.appendChild(renderWeather(d.weather));
+    if (d.markets && d.markets.length) v.appendChild(renderMarkets(d.markets));
     if (d.message && d.message.ko) {
       var q = el("section", "panel quote"); q.appendChild(el("h2", null, "☀️ 오늘의 한마디"));
       q.appendChild(el("p", "ko", d.message.ko)); q.appendChild(el("p", "en", d.message.en || "")); v.appendChild(q);

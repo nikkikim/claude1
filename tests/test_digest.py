@@ -10,6 +10,7 @@ import news_digest as nd
 
 _REAL_REFINE = nd.refine_overviews
 _REAL_WEATHER = nd.fetch_weather
+_REAL_MARKETS = nd.fetch_markets
 
 
 @pytest.fixture(autouse=True)
@@ -17,6 +18,7 @@ def _no_refine_by_default(monkeypatch):
     """대부분의 시험은 1차 요약만 본다. 2차(핵심 요약 재작성)는 전용 시험에서 _REAL_REFINE으로 따로 확인."""
     monkeypatch.setattr(nd, "refine_overviews", lambda digest, articles, provider: digest)
     monkeypatch.setattr(nd, "fetch_weather", lambda *a, **k: [])    # 시험 중 실제 날씨 서버에 접속하지 않음
+    monkeypatch.setattr(nd, "fetch_markets", lambda *a, **k: [])    # 시험 중 실제 시세 서버에 접속하지 않음
     monkeypatch.setattr(nd, "SECOND_PASS_WAIT_SECONDS", 0)           # 2차 시도 전 대기를 실제로 하지 않음
 
 
@@ -2098,3 +2100,97 @@ def test_site_builds_search_index_and_search_ui(tmp_path):
     js = (out / "app.js").read_text(encoding="utf-8")
     assert 'id="searchBtn"' in html_ and 'id="searchDialog"' in html_ and 'id="searchInput"' in html_
     assert "data/search.json" in js and "innerHTML" not in js                    # 기사 글이 HTML로 해석되지 않음(textContent·mark 요소만 사용)
+
+
+# ---------- 2026-12-05: 시장 숫자(코스피·나스닥·환율·금·코인) ----------
+
+def _yahoo(closes, price=None, when=None):
+    return {"chart": {"result": [{"meta": {"regularMarketPrice": price, "regularMarketTime": when or int(datetime.now(timezone.utc).timestamp())},
+                                  "indicators": {"quote": [{"close": closes}]}}]}}
+
+
+def test_parse_yahoo_chart_handles_open_bar_closed_bar_stale_and_empty():
+    assert nd.parse_yahoo_chart(_yahoo([100.0, 110.0, None], price=105.0)) == (105.0, 110.0)        # 오늘 봉이 비어 있으면 현재가 vs 마지막 종가
+    assert nd.parse_yahoo_chart(_yahoo([100.0, 110.0, 120.0], price=120.0)) == (120.0, 110.0)       # 오늘 봉이 있으면 마지막 두 종가
+    assert nd.parse_yahoo_chart(_yahoo([None, None], price=1.0)) is None and nd.parse_yahoo_chart({}) is None
+    assert nd.parse_yahoo_chart(_yahoo([120.0], price=120.0)) is None                               # 비교할 직전 종가가 없음
+    old = int(datetime.now(timezone.utc).timestamp()) - 10 * 86400
+    assert nd.parse_yahoo_chart(_yahoo([100.0, 110.0, None], price=105.0, when=old)) is None         # 낡은 시세는 버림
+
+
+def _fake_markets_urlopen(monkeypatch, fail=(), coingecko=True):
+    import io as _io
+
+    def fake(req, timeout=0):
+        url = req.full_url if hasattr(req, "full_url") else req
+        if "coingecko" in url:
+            if not coingecko:
+                raise OSError("down")
+            cid = "bitcoin" if "bitcoin" in url else "ethereum"
+            body = {cid: {"usd": 50000.0, "usd_24h_change": -3.456}}
+        else:
+            sym = urllib_unquote(url.split("/chart/")[1].split("?")[0])
+            if sym in fail:
+                raise OSError("blocked")
+            body = _yahoo([100.0, 110.0, None], price=104.5)
+
+        class R:
+            def __enter__(self): return _io.StringIO(json.dumps(body))
+            def __exit__(self, *a): pass
+        return R()
+    monkeypatch.setattr(nd.urllib.request, "urlopen", fake)
+    monkeypatch.setattr(nd.time, "sleep", lambda s: None)
+
+
+def urllib_unquote(s):
+    import urllib.parse as _p
+    return _p.unquote(s)
+
+
+def test_fetch_markets_collects_values_and_skips_only_failed_items(monkeypatch):
+    _fake_markets_urlopen(monkeypatch, fail=("^IXIC", "GC=F"), coingecko=False)
+    rows = {r["name"]: r for r in _REAL_MARKETS()}
+    assert set(rows) == {"코스피", "S&P 500", "원/달러", "비트코인", "이더리움"}               # 나스닥·금만 빠지고 나머지는 그대로
+    assert rows["코스피"] == {"name": "코스피", "value": "104.50", "chg": -5.0}
+    assert rows["원/달러"]["value"] == "104.5원" and rows["비트코인"]["value"] == "$104"
+    _fake_markets_urlopen(monkeypatch, fail=("BTC-USD",), coingecko=True)
+    btc = {r["name"]: r for r in _REAL_MARKETS()}["비트코인"]
+    assert btc == {"name": "비트코인", "value": "$50,000", "chg": -3.46}                         # 야후가 막히면 코인게코 대체
+
+
+def test_market_numbers_render_in_every_format_between_weather_and_message():
+    d = {"headline": "h", "sections": [], "weather": [nd.parse_weather("서울", SEOUL_RAW)],
+         "message": {"ko": "힘내요", "en": "Go"},
+         "markets": [{"name": "코스피", "value": "5,241.55", "chg": -5.01}, {"name": "금(온스)", "value": "$3,820.1", "chg": 1.3},
+                     {"name": "원/달러", "value": "1,316.4원", "chg": 0}]}
+    day = datetime(2026, 12, 5)
+    rows = nd._market_rows(d)
+    assert [r["icon"] for r in rows] == ["🔻", "🔺", "➖"] and rows[0]["pct"] == "−5.01%" and rows[1]["pct"] == "+1.30%" and rows[2]["pct"] == "0.00%"
+    md, h, tx, tg = nd.render_markdown(d, day), nd.render_html(d, day), nd.render_text(d), "\n".join(nd.render_telegram(d, day))
+    for out in (md, h, tx, tg):
+        assert "오늘의 시장 숫자" in out and "5,241.55" in out and "3,820.1" in out
+        assert out.index("오늘의 날씨") < out.index("오늘의 시장 숫자") < out.index("오늘의 한마디")
+    assert "| 코스피 | **5,241.55** | 🔻 −5.01% |" in md and "<table" in h
+    empty = {"headline": "h", "sections": [], "markets": []}
+    assert nd._market_rows(empty) == [] and "시장 숫자" not in nd.render_markdown(empty, day) and "시장 숫자" not in nd.render_html(empty, day)
+    assert nd._market_rows({"markets": [{"name": "x", "value": "1", "chg": "n/a"}]}) == []             # 깨진 값은 건너뜀
+
+
+def test_main_saves_markets_and_survives_total_failure(monkeypatch, tmp_path):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(nd, "fetch_articles", lambda cfg: [_art("A", "국내", "세계 이슈")])
+    monkeypatch.setenv("LLM_PROVIDER", "none")
+    monkeypatch.setattr(nd, "fetch_markets", lambda *a, **k: [{"name": "코스피", "value": "1", "chg": 1.0}])
+    assert nd.main(["--dry-run"]) == 0 and "오늘의 시장 숫자" in (tmp_path / "digest.html").read_text(encoding="utf-8")
+
+    def boom(*a, **k):
+        raise RuntimeError("all down")
+    monkeypatch.setattr(nd, "fetch_markets", boom)
+    assert nd.main(["--dry-run"]) == 0 and "오늘의 시장 숫자" not in (tmp_path / "digest.html").read_text(encoding="utf-8")
+
+
+def test_site_shows_market_cards():
+    root = Path(__file__).resolve().parent.parent
+    js = (root / "site/app.js").read_text(encoding="utf-8")
+    assert "renderMarkets" in js and "d.markets" in js and "innerHTML" not in js
+    assert ".mgrid" in (root / "site/style.css").read_text(encoding="utf-8")

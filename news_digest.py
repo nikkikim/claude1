@@ -444,6 +444,100 @@ def fetch_weather(cities=WEATHER_CITIES) -> list[dict]:
     return out
 
 
+# ---------- 시장 숫자 (코스피·나스닥·환율·금·코인) ----------
+# (이름, 야후 파이낸스 심볼, 소수 자릿수, 앞 기호, 뒤 단위). 키 없이 쓰는 무료 시세이며 AI를 거치지 않아 숫자가 틀리지 않는다.
+MARKET_SYMBOLS = (("코스피", "^KS11", 2, "", ""), ("나스닥", "^IXIC", 2, "", ""), ("S&P 500", "^GSPC", 2, "", ""),
+                  ("원/달러", "KRW=X", 1, "", "원"), ("금(온스)", "GC=F", 1, "$", ""),
+                  ("비트코인", "BTC-USD", 0, "$", ""), ("이더리움", "ETH-USD", 0, "$", ""))
+MARKET_STALE_DAYS = 6          # 이보다 오래된 시세는 낡은 값이라 표시하지 않음
+MARKET_NOTE = "주식·환율·금은 직전 거래일 종가 기준, 코인은 현재가 기준이며 등락은 직전 종가 대비입니다."
+
+
+def parse_yahoo_chart(data: dict, now: datetime | None = None) -> tuple[float, float] | None:
+    """야후 차트 응답 → (현재값, 직전 종가). 오늘 봉이 아직 비어 있으면 현재가와 마지막 종가를, 있으면 마지막 두 종가를 비교한다.
+    값이 없거나 너무 오래됐으면 None."""
+    try:
+        res = data["chart"]["result"][0]
+        closes = res["indicators"]["quote"][0]["close"]
+        meta = res.get("meta") or {}
+    except (KeyError, IndexError, TypeError):
+        return None
+    seq = [float(c) for c in closes if c is not None]
+    if not seq:
+        return None
+    if closes[-1] is None:
+        price = meta.get("regularMarketPrice")
+        if price is None:
+            return None
+        price, prev = float(price), seq[-1]
+    else:
+        if len(seq) < 2:
+            return None
+        price, prev = seq[-1], seq[-2]
+    when = meta.get("regularMarketTime")
+    now = now or datetime.now(timezone.utc)
+    if isinstance(when, (int, float)) and (now - datetime.fromtimestamp(when, timezone.utc)).days > MARKET_STALE_DAYS:
+        return None
+    if prev == 0:
+        return None
+    return price, prev
+
+
+def _market_row(name: str, price: float, prev: float, digits: int, pre: str, post: str) -> dict:
+    chg = round((price - prev) / prev * 100, 2)
+    return {"name": name, "value": f"{pre}{price:,.{digits}f}{post}", "chg": chg}
+
+
+def _fetch_one_market(item: tuple) -> dict | None:
+    name, sym, digits, pre, post = item
+    url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=7d&interval=1d")
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 news-digest/1.0"})
+            with urllib.request.urlopen(req, timeout=12) as r:
+                got = parse_yahoo_chart(json.load(r))
+            if got:
+                return _market_row(name, got[0], got[1], digits, pre, post)
+            break
+        except Exception as err:  # noqa: BLE001 - 시세 실패는 뉴스 발송을 막지 않는다
+            if attempt == 1:
+                print(f"[warn] 시세({name}) 가져오기 실패: {err}", file=sys.stderr)
+            else:
+                time.sleep(2)
+    if sym in ("BTC-USD", "ETH-USD"):   # 코인은 야후가 막히면 코인게코로 한 번 더
+        try:
+            cid = "bitcoin" if sym == "BTC-USD" else "ethereum"
+            with urllib.request.urlopen(urllib.request.Request(
+                    f"https://api.coingecko.com/api/v3/simple/price?ids={cid}&vs_currencies=usd&include_24hr_change=true",
+                    headers={"User-Agent": "news-digest/1.0"}), timeout=12) as r:
+                d = json.load(r)[cid]
+            price, pct = float(d["usd"]), float(d["usd_24h_change"])
+            return {"name": name, "value": f"{pre}{price:,.{digits}f}{post}", "chg": round(pct, 2)}
+        except Exception as err:  # noqa: BLE001
+            print(f"[warn] 시세({name}) 대체 출처도 실패: {err}", file=sys.stderr)
+    return None
+
+
+def fetch_markets(items=MARKET_SYMBOLS) -> list[dict]:
+    """코스피·나스닥·S&P500·원/달러·금·비트코인·이더리움의 값과 전일 대비 등락(%). 못 가져온 항목만 빠진다."""
+    with ThreadPoolExecutor(max_workers=len(items)) as pool:
+        return [r for r in pool.map(_fetch_one_market, items) if r]
+
+
+def _market_rows(digest: dict) -> list[dict]:
+    """렌더러용: {"name", "value", "chg", "icon"(🔺🔻➖), "pct"("+1.23%")}. 값이 없으면 빈 목록."""
+    rows = []
+    for m in digest.get("markets") or []:
+        try:
+            chg = float(m["chg"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        icon = "🔺" if chg > 0 else ("🔻" if chg < 0 else "➖")
+        pct = f"{chg:+.2f}%".replace("-", "−") if chg else "0.00%"
+        rows.append({"name": str(m.get("name", "")), "value": str(m.get("value", "")), "chg": chg, "icon": icon, "pct": pct})
+    return rows
+
+
 def _sky_icon(sky: str) -> str:
     for pat, icon in (("천둥", "⛈️"), ("눈|싸락", "❄️"), ("비|소나기|이슬비", "🌧️"), ("안개", "🌫️"), ("흐림", "☁️"),
                       ("구름", "⛅"), ("대체로 맑음", "🌤️"), ("맑음", "☀️")):
@@ -1441,6 +1535,17 @@ def render_html(digest: dict, date: datetime) -> str:
                          f'<div style="font-size:16px;margin-bottom:3px"><b>{e(c["city"])}</b>{tag} &nbsp;{e(c["sky"])}</div>'
                          f"{rows}</div>")
         parts.append("</div>")
+    mrows = _market_rows(digest)
+    if mrows:
+        parts.append('<div style="background:#f1f8f3;color:#222;border-radius:8px;padding:12px 16px 10px;margin:0 0 8px">'
+                     '<div style="font-weight:700;font-size:15px;margin-bottom:6px">📊 오늘의 시장 숫자</div>'
+                     '<table style="width:100%;border-collapse:collapse;font-size:14px">')
+        for r in mrows:
+            color = "#e5484d" if r["chg"] > 0 else ("#3b82f6" if r["chg"] < 0 else "#667")
+            parts.append(f'<tr><td style="padding:3px 0">{e(r["name"])}</td>'
+                         f'<td style="padding:3px 0;text-align:right;font-weight:700">{e(r["value"])}</td>'
+                         f'<td style="padding:3px 0 3px 12px;text-align:right;color:{color};white-space:nowrap">{e(r["icon"])} {e(r["pct"])}</td></tr>')
+        parts.append(f'</table><div style="font-size:12px;color:#667;margin-top:6px">{e(MARKET_NOTE)}</div></div>')
     ko, en = _message_line(digest)
     if ko:
         parts.append('<div style="background:#fff8e6;border-radius:8px;padding:12px 16px;margin:0 0 8px">'
@@ -1495,6 +1600,11 @@ def render_text(digest: dict) -> str:
             out.append(f"■ {c['city']}{(' ' + c['tag']) if c['tag'] else ''} — {c['sky']}")
             out.extend(f"   {icon} {text}" for icon, text in c["rows"])
             out.append("")
+    mrows = _market_rows(digest)
+    if mrows:
+        out.append("[오늘의 시장 숫자]")
+        out.extend(f"- {r['name']}: {r['value']} ({r['icon']} {r['pct']})" for r in mrows)
+        out.extend([MARKET_NOTE, ""])
     ko, en = _message_line(digest)
     if ko:
         out.extend(["[오늘의 한마디]", ko, en, ""])
@@ -1553,6 +1663,10 @@ def render_telegram(digest: dict, date: datetime) -> list[str]:
         blocks.append("🌤 <b>오늘의 날씨</b>\n" + "\n\n".join(
             f"<b>{e(c['city'])}</b>{(' ' + e(c['tag'])) if c['tag'] else ''} {e(c['sky'])}\n" + "\n".join(f"{icon} {e(text)}" for icon, text in c["rows"])
             for c in cards))
+    mrows = _market_rows(digest)
+    if mrows:
+        blocks.append("📊 <b>오늘의 시장 숫자</b>\n" + "\n".join(
+            f"{e(r['name'])}  <b>{e(r['value'])}</b>  {e(r['icon'])} {e(r['pct'])}" for r in mrows) + f"\n<i>{e(MARKET_NOTE)}</i>")
     ko, en = _message_line(digest)
     if ko:
         blocks.append(f"☀️ <b>오늘의 한마디</b>\n{e(ko)}\n<i>{e(en)}</i>")
@@ -1633,6 +1747,11 @@ def render_markdown(digest: dict, date: datetime) -> str:
             out.extend([f"### {icon0} {_md(c['city'])}{tag}", "", f"**{_md(sky)}**  "])
             out.extend(f"{icon} {_md(text)}  " for icon, text in c["rows"])
             out.append("")
+    mrows = _market_rows(digest)
+    if mrows:   # 표로 보여 줘 숫자가 줄 맞춰 읽힘
+        out.extend(["## 📊 오늘의 시장 숫자", "", "| 지표 | 값 | 전일 대비 |", "|:--|--:|--:|"])
+        out.extend(f"| {_md(r['name'])} | **{_md(r['value'])}** | {r['icon']} {r['pct']} |" for r in mrows)
+        out.extend(["", f"_{_md(MARKET_NOTE)}_", ""])
     ko, en = _message_line(digest)
     if ko:
         out.extend(["## ☀️ 오늘의 한마디", f"> {_md(ko)}  ", f"> _{_md(en)}_", ""])
@@ -1896,6 +2015,11 @@ def main(argv: list[str] | None = None) -> int:
     digest["outlets"] = outlets_by_region(articles)
     now = datetime.now(KST)
     digest["weather"] = fetch_weather()
+    try:
+        digest["markets"] = fetch_markets()
+    except Exception as err:  # noqa: BLE001 - 시세 전체가 실패해도 편지는 그대로 보낸다
+        print(f"[warn] 시장 숫자를 가져오지 못했습니다: {err}", file=sys.stderr)
+        digest["markets"] = []
     digest["message"] = daily_message(now)
     digest["notices"] = collect_notices(now.date())
     digest["meta"] = {"articles": len(articles), "outlets": sum(len(v) for v in digest["outlets"].values()),
