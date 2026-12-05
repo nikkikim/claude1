@@ -2321,3 +2321,42 @@ def test_site_renders_weekly_panel():
     root = Path(__file__).resolve().parent.parent
     js = (root / "site/app.js").read_text(encoding="utf-8")
     assert "d.weekly" in js and "이번 주 흐름" in js and "innerHTML" not in js and ".weekly" in (root / "site/style.css").read_text(encoding="utf-8")
+
+
+# ---------- 2026-12-05: 미세먼지 ----------
+
+def test_dust_grade_uses_korean_breaks_and_worse_of_two():
+    g = nd.dust_grade_index
+    assert [g(10, 20), g(15, 30)] == [0, 0]                      # 좋음 상한: PM2.5 15, PM10 30
+    assert [g(16, 20), g(10, 31)] == [1, 1]                      # 보통
+    assert [g(36, 20), g(10, 81)] == [2, 2]                      # 나쁨
+    assert [g(76, 20), g(10, 151)] == [3, 3]                     # 매우나쁨
+    assert g(10, 100) == 2 and g(40, 20) == 2                    # 둘 중 더 나쁜 쪽
+
+
+def test_parse_air_takes_local_day_mean_and_grades_by_rounded_values():
+    times = [f"2026-12-05T{h:02d}:00" for h in range(24)] + ["2026-12-06T00:00"]
+    air = {"hourly": {"time": times, "pm2_5": [35.4] * 24 + [999.0], "pm10": [37.0] * 24 + [999.0]}}
+    assert nd.parse_air(air) == {"pm25": 35, "pm10": 37, "grade": "보통"}            # 35.4 → 35 로 보여 주므로 '보통'(다음 날 값은 제외)
+    air["hourly"]["pm2_5"] = [None] * 25
+    assert nd.parse_air(air) is None and nd.parse_air({}) is None and nd.parse_air({"hourly": {"time": []}}) is None
+
+
+def test_weather_card_gets_dust_row_and_fetch_weather_adds_it(monkeypatch):
+    w = {**nd.parse_weather("서울", SEOUL_RAW), "dust": {"pm25": 40, "pm10": 55, "grade": "나쁨"}}
+    rows = nd._weather_cards({"weather": [w]})[0]["rows"]
+    assert ("😷", "미세먼지 나쁨 (PM2.5 40 · PM10 55㎍/㎥)") in rows
+    assert rows.index(("😷", "미세먼지 나쁨 (PM2.5 40 · PM10 55㎍/㎥)")) < len(rows) - 1          # 내일 줄 앞에 위치
+    plain = nd._weather_cards({"weather": [nd.parse_weather("서울", SEOUL_RAW)]})[0]["rows"]
+    assert not any("미세먼지" in t for _, t in plain)                                            # 데이터가 없으면 줄 자체가 없음
+    monkeypatch.setattr(nd, "fetch_air", lambda lat, lon: {"pm25": 10, "pm10": 20, "grade": "좋음"})
+    import io as _io
+
+    def fake(req, timeout=0):
+        class R:
+            def __enter__(self): return _io.StringIO(json.dumps(SEOUL_RAW))
+            def __exit__(self, *a): pass
+        return R()
+    monkeypatch.setattr(nd.urllib.request, "urlopen", fake)
+    got = _REAL_WEATHER()
+    assert got and all(x.get("dust", {}).get("grade") == "좋음" for x in got)

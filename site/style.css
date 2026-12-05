@@ -91,6 +91,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .wrow{font-size:13.5px;margin:3px 0}
 .wrow b{font-weight:700}
 .wmood.up{color:#e5484d} .wmood.down{color:#3b82f6}
+.wrow.dust.bad{color:#e5484d;font-weight:700}
 .markets{background:var(--mkt-bg)}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
 .mcard{background:color-mix(in srgb,var(--panel) 85%,transparent);border:1px solid var(--line);border-radius:12px;padding:10px 12px}

@@ -421,6 +421,51 @@ def parse_weather(city: str, data: dict) -> dict | None:
     return out
 
 
+# 미세먼지 등급(한국 환경부 기준, ㎍/㎥). 하루 평균 PM2.5·PM10 중 더 나쁜 쪽으로 등급을 정한다.
+DUST_NAMES = ("좋음", "보통", "나쁨", "매우나쁨")
+DUST_ICONS = ("😊", "🙂", "😷", "🚨")
+PM25_BREAKS, PM10_BREAKS = (15, 35, 75), (30, 80, 150)
+
+
+def dust_grade_index(pm25: float, pm10: float) -> int:
+    def idx(v: float, breaks: tuple) -> int:
+        return sum(1 for b in breaks if v > b)
+    return max(idx(pm25, PM25_BREAKS), idx(pm10, PM10_BREAKS))
+
+
+def parse_air(data: dict) -> dict | None:
+    """Open-Meteo 대기질 응답(시간별 pm2_5·pm10) → 그 지역 '오늘' 하루 평균과 등급. 값이 없으면 None."""
+    try:
+        h = data["hourly"]
+        times, pm25, pm10 = h["time"], h["pm2_5"], h["pm10"]
+    except (KeyError, TypeError):
+        return None
+    if not times:
+        return None
+    day = str(times[0])[:10]
+    a = [float(v) for t, v in zip(times, pm25) if str(t)[:10] == day and v is not None]
+    b = [float(v) for t, v in zip(times, pm10) if str(t)[:10] == day and v is not None]
+    if not a or not b:
+        return None
+    m25, m10 = round(sum(a) / len(a)), round(sum(b) / len(b))   # 화면에 보이는 반올림 값으로 등급을 정해 숫자와 등급이 어긋나지 않게 함
+    return {"pm25": m25, "pm10": m10, "grade": DUST_NAMES[dust_grade_index(m25, m10)]}
+
+
+def fetch_air(lat: float, lon: float) -> dict | None:
+    url = ("https://air-quality-api.open-meteo.com/v1/air-quality?" + urllib.parse.urlencode({
+        "latitude": lat, "longitude": lon, "timezone": "auto", "forecast_days": 1, "hourly": "pm10,pm2_5"}))
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "news-digest/1.0"}), timeout=15) as r:
+                return parse_air(json.load(r))
+        except Exception as err:  # noqa: BLE001 - 미세먼지 실패는 날씨 카드에서 그 줄만 빠진다
+            if attempt == 1:
+                print(f"[warn] 미세먼지 가져오기 실패: {err}", file=sys.stderr)
+            else:
+                time.sleep(2)
+    return None
+
+
 def fetch_weather(cities=WEATHER_CITIES) -> list[dict]:
     """서울·대구·LA 날씨(Open-Meteo, 키 불필요·무료). 도시별로 실패하면 그 도시만 빠지고 전체는 계속된다."""
     out = []
@@ -434,6 +479,9 @@ def fetch_weather(cities=WEATHER_CITIES) -> list[dict]:
                 with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "news-digest/1.0"}), timeout=15) as r:
                     info = parse_weather(name, json.load(r))
                 if info:
+                    air = fetch_air(lat, lon)
+                    if air:
+                        info["dust"] = air
                     out.append(info)
                 break
             except Exception as err:  # noqa: BLE001 - 날씨 실패는 뉴스 발송을 막지 않는다
@@ -560,6 +608,10 @@ def _weather_cards(digest: dict) -> list[dict]:
         rows = [("🌡️", f"최저 {w['lo']} / 최고 {w['hi']}"),
                 (mood_icon, f"{mood} ({w['diff']})"),
                 (precip_icon, precip)]
+        dust = w.get("dust")
+        if isinstance(dust, dict) and dust.get("grade") in DUST_NAMES:
+            rows.append((DUST_ICONS[DUST_NAMES.index(dust["grade"])],
+                         f"미세먼지 {dust['grade']} (PM2.5 {dust.get('pm25')} · PM10 {dust.get('pm10')}㎍/㎥)"))
         if w.get("tomorrow"):
             rows.append(("📅", f"내일 {w['tomorrow']}"))
         cards.append({"city": w["city"], "tag": tag, "sky": f"{_sky_icon(w['sky'])} {w['sky']}", "rows": rows})

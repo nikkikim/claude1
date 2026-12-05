@@ -110,6 +110,11 @@
       var r1 = el("div", "wrow"); r1.appendChild(el("b", null, "최저 " + w.lo + " / 최고 " + w.hi)); c.appendChild(r1);
       var r2 = el("div", "wrow wmood " + (/따뜻/.test(w.mood) ? "up" : /쌀쌀/.test(w.mood) ? "down" : ""), w.mood + " (" + w.diff + ")"); c.appendChild(r2);
       c.appendChild(el("div", "wrow", w.precip));
+      if (w.dust && w.dust.grade) {
+        var di = { "좋음": "😊", "보통": "🙂", "나쁨": "😷", "매우나쁨": "🚨" }[w.dust.grade] || "";
+        c.appendChild(el("div", "wrow dust " + (w.dust.grade === "나쁨" || w.dust.grade === "매우나쁨" ? "bad" : ""),
+          di + " 미세먼지 " + w.dust.grade + " (PM2.5 " + w.dust.pm25 + " · PM10 " + w.dust.pm10 + "㎍/㎥)"));
+      }
       if (w.tomorrow) c.appendChild(el("div", "wrow muted", "내일 " + w.tomorrow));
       g.appendChild(c);
     });
