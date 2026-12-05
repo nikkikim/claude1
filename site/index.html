@@ -14,6 +14,7 @@
   <button id="menuBtn" class="icon-btn only-mobile" aria-label="달력 열기" aria-expanded="false">📅</button>
   <a class="brand" href="#" id="brand"><span class="brand-ico">📰</span><span class="brand-txt">Daily News Digest</span></a>
   <div class="top-actions">
+    <button id="savedBtn" class="icon-btn" aria-label="저장한 기사" title="저장한 기사">★<span id="savedCount" class="count"></span></button>
     <button id="searchBtn" class="icon-btn" aria-label="기사 검색" title="기사 검색 (단축키: /)">🔍</button>
     <button id="themeBtn" class="icon-btn" aria-label="밝게/어둡게 전환" title="밝게/어둡게">🌓</button>
     <button id="mailBtn" class="primary-btn">✉ <span>이메일 보내기</span></button>
@@ -54,6 +55,18 @@
   <p id="searchStatus" class="muted small" role="status"></p>
   <ul id="searchResults" class="results"></ul>
   <div class="row"><button id="searchMore" class="ghost-btn" hidden>더 보기</button></div>
+</dialog>
+
+<dialog id="savedDialog" class="dialog wide">
+  <form method="dialog" class="dialog-close"><button aria-label="닫기" class="icon-btn">✕</button></form>
+  <h2>★ 저장한 기사</h2>
+  <p class="muted small">기사 오른쪽 위의 ☆를 누르면 여기에 모입니다. <b>이 브라우저에만</b> 저장되므로, 브라우저 데이터를 지우면 사라집니다. 오래 보관하려면 "목록 복사"로 메모 앱에 붙여 두세요.</p>
+  <p id="savedStatus" class="muted small" role="status"></p>
+  <ul id="savedList" class="results"></ul>
+  <div class="row">
+    <button id="savedCopy" class="ghost-btn">목록 복사</button>
+    <button id="savedClear" class="ghost-btn">모두 지우기</button>
+  </div>
 </dialog>
 
 <dialog id="mailDialog" class="dialog">

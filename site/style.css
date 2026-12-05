@@ -151,6 +151,18 @@ mark{background:#ffe066;color:#222;border-radius:3px;padding:0 1px}
 :root[data-theme="dark"] mark{background:#8a6d00;color:#fff}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) mark{background:#8a6d00;color:#fff}}
 
+/* 저장(★) */
+.icon-btn .count{font-size:12px;font-weight:800;margin-left:4px;color:var(--accent)} .icon-btn .count:empty{display:none}
+.item{position:relative}
+.item a.t{padding-right:34px}
+.star{position:absolute;right:8px;top:8px;border:0;background:transparent;font-size:22px;line-height:1;padding:4px 6px;color:var(--muted);border-radius:8px}
+.star:hover{background:var(--panel2);color:#e8a400} .star.on{color:#e8a400}
+.results li{position:relative}
+.results li .star{top:6px}
+.results li .t{padding-right:30px}
+.results .del{border:0;background:transparent;color:var(--muted);font-weight:700;padding:0 0 0 12px;font-size:13px}
+.results .del:hover{color:#e5484d}
+
 /* 모바일 */
 @media (max-width:880px){
   .only-mobile{display:inline-flex;align-items:center;justify-content:center}

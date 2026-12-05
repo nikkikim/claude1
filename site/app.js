@@ -198,6 +198,7 @@
         var card = el("article", "item"), a = el("a", "t", it.title || "");
         a.href = safeUrl(it.link); a.target = "_blank"; a.rel = "noopener noreferrer";
         card.appendChild(a);
+        if (it.link) card.appendChild(starButton({ l: it.link, t: it.title || "", s: it.summary || "", so: it.source || "", tp: s.topic, d: date }));
         if (it.summary) card.appendChild(el("p", null, it.summary));
         var src = el("div", "src");
         String(it.source || "").split(",").forEach(function (x) { x = x.trim(); if (x) src.appendChild(el("span", null, x)); });
@@ -215,6 +216,7 @@
       foot.appendChild(det);
     }
     v.appendChild(foot);
+    refreshStars();
   }
   function jump(i) { var t = $("sec-" + i); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }
 
@@ -329,13 +331,14 @@
       meta.appendChild(el("span", null, /^\d{4}-\d{2}-\d{2}$/.test(r[0]) ? longDate(r[0]) : r[0])); meta.appendChild(chip);
       if (r[4]) meta.appendChild(el("span", null, r[4]));
       li.appendChild(meta);
+      if (r[5]) li.appendChild(starButton({ l: r[5], t: r[2], s: r[3], so: r[4], tp: r[1], d: r[0] }));
       var a = el("a", "t"); a.appendChild(highlight(r[2], sstate.terms)); a.href = safeUrl(r[5]); a.target = "_blank"; a.rel = "noopener noreferrer"; li.appendChild(a);
       if (r[3]) { var p = el("p"); p.appendChild(highlight(r[3], sstate.terms)); li.appendChild(p); }
       var go1 = el("button", "go", "그날 브리핑 보기 →"); go1.type = "button";
       (function (d) { go1.addEventListener("click", function () { sdlg.close(); go(d); }); })(r[0]);
       li.appendChild(go1); ul.appendChild(li);
     }
-    sstate.shown = end; $("searchMore").hidden = end >= sstate.hits.length;
+    sstate.shown = end; $("searchMore").hidden = end >= sstate.hits.length; refreshStars();
   }
   function runSearch() {
     var q = $("searchInput").value.trim(), st = $("searchStatus");
@@ -364,7 +367,66 @@
     if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey && t !== "INPUT" && t !== "TEXTAREA") { e.preventDefault(); openSearch(); }
   });
 
+  /* ---------- 저장한 기사(★) — 이 브라우저(localStorage)에만 저장 ---------- */
+  var SAVED_KEY = "saved_items_v1", sdlg2 = $("savedDialog");
+  function loadSaved() { try { var a = JSON.parse(store("get", SAVED_KEY) || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+  function writeSaved(list) { try { localStorage.setItem(SAVED_KEY, JSON.stringify(list)); return true; } catch (e) { return false; } }
+  function isSaved(link) { return loadSaved().some(function (x) { return x.l === link; }); }
+  function refreshStars() {
+    var set = {}; loadSaved().forEach(function (x) { set[x.l] = 1; });
+    Array.prototype.forEach.call(document.querySelectorAll(".star"), function (b) {
+      var on = !!set[b.getAttribute("data-link")]; b.classList.toggle("on", on); b.textContent = on ? "★" : "☆";
+      b.setAttribute("aria-pressed", on ? "true" : "false"); b.title = on ? "저장 취소" : "저장해 두기";
+    });
+    var n = Object.keys(set).length; $("savedCount").textContent = n ? String(n) : "";
+  }
+  function toggleSaved(item) {
+    var list = loadSaved(), at = -1;
+    list.forEach(function (x, i) { if (x.l === item.l) at = i; });
+    if (at >= 0) list.splice(at, 1); else list.unshift({ l: item.l, t: item.t, s: item.s, so: item.so, tp: item.tp, d: item.d, at: Date.now() });
+    if (!writeSaved(list)) alert("이 브라우저에서는 저장할 수 없습니다(시크릿 모드이거나 저장소가 막혀 있어요).");
+    refreshStars(); if (sdlg2.open) renderSaved();
+  }
+  function starButton(item) {
+    var b = el("button", "star", "☆"); b.type = "button"; b.setAttribute("data-link", item.l); b.setAttribute("aria-pressed", "false"); b.title = "저장해 두기";
+    b.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); toggleSaved(item); });
+    return b;
+  }
+  function savedText(list) {
+    return list.map(function (x) { return "■ " + x.t + "\n" + (x.s ? x.s + "\n" : "") + [x.so, x.tp, x.d].filter(Boolean).join(" · ") + "\n" + x.l; }).join("\n\n");
+  }
+  function renderSaved() {
+    var list = loadSaved(), ul = $("savedList"); ul.textContent = "";
+    $("savedStatus").textContent = list.length ? "저장한 기사 " + list.length + "건 (최근에 저장한 순)" : "아직 저장한 기사가 없습니다. 기사 오른쪽 위의 ☆를 눌러 보세요.";
+    $("savedCopy").disabled = $("savedClear").disabled = !list.length;
+    list.forEach(function (x) {
+      var li = el("li"), meta = el("div", "meta"), chip = el("span", "chip", x.tp || ""); chip.style.setProperty("--c", colorOf(x.tp));
+      li.style.setProperty("--c", colorOf(x.tp));
+      meta.appendChild(el("span", null, /^\d{4}-\d{2}-\d{2}$/.test(x.d) ? longDate(x.d) : (x.d || ""))); if (x.tp) meta.appendChild(chip);
+      if (x.so) meta.appendChild(el("span", null, x.so)); li.appendChild(meta);
+      var a = el("a", "t", x.t || ""); a.href = safeUrl(x.l); a.target = "_blank"; a.rel = "noopener noreferrer"; li.appendChild(a);
+      if (x.s) li.appendChild(el("p", null, x.s));
+      var row = el("div");
+      if (has(x.d)) { var g = el("button", "go", "그날 브리핑 보기 →"); g.type = "button"; g.addEventListener("click", function () { sdlg2.close(); go(x.d); }); row.appendChild(g); }
+      var del = el("button", "del", "삭제"); del.type = "button"; del.addEventListener("click", function () { toggleSaved({ l: x.l }); }); row.appendChild(del);
+      li.appendChild(row); ul.appendChild(li);
+    });
+  }
+  function openSaved() { renderSaved(); if (sdlg2.showModal) { if (!sdlg2.open) sdlg2.showModal(); } else sdlg2.setAttribute("open", ""); }
+  $("savedBtn").addEventListener("click", openSaved);
+  sdlg2.addEventListener("click", function (e) { if (e.target === sdlg2) sdlg2.close(); });
+  $("savedCopy").addEventListener("click", function () {
+    var text = savedText(loadSaved()), st = $("savedStatus");
+    function fallback() { var t = document.createElement("textarea"); t.value = text; document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand("copy"); } catch (e) {} document.body.removeChild(t); st.textContent = ok ? "✅ 목록을 복사했습니다. 메모 앱에 붙여 넣으세요." : "복사하지 못했습니다. 브라우저 권한을 확인해 주세요."; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { st.textContent = "✅ 목록을 복사했습니다. 메모 앱에 붙여 넣으세요."; }, fallback); else fallback();
+  });
+  $("savedClear").addEventListener("click", function () {
+    if (!confirm("저장한 기사를 모두 지울까요? 되돌릴 수 없습니다.")) return;
+    writeSaved([]); refreshStars(); renderSaved();
+  });
+
   /* ---------- 시작 ---------- */
+  refreshStars();
   fetch("data/index.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (list) {
       list.sort(function (a, b) { return a.d < b.d ? 1 : -1; });

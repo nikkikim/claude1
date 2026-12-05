@@ -2194,3 +2194,15 @@ def test_site_shows_market_cards():
     js = (root / "site/app.js").read_text(encoding="utf-8")
     assert "renderMarkets" in js and "d.markets" in js and "innerHTML" not in js
     assert ".mgrid" in (root / "site/style.css").read_text(encoding="utf-8")
+
+
+def test_site_has_saved_articles_feature_without_html_injection():
+    root = Path(__file__).resolve().parent.parent
+    html_ = (root / "site/index.html").read_text(encoding="utf-8")
+    js = (root / "site/app.js").read_text(encoding="utf-8")
+    css = (root / "site/style.css").read_text(encoding="utf-8")
+    for needle in ('id="savedBtn"', 'id="savedDialog"', 'id="savedList"', 'id="savedCopy"', 'id="savedClear"'):
+        assert needle in html_
+    assert "starButton" in js and "saved_items_v1" in js and "innerHTML" not in js        # 기사 글은 textContent로만
+    assert js.count("starButton(") >= 3                                                    # 정의 + 기사 카드 + 검색 결과
+    assert ".star" in css and ".star.on" in css
