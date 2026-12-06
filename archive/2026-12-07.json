@@ -1,0 +1,598 @@
+{
+ "headline": "이스라엘·레바논·가자지구 긴장 고조와 하마스 군사령관 사망, 우크라이나 드론 공습 격화, 척 슈머 미 상원 원내대표 2028년 은퇴 선언, 오현규·조규성 해외파 맹활약",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "overview": "이스라엘이 가자지구 공습으로 하마스 군사령관 나페즈 사비흐를 사살해 전쟁 이후 다섯 번째 지휘관을 제거했습니다. 레바논에서는 친헤즈볼라 시위대와 보안군 충돌이 격화되자 아운 대통령이 확전 자제를 촉구했습니다. 우크라이나는 올해 러시아 군용기 29대를 격추했다고 주장했고, 러시아는 127대 드론으로 야간 공습을 감행해 민간인 사상자가 발생했습니다. 사우디 리야드 파이살리아 타워가 드론 피격을 받았으나 인명피해는 없었고, 북한은 김정은 방중으로 북중관계가 새로운 전략적 단계에 진입했다고 선전했습니다. 미국 의회는 이란전 예산 증액과 방어용 한정 사용 조건을 묶은 패키지딜을 논의 중입니다.",
+   "items": [
+    {
+     "title": "이스라엘, 하마스 군사령관 나페즈 사비흐 가자 공습으로 사살",
+     "summary": "이스라엘군이 가자지구 야간 공습으로 하마스 군사조직 수장 나페즈 사비흐를 제거했다고 발표했으며, 이는 전쟁 발발 이후 다섯 번째 군사령관 사망입니다.",
+     "source": "BBC, Al-Monitor, 연합뉴스",
+     "id": 208,
+     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "레바논 아운 대통령, 친헤즈볼라 시위 격화에 긴장 완화 촉구",
+     "summary": "레바논 대통령이 정부 단속 후 친헤즈볼라 시위대와 보안군 충돌이 수일째 이어지자 추가 확전 자제를 경고했습니다.",
+     "source": "Al-Monitor, 연합뉴스",
+     "id": 81,
+     "link": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-warns-against-escalation-after-pro-hezbollah-protests"
+    },
+    {
+     "title": "우크라이나, 2026년 러시아 군용기 29대 격추 주장",
+     "summary": "젤렌스키 대통령이 올해 러시아 전투기 29대를 격추했다고 밝혔으며, 러시아는 탄도미사일과 글라이드 폭탄 발사용으로 자주 사용해왔다고 설명했습니다.",
+     "source": "Kyiv Independent, 연합뉴스",
+     "id": 118,
+     "link": "https://kyivindependent.com/ukraine-destroyed-29-russian-warplanes-in-2026-zelensky-says/"
+    },
+    {
+     "title": "러시아 드론 127대 우크라이나 전역 야간 공습, 13명 사망 62명 부상",
+     "summary": "러시아가 제트 추진 드론 54대를 포함해 127대 드론으로 우크라이나 전역을 공격해 크리스마스트리 인근 군중 등 민간인 피해가 발생했습니다.",
+     "source": "Kyiv Independent, 연합뉴스",
+     "id": 490,
+     "link": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/"
+    },
+    {
+     "title": "사우디 리야드 파이살리아 타워 드론 피격, 인명피해 없어",
+     "summary": "사우디 수도 리야드의 랜드마크 초고층 빌딩인 파이살리아 타워가 드론 공격을 받아 큰 폭발음이 들렸으나 부상자는 보고되지 않았습니다.",
+     "source": "연합뉴스, Middle East Eye, France 24",
+     "id": 125,
+     "link": "https://www.yna.co.kr/view/AKR20261207001200079"
+    },
+    {
+     "title": "북한 노동신문, 김정은 방중으로 북중관계 '새로운 전략적 단계' 진입 주장",
+     "summary": "북한 매체가 김정은 위원장 중국 방문을 계기로 북중관계가 새로운 수준으로 격상됐다고 선전했습니다.",
+     "source": "연합뉴스",
+     "id": 335,
+     "link": "https://www.yna.co.kr/view/AKR20261206007300504"
+    },
+    {
+     "title": "미 의회, 이란전 예산 증액·공격용 사용 제한 패키지딜 논의",
+     "summary": "연방정부 셧다운 위기 속에서 여야가 이란전쟁 예산 증액과 '방어용' 한정 사용 조건을 묶은 합의를 추진 중입니다.",
+     "source": "연합뉴스",
+     "id": 235,
+     "link": "https://www.yna.co.kr/view/AKR20261207000500071"
+    }
+   ],
+   "max_items": 7
+  },
+  {
+   "topic": "경제·증시",
+   "overview": "미국 나스닥과 뉴욕증권거래소가 23시간 거래 체제를 개시해 글로벌 개인 투자자 접근성을 확대했습니다. GS건설이 서울 중랑구와 영등포구에서 총 1조6208억 원 규모 도시정비사업을 수주했습니다. 개인투자자들은 삼성전자와 하이닉스를 매도하고 레버리지 ETF에 집중 매수했으며, 하이닉스 레버리지에 8조 원이 몰렸습니다. 엔비디아는 주요 고객사 거래가 특수관계자 거래일 수 있어 회계 신뢰성 논란에 휩싸였고, 젠슨 황은 상원 청문회에서 초당적 중국 리스크 압박을 받았습니다. 국내 가계 자산 격차는 상위 10% 순자산이 23억 원으로 4년 새 4억 원 증가해 중산층과 2배로 벌어졌고, 금융자산 10억 원 이상 부자는 54만 명을 돌파해 인구 1%를 처음 넘었습니다.",
+   "items": [
+    {
+     "title": "나스닥·NYSE 23시간 거래 체제 개시",
+     "summary": "미국 나스닥과 뉴욕증권거래소가 23시간 거래를 시작해 글로벌 개인 투자자 접근성을 확대한다.",
+     "source": "매일경제, 블룸버그, NYT",
+     "id": 256,
+     "link": "https://www.mk.co.kr/news/stock/12227299"
+    },
+    {
+     "title": "GS건설, 서울 사가정·여의도 1.6조 원 정비사업 수주",
+     "summary": "GS건설이 중랑구와 영등포구에서 총 1조6208억 원 규모 도시정비사업을 따냈다.",
+     "source": "연합뉴스",
+     "id": 3,
+     "link": "https://www.yna.co.kr/view/AKR20261206028900003"
+    },
+    {
+     "title": "개인투자자, 삼성전자·하이닉스 팔고 레버리지 ETF 집중 매수",
+     "summary": "올해 ETF 순매수 상위 10개 중 절반이 레버리지·인버스 상품이며 하이닉스 레버리지에 8조 원 몰렸다.",
+     "source": "매일경제",
+     "id": 35,
+     "link": "https://www.mk.co.kr/news/stock/12227337"
+    },
+    {
+     "title": "엔비디아 회계 신뢰성 논란…WSJ '엔론 사태' 소환",
+     "summary": "주요 고객사 거래가 특수관계자 거래일 수 있어 재무제표 재작성 가능성이 제기됐다.",
+     "source": "블록미디어",
+     "id": 369,
+     "link": "https://www.blockmedia.co.kr/archives/1175322?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "젠슨 황 상원 청문회, 초당적 중국 리스크 압박",
+     "summary": "공화·민주 양당 의원이 엔비디아의 중국 사업과 기술 유출 우려를 강하게 질타했다.",
+     "source": "블룸버그, 마켓워치",
+     "id": 175,
+     "link": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video"
+    },
+    {
+     "title": "가계 자산 격차 확대…상위 10% 순자산 23억 원, 4년 새 4억 증가",
+     "summary": "상위 10%와 중산층 간 순자산 격차가 2배로 벌어졌으며 금융자산·비거주 부동산 증가가 원인이다.",
+     "source": "경향신문, 한겨레",
+     "id": 45,
+     "link": "https://www.khan.co.kr/article/202612062119005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "국내 금융자산 10억 원 이상 부자 54만 명 돌파, 인구 1% 첫 넘어",
+     "summary": "주식시장 강세로 1년 새 7만 명 늘었으며 부자들은 내년 유망 자산으로 주식을 꼽았다.",
+     "source": "경향신문",
+     "id": 363,
+     "link": "https://www.khan.co.kr/article/202612062058005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "overview": "비트코인이 양자 컴퓨팅 우려 진정과 저가 매수 유입으로 4만6000달러선을 회복했으나 기관 이탈 우려는 잔존합니다. 오픈AI와 앤트로픽은 AI가 암호체계 약점을 발견했으나 즉각적 위협은 아니라며 포스트퀀텀 표준 전환을 촉구했습니다. 9년 묵은 비트코인 3955개가 이동해 약 10배 수익 실현이 추정됩니다. 국제 금값은 미국 고용 쇼크로 장중 3766달러까지 급락했다가 안전자산 수요로 반등했습니다. 원달러 환율은 강달러에도 원화 상대적 강세로 2년여 만에 최저 수준인 1320원대에서 1300원대 진입 여부를 주목받고 있습니다. 미 하원 소위는 AI와 암호학 리스크 대응을 위한 긴급 청문회 개최를 예정하고 있습니다.",
+   "items": [
+    {
+     "title": "비트코인 4만6000달러 회복…양자 패닉셀 진정·저가 매수 유입",
+     "summary": "4만2000달러 아래까지 떨어졌던 비트코인이 4만6800달러선까지 반등했으나 기관 이탈 우려 잔존.",
+     "source": "블록미디어, 코인데스크, 비트코인매거진",
+     "id": 51,
+     "link": "https://www.blockmedia.co.kr/archives/1175345?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "OpenAI·Anthropic 'AI가 암호체계 약점 발견했으나 즉각적 위협 아냐'",
+     "summary": "양사가 미 정부 포스트퀀텀 표준엔 영향 없다며 조기 전환을 촉구, 비트코인 양자 내성 논의 가속.",
+     "source": "더블록, 코인텔레그래프, 디크립트",
+     "id": 67,
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    },
+    {
+     "title": "9년 묵은 비트코인 3955개 이동…10배 수익 실현 추정",
+     "summary": "초기 채굴 지갑 두 곳에서 3955 BTC(약 1.76억 달러)가 일제히 전송돼 장기 보유자 차익 실현 관측.",
+     "source": "블록미디어",
+     "id": 272,
+     "link": "https://www.blockmedia.co.kr/archives/1175326?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "국제 금값, 美 고용 쇼크에 3766달러 급락 후 반등",
+     "summary": "고용 지표 충격으로 장중 급락했으나 안전자산 수요에 하단을 지지받으며 회복세 전환.",
+     "source": "글로벌이코노믹",
+     "id": 184,
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTjNTS1pwX3VkRmowTkh1LTRGS1BBbENReWFhakcwOHJCbUFSaWZuU0g5a294RV93NmI0SUo1dWNlWi1fblBvcXB4OF9kQWNIWk44Qi1DdnZCeEJtQXBqRGJ0dURIZHRkRGh0VVotd090STJGV2NuTzR5YmxqcHBvNnB3?oc=5"
+    },
+    {
+     "title": "원/달러 환율, 강달러 뚫고 2년여 만에 최저…1300원대 눈치게임",
+     "summary": "달러 인덱스 강세에도 원화 상대적 강세로 1320원대에서 1300원대 진입 여부 주목.",
+     "source": "오피니언뉴스, 서울파이낸스, 아시아경제",
+     "id": 70,
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WZEJNWE40cFRoV05iUUhDSDlyX2UyYUU5Y2pLLVJMcEJ5Sl81UXhVNHlFMXh1SlFMX21RRzQ2QXdCdjhvYWptWXB1NEh3SkNPc0xYRXhaY0ZwVGxpcG5FSjZPSGltSXV1ZVdLS3hRRWNldw?oc=5"
+    },
+    {
+     "title": "미 하원 소위, AI·암호학 리스크 긴급 청문회 개최 예정",
+     "summary": "양자컴퓨터·AI 기반 사이버 위협 대응을 위한 국가 핵심 인프라 방어 태세 점검 목적.",
+     "source": "블록미디어",
+     "id": 512,
+     "link": "https://www.blockmedia.co.kr/archives/1175311?utm_source=general&utm_medium=rss"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "overview": "국내에서는 원로배우 이호재가 85세로 별세해 연극계와 방송가 추모 물결이 이어졌고, 티파니 영이 솔로 데뷔 10주년 콘서트를 부득이한 사정으로 취소했습니다. 이승철은 데뷔 40주년 전국투어에서 250개 스피커 입체음향으로 31곡을 열창했고, 영국 조각가 토니 크랙이 타데우스 로팍 서울에서 '형태의 대화'전을 열었습니다. 갤러리 무모와 한국미술신문은 2027년 전시작가 공모를 진행합니다. 해외에서는 미국 미니멀리즘 작곡가 라 몬테 영이 91세로 별세했고, 아트바젤 마이애미비치 2026은 메리디언스 섹션 폐지에도 대형 조각과 사진 작품 부문이 강세를 보였습니다.",
+   "items": [
+    {
+     "title": "원로배우 이호재 별세…연극계·방송가 추모 물결",
+     "summary": "배우 이호재가 5일 향년 85세로 별세했으며, 명동예술극장 공연 전날까지 무대에 섰던 고인의 빈소에 전무송·김태리·박정자·정동환 등 동료·후배 조문과 윤석열 대통령 조화가 이어졌다.",
+     "source": "연합뉴스, 한겨레, 조선일보",
+     "id": 4,
+     "link": "https://www.yna.co.kr/view/AKR20261206021852005"
+    },
+    {
+     "title": "티파니 영, 솔로 데뷔 10주년 서울 콘서트 돌연 취소",
+     "summary": "소녀시대 티파니 영이 3주 앞둔 단독 콘서트 '엣지 오브 캄'을 부득이한 사정으로 취소했으며, 예매 티켓은 7일부터 전액 환불된다.",
+     "source": "연합뉴스, 헤럴드경제",
+     "id": 128,
+     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
+    },
+    {
+     "title": "이승철 데뷔 40주년 전국투어…250개 스피커 입체음향으로 31곡 열창",
+     "summary": "가수 이승철이 데뷔 40주년 공연에서 3시간 동안 31곡을 부르며 관객과 추억을 공유했다.",
+     "source": "경향신문",
+     "id": 44,
+     "link": "https://www.khan.co.kr/article/202612062026015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "영국 조각가 토니 크랙, 타데우스 로팍 서울서 '형태의 대화'전 개최",
+     "summary": "토니 크랙(77)이 서울 용산 타데우스 로팍에서 기자간담회를 열고 신작을 소개하며 서울의 도시적 풍경과 조각의 관계를 논했다.",
+     "source": "경향신문",
+     "id": 161,
+     "link": "https://www.khan.co.kr/article/202612062026005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "갤러리 무모, '2027 갤러리 무모 전시작가공모' 진행…전시 지원",
+     "summary": "갤러리 무모가 2027년 전시작가 공모를 통해 선정된 작가에게 전시 기회를 제공한다.",
+     "source": "한국미술신문",
+     "id": 73,
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hdm5PQnR0VDZmWUJ1bk9laXBoenJiaE5JY3JhTlFJbkpzSjREWFRMMkc4bVVCNkd1VldNUXJzT2huWFRvUzlaSmNpbE5uVm95SUJobA?oc=5"
+    },
+    {
+     "title": "'2027 신진작가 전시공모', 졸업예정자·2년 이내 졸업 작가 대상",
+     "summary": "한국미술신문이 2027년 신진작가 전시공모를 공고하며 졸업예정자 또는 졸업 2년 이내 작가를 대상으로 한다.",
+     "source": "한국미술신문",
+     "id": 188,
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xa0I0VGVnazcxbFdLc1oxSUdDaXJUX1FpdkRzbXU4N2poRzZ3WFdkMGx1VlNfRkxpS3NBWmttQ0ZjQlU3eXl6clZhUHc0VTl5ZGNXWg?oc=5"
+    },
+    {
+     "title": "라 몬테 영(La Monte Young) 별세…미니멀리즘 음악 선구자",
+     "summary": "미국 미니멀리즘 작곡가이자 개념미술가인 라 몬테 영이 91세로 별세했으며, '더 웰-튠드 피아노'와 영구 설치작 '드림 하우스'로 알려졌다.",
+     "source": "The Guardian, NYT",
+     "id": 101,
+     "link": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies"
+    },
+    {
+     "title": "아트바젤 마이애미비치 2026: 메리디언스 섹션 폐지에도 기념비적 조각·사진 부문 강세",
+     "summary": "메리디언스 섹션이 사라졌으나 대형 조각 작품들이 다수 출품됐고, 만 레이·로리 시몬스·피터 베를린 등 사진 작품이 주목받았다.",
+     "source": "ARTnews, Artnet News, The Art Newspaper",
+     "id": 76,
+     "link": "https://www.artnews.com/list/art-news/market/art-basel-miami-beach-2026-monumental-sculpture-meridians-1234809108/"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "overview": "오픈AI와 앤트로픽이 현행 암호체계 취약점을 공동 발견해 미 정부에 공개하고 포스트퀀텀 전환을 촉구했습니다. 알리바바는 20년 된 수학 추측을 반박한 자율 연구 AI '버뮤다스코프'를 공개했습니다. 미스트랄 AI는 밀리미터 단위 정확도로 차량 충돌 궤적을 초단위 예측하는 '크래시 다이내믹스'를 선보였습니다. 유튜브는 완전 AI 생성 음악을 구독수익 배분에서 제외하고 목소리 모방 탐지 도구를 출시했으며, 타이달은 AI 생성 곡 2900만 곡을 삭제하고 신규 업로드를 금지했습니다. 국내에서는 고교·대학·자격시험 AI 부정행위 논란이 지속되고 행안부는 방재 자격시험에 전파탐지기를 도입했습니다. 교육부는 대학생 대상 유료 생성형 AI 서비스 무료 제공을 추진하고, 아마존 AWS 트레이니엄3SR과 에르고 모델은 성능 호평을 받으나 공급 확대가 과제로 남았습니다.",
+   "items": [
+    {
+     "title": "오픈AI·앤트로픽, 현행 암호체계 취약점 공동발표…포스트퀀텀 전환 촉구",
+     "summary": "두 기업 연구진이 미공개 모델 테스트 중 인터넷 보안 기반 암호 수학의 약점을 각각 발견해 미 정부에 즉시 공개했으며, NIST 포스트퀀텀 표준은 영향받지 않는다고 밝혔다.",
+     "source": "OpenAI, Anthropic, TechCrunch AI",
+     "id": 8,
+     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+     "title": "알리바바, 20년 된 수학 추측 반박한 연구 AI '버뮤다스코프' 공개",
+     "summary": "알리바바가 큐원(Qwen) 기반 자율 연구 시스템 버뮤다스코프를 연구자들에게 개방하며 20년 된 수학적 추측에 반례를 제시했다.",
+     "source": "AI타임스",
+     "id": 7,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218150"
+    },
+    {
+     "title": "Introducing Mistral Crash Dynamics.",
+     "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accurac…",
+     "source": "Mistral AI, AI타임스",
+     "id": 13,
+     "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+    },
+    {
+     "title": "유튜브, 완전 AI 생성 음악 구독수익 배분 제외…목소리 모방 탐지 도구도 출시",
+     "summary": "유튜브 프리미엄·뮤직 구독료를 '사람이 만든 음악'에만 분배하고, AI 목소리 모방 콘텐츠를 자동 탐지하는 도구를 도입했다.",
+     "source": "헤럴드경제, The Verge AI, TechCrunch AI",
+     "id": 39,
+     "link": "https://biz.heraldcorp.com/article/10960608"
+    },
+    {
+     "title": "타이달, 2900만 곡 AI 생성 음악 삭제·향후 업로드 금지…아티스트·청취자 보호",
+     "summary": "타이달이 플랫폼 내 AI 생성 곡 2900만 곡을 제거하고 신규 업로드를 차단해 'AI 음악 슬러지'로부터 안식처를 제공하겠다고 밝혔다.",
+     "source": "Wired AI",
+     "id": 17,
+     "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+    },
+    {
+     "title": "국내 고교·대학·자격시험서 AI 부정행위 논란 지속…학교 '허위' 판단에도 경찰 수사 계속",
+     "summary": "충남 고교 내신시험 AI·초소형카메라 부정 인증글에 학교가 '허위'라 밝혔으나 경찰은 게시자 미특정 상태로 수사 지속 중이다.",
+     "source": "오마이뉴스, 조선일보, 한국경제",
+     "id": 49,
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291871"
+    },
+    {
+     "title": "행안부, 방재 자격시험에 AI 안경 부정행위 차단용 전파탐지기 도입",
+     "summary": "행정안전부가 방재 관련 자격시험장에서 AI 안경 등 기기를 이용한 부정행위를 막기 위해 전파탐지기를 배치했다.",
+     "source": "지디넷코리아",
+     "id": 522,
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10RENMdnc5bVROb2o0cU9yR0hZYy1SbjMtcGpqZDFnMHpEWnVoNFNpb0NqYTlIQlNVRmRtcU1HeDdEdkFPWnpFUS1CdDBsQ0FfYm1XeXhn?oc=5"
+    },
+    {
+     "title": "교육부, 대학생 대상 유료 생성형 AI 서비스 무료 제공 추진",
+     "summary": "교육부가 대학생들에게 유료 생성형 AI 서비스 유료 버전을 무료로 이용할 수 있도록 지원하는 사업을 시작한다고 밝혔다.",
+     "source": "Yonhap English",
+     "id": 452,
+     "link": "https://en.yna.co.kr/view/AEN20261206001500315"
+    },
+    {
+     "title": "아마존 AWS 트레이니엄3SR·에르고 모델, 개발자 호평…공급 확대가 관건",
+     "summary": "아마존 고속 추론 칩 트레이니엄3SR과 오픈웨이트 모델 에르고가 성능·비용 효율성에서 긍정 평가를 받으나 반도체 공급 확대와 SW 개선이 과제로 남았다.",
+     "source": "AI타임스",
+     "id": 241,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218155"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "overview": "척 슈머 미국 상원 민주당 원내대표가 2028년 은퇴를 선언해 거의 반세기 의회 경력을 마무리하고 차기 원내대표 및 뉴욕 상원 의석 경쟁이 본격화됐습니다. 한준호 행안부 장관 후보자는 학력·경력 허위 논란과 인종비하 발언으로 야당 사퇴 요구에 직면했습니다. 강금실 국정원장 후보자는 남북 군사대치와 북핵 위협을 이유로 국가보안법 존치 입장을 밝혔습니다. 윤석열 대통령 부부는 청와대 관저 리모델링 완료로 1672일 만에 관저에 복귀했습니다.",
+   "items": [
+    {
+     "title": "척 슈머 미 상원 민주당 원내대표, 2028년 은퇴 선언",
+     "summary": "슈머 의원이 2028년 상원의원 선거에 출마하지 않겠다고 밝혀 거의 반세기 의회 경력을 마무리하며 차기 원내대표 및 뉴욕 상원 의석 경쟁이 본격화됐습니다.",
+     "source": "NYT, Bloomberg, NBC News",
+     "id": 275,
+     "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html"
+    },
+    {
+     "title": "한준호 행안부 장관 후보자, 학력·경력 허위 논란으로 야당 사퇴 요구 직면",
+     "summary": "원광보건대 졸업 누락과 아나운서 시절 인종비하 발언 등이 드러나 국민의힘이 '허언증·인종비하'라며 지명 철회를 요구하고 있습니다.",
+     "source": "연합뉴스, 한겨레, 경향신문",
+     "id": 5,
+     "link": "https://www.yna.co.kr/view/AKR20261206035351001"
+    },
+    {
+     "title": "강금실 국정원장 후보자, \"국가보안법 폐지는 안보 지형상 현명한 선택 아냐\"",
+     "summary": "강 후보자가 인사청문회를 앞두고 남북 군사대치와 북핵 위협을 이유로 국보법 존치 입장을 밝혔습니다.",
+     "source": "연합뉴스, 한겨레, 오마이뉴스",
+     "id": 129,
+     "link": "https://www.yna.co.kr/view/AKR20261206045051001"
+    },
+    {
+     "title": "이재명 대통령 부부, 1672일 만에 청와대 관저 복귀",
+     "summary": "윤석열 정부 출범 후 한남동 관저를 사용해온 대통령 부부가 청와대 관저 리모델링 완료로 입주했습니다.",
+     "source": "연합뉴스, 경향신문, Yonhap English",
+     "id": 338,
+     "link": "https://www.yna.co.kr/view/AKR20261206032451001"
+    }
+   ],
+   "max_items": 4
+  },
+  {
+   "topic": "IT·과학",
+   "overview": "튀르키예 아셀산이 고출력 전자기파로 미사일 없이 드론 51대를 동시 무력화하는 '에즈데르하' 공중 방어막 기술을 시연했습니다. SK하이닉스는 스마트폰 고용량 메모리 수요 감소로 세계 최초 양산한 24GB LPDDR5X 생산을 내년 중단하기로 결정했습니다. 트럼프 미국 대통령이 TSMC 애리조나 5공장 기공식에 직접 참석해 반도체 자국 생산 부활을 과시했습니다.",
+   "items": [
+    {
+     "title": "튀르키예 아셀산, 미사일 없이 드론 51대 동시 무력화 '에즈데르하' 시연",
+     "summary": "고출력 전자기파로 드론 1000대 탐지·51대 무력화하는 공중 방어막 기술 공개.",
+     "source": "전자신문",
+     "id": 50,
+     "link": "https://www.etnews.com/20261204000326"
+    },
+    {
+     "title": "SK하이닉스, 24GB LPDDR5X 내년 생산 중단…D램가 상승 여파",
+     "summary": "스마트폰 고용량 메모리 수요 감소로 세계 최초 양산 품목 생산 접기로 결정.",
+     "source": "전자신문",
+     "id": 271,
+     "link": "https://www.etnews.com/20261206000097"
+    },
+    {
+     "title": "트럼프, TSMC 애리조나 5공장 기공식 참석…'관세 정책 성과' 강조",
+     "summary": "미 대통령이 대만 TSMC 5공장 착공식 직접 참석해 반도체 자국 생산 부활 과시.",
+     "source": "전자신문",
+     "id": 368,
+     "link": "https://www.etnews.com/20261206000096"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "overview": "튀르키예 리그 베식타시 소속 오현규가 후반 교체 출전해 2골 1도움으로 팀의 6-2 대승을 주도했습니다. 덴마크 리그 미트윌란 소속 조규성이 시즌 2호 도움을 기록하며 팀 승리에 기여했습니다.",
+   "items": [
+    {
+     "title": "오현규, 베식타시 후반 교체 출전 2골 1도움으로 6-2 대승 주도",
+     "summary": "튀르키예 리그에서 국가대표 스트라이커 오현규가 후반 투입돼 멀티골과 도움으로 팀 대승을 이끌었습니다.",
+     "source": "연합뉴스",
+     "id": 31,
+     "link": "https://www.yna.co.kr/view/AKR20261207000400007"
+    },
+    {
+     "title": "조규성, 미트윌란 시즌 2호 도움으로 팀 승리 기여",
+     "summary": "덴마크 리그에서 국가대표 공격수 조규성이 도움을 기록하며 팀 승리에 힘을 보탰습니다.",
+     "source": "연합뉴스",
+     "id": 148,
+     "link": "https://www.yna.co.kr/view/AKR20261207000200007"
+    }
+   ],
+   "max_items": 2
+  }
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "이코노미스트",
+   "뉴시스",
+   "한국경제",
+   "매일경제",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Yonhap English",
+   "CBC뉴스",
+   "오피니언뉴스",
+   "한국미술신문",
+   "글로벌이코노믹",
+   "서울파이낸스",
+   "굿모닝베트남미디어",
+   "아시아경제",
+   "경남도민일보",
+   "게임톡",
+   "매일신문",
+   "에너지경제신문",
+   "경기일보",
+   "지디넷코리아"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "Hugging Face",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "One Useful Thing",
+   "EdSurge",
+   "Seoul Economic Daily",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "Mining.com",
+   "The Dark Side Of The Boom",
+   "구글뉴스(artist open call)",
+   "ARTnews",
+   "Artforum",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "The Korea Times",
+   "Forbes",
+   "TradingView",
+   "Livemint",
+   "아시아경제"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "ArtAsiaPacific",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-07",
+   "sky": "비",
+   "now": "10°",
+   "lo": "7°",
+   "hi": "11°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 0°, 최저 −2°",
+   "precip": "비 예보(강수확률 100%, 약 24.7mm)",
+   "tomorrow": "약한 비 6°/7°",
+   "dust": {
+    "pm25": 7,
+    "pm10": 8,
+    "grade": "좋음"
+   }
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-07",
+   "sky": "강한 비",
+   "now": "14°",
+   "lo": "13°",
+   "hi": "15°",
+   "mood": "어제보다 따뜻함",
+   "diff": "최고 +1°, 최저 +3°",
+   "precip": "비 예보(강수확률 100%, 약 36.4mm)",
+   "tomorrow": "약한 비 9°/14°",
+   "dust": {
+    "pm25": 6,
+    "pm10": 8,
+    "grade": "좋음"
+   }
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-06",
+   "sky": "흐림",
+   "now": "12°",
+   "lo": "8°",
+   "hi": "19°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 0°, 최저 0°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "흐림 9°/21°",
+   "dust": {
+    "pm25": 16,
+    "pm10": 16,
+    "grade": "보통"
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,241.55",
+   "chg": -5.01
+  },
+  {
+   "name": "나스닥",
+   "value": "24,186.78",
+   "chg": -2.37
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,297.07",
+   "chg": -1.47
+  },
+  {
+   "name": "원/달러",
+   "value": "1,318.1원",
+   "chg": 0.13
+  },
+  {
+   "name": "금(온스)",
+   "value": "$3,783.3",
+   "chg": 0.33
+  },
+  {
+   "name": "비트코인",
+   "value": "$46,925",
+   "chg": 9.08
+  },
+  {
+   "name": "이더리움",
+   "value": "$1,458",
+   "chg": 9.8
+  }
+ ],
+ "message": {
+  "ko": "완성이 아직 멀어 보여도, 당신의 노력은 반드시 어떤 모습으로든 돌아와요. 오늘도 잘 해낼 거예요.",
+  "en": "Even if finishing seems far away, your effort will return in some form. You'll do great today."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 522,
+  "outlets": 103,
+  "failed_feeds": [
+   "Import AI",
+   "토큰포스트",
+   "Hyperallergic"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-06T16:32:26.378865+00:00"
+}
