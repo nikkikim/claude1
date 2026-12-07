@@ -1,0 +1,595 @@
+{
+ "headline": "美 연방정부 셧다운 시한 임박…이란 예산 이견으로 합의 난항",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "overview": "미국 연방정부 셧다운 시한(11일)이 임박했으나 이란 관련 예산을 둘러싼 이견으로 합의가 불투명하다. 이스라엘에서는 기디 아이젠코트 신정부 신임투표가 일주일 내 실시돼 네타냐후 총리 축출 여부가 갈린다. 영국은 우크라이나에 스톰 섀도 미사일 추가 제공을 확정했고, 호르무즈 해협에서 유조선 피격·기뢰 폭발이 잇따라 중동 긴장이 고조되고 있다. 중국은 천지닝 낙마 후 장궈칭을 상하이 당서기로 임명해 차기 지도부 구도를 재편했다.",
+   "items": [
+    {
+     "title": "美 연방정부 셧다운 시한 임박…이란 예산 이견으로 합의 난항",
+     "summary": "오는 11일(현지시간) 예산안 처리 시한까지 여야 이견이 좁혀지지 않아 셧다운 가능성이 커지고 있다.",
+     "source": "연합뉴스",
+     "id": 1,
+     "link": "https://www.yna.co.kr/view/AKR20261208000800071"
+    },
+    {
+     "title": "이스라엘 아이젠코트 신정부, 일주일 내 의회 신임투표…네타냐후 축출 분수령",
+     "summary": "기디 아이젠코트 총리 지명자가 연립정부 구성 후 7일 내 크네세트 신임투표를 통과해야 정권교체가 확정된다.",
+     "source": "NYT, BBC",
+     "id": 52,
+     "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+    },
+    {
+     "title": "영국, 우크라이나에 스톰 섀도 미사일 추가 제공…젤렌스키 총리·왕세자 면담",
+     "summary": "영국 정부가 장거리 순항미사일 스톰 섀도 추가 지원을 발표했으며 젤렌스키 대통령이 버넘 총리와 웨일스 왕세자를 만났다.",
+     "source": "BBC, The Guardian, CNA",
+     "id": 99,
+     "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "호르무즈 해협서 유조선 피격·기뢰 폭발 잇따라…중동 해상 긴장 고조",
+     "summary": "영국 UKMTO는 미확인 발사체 피격을, 이란 해군은 기뢰 충돌 화재를 각각 발표하며 상선 안전을 위협하고 있다.",
+     "source": "Middle East Eye",
+     "id": 227,
+     "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-hormuz"
+    },
+    {
+     "title": "중국 천지닝 낙마 후 장궈칭 상하이 당서기 임명…차기 지도부 후보로 부상",
+     "summary": "부패 혐의로 낙마한 천지닝 후임에 장궈칭(62)을 임명해 내년 당대회 차기 최고지도부 진입 가능성이 거론된다.",
+     "source": "연합뉴스",
+     "id": 129,
+     "link": "https://www.yna.co.kr/view/AKR20261207159352089"
+    },
+    {
+     "title": "러시아, 지난주 우크라 에너지 시설 150회 공격…광범위 정전 사태",
+     "summary": "우크라이나 에너지부에 따르면 300건 이상 피해로 하르키우·키이우 등 5개 주에서 대규모 정전이 발생했다.",
+     "source": "Kyiv Independent",
+     "id": 121,
+     "link": "https://kyivindependent.com/russia-launched-150-attacks-on-ukraines-energy-infrastructure-last-week-energy-ministry-says/"
+    },
+    {
+     "title": "북한, 주민 스마트폰 앱으로 군함 건조 크라우드펀딩 독려",
+     "summary": "조선중앙TV가 스마트폰 기부 앱을 통해 해군력 증강 자금 모금을 선전하며 주민 동원을 압박하고 있다.",
+     "source": "The Guardian",
+     "id": 218,
+     "link": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "overview": "LG에너지솔루션이 랜섬웨어 추정 사이버공격으로 전 세계 15개 생산라인을 중단했다가 10곳을 재가동했으며, 산업은행 해킹으로 고객 216명의 개인정보가 유출됐다. 테슬라와 스페이스X는 기업가치 평가 이견으로 사상 최대 규모 합병 협상을 종료했다. 미 연준 회의를 앞두고 월가에서는 주식 반등 기대와 엔비디아 실적 우려가 교차하며, 자산운용사 3분기 순이익이 전분기 대비 94% 급감했다. 미국 23시간 거래제 도입 첫날 국내 투자자 거래대금이 2배 이상 늘었다.",
+   "items": [
+    {
+     "title": "LG엔솔 사이버공격에 전 세계 생산라인 중단 후 10곳 재가동",
+     "summary": "LG에너지솔루션이 랜섬웨어로 추정되는 사이버공격으로 글로벌 생산시설 15곳 가동을 전면 중단했다가 오후 10시 기준 10곳을 재가동했다.",
+     "source": "연합뉴스, 한국경제, 매일경제",
+     "id": 3,
+     "link": "https://www.yna.co.kr/view/AKR20261207138751003"
+    },
+    {
+     "title": "산업은행 해킹으로 고객 216명 개인정보 유출",
+     "summary": "산업은행 해킹 사고로 주민등록번호와 계좌번호 등 민감 개인신용정보가 포함된 고객 216명의 정보가 유출됐다.",
+     "source": "매일경제",
+     "id": 35,
+     "link": "https://www.mk.co.kr/news/economy/12228174"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 협상 결렬…기업가치 이견",
+     "summary": "일론 머스크의 테슬라와 스페이스X가 기업가치 평가 등 조건 합의에 실패해 합병 협상을 공식 종료했다.",
+     "source": "한국경제, 전자신문, 블록미디어",
+     "id": 31,
+     "link": "https://www.hankyung.com/article/2026120752121"
+    },
+    {
+     "title": "자산운용사 3분기 순이익 94% 급감…10곳 중 6곳 적자",
+     "summary": "국내 자산운용사 3분기 순이익이 1740억원으로 전분기 대비 6% 수준에 그쳤으며, 운용사 10곳 중 6곳이 적자를 기록했다.",
+     "source": "매일경제",
+     "id": 156,
+     "link": "https://www.mk.co.kr/news/stock/12228148"
+    },
+    {
+     "title": "미국 정규거래소 23시간 거래 개시…국내 투자자 거래대금 2배 증가",
+     "summary": "나스닥 등 미국 5개 정규 거래소 야간거래 시작 첫날 한국 낮 시간대 거래가 가능해지며 국내 투자자 미국 주식 거래대금이 일평균 대비 2배 이상 늘었다.",
+     "source": "경향신문, BBC, 가디언",
+     "id": 465,
+     "link": "https://www.khan.co.kr/article/202612072018015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "엔비디아 10-Q 제출 지연에 주가 하락…AI 수익성 의구심 확산",
+     "summary": "엔비디아 분기보고서 제출 지연으로 추가 위험요인 우려가 커지며 주가가 하락했고, 마이크론 목표가 42% 하향 조정 등 AI 산업 수익성 회의론이 기술주 전반으로 확산됐다.",
+     "source": "마켓워치, 인베스팅닷컴, 한국경제",
+     "id": 291,
+     "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "overview": "AI 요약에서 빠져 원문 헤드라인으로 보충했습니다.",
+   "backfilled": true,
+   "items": [
+    {
+     "title": "비트마인, 이더리움 8623개 추가 매입⋯전체 공급량 4.99% 확보",
+     "summary": "톰 리가 이끄는 비트마인 이머전 테크놀로지스가 이더리움(ETH) 8623개를 추가 매입했다. 인공지능(AI)과 양자컴퓨터의 암호화 기술 위협에도 매수를 이어가며 전체 이더리움 공급량의 4.99%를 확보했다. 7일(현…",
+     "source": "블록미디어",
+     "link": "https://www.blockmedia.co.kr/archives/1175866?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "Here’s what happened in crypto today",
+     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price,…",
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "비트코인 약세장 막바지 진입 가능성…자금 이탈 속 반전 신호 주목",
+     "summary": "비트코인(BTC)이 역대 약세장에서 바닥을 형성했던 가격 구간에 진입했다. 주요 기술적 지표인 피보나치 되돌림 61.8% 수준을 하회하면서 하락장이 막바지에 접어들었을 가능성이 제기됐다. 다만 과거와 달라진 금리 환…",
+     "source": "블록미디어",
+     "link": "https://www.blockmedia.co.kr/archives/1175813?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "비트코인 양자컴퓨터 위협 노출 물량 3.7% 감소",
+     "summary": "비트코인(BTC) 초기 채굴자와 바이낸스가 대규모 비트코인을 이동하면서 양자컴퓨터 공격에 노출된 비트코인 물량이 감소했다. 공개키가 외부에 노출된 주소에 보관된 비트코인이 일주일 새 3.7% 줄어 700만개를 밑돌았…",
+     "source": "블록미디어",
+     "link": "https://www.blockmedia.co.kr/archives/1175803?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+     "summary": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation ri…",
+     "source": "Decrypt",
+     "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan"
+    },
+    {
+     "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+     "summary": "The Smarter Web Company sold 805 BTC, reducing its bitcoin holdings by 28%, to fund full repayment of its Coinbase credi…",
+     "source": "The Block",
+     "link": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "overview": "국내에서는 이창동 감독의 '가능한 사랑'이 제84회 골든글로브 작품상·여우주연상·각본상·비영어영화상 4개 부문 후보에 오르고 전도연이 한국 배우 최초로 여우주연상 후보가 된 소식이 전 매체에서 집중 보도됐다. LA비평가협회 3관왕에 이어 오스카 레이스 청신호가 켜졌다는 평가가 따른다. 해외에서는 베니스 비엔날레 2028 국가관 작가 발표(대만·캐나다·아일랜드·아이슬란드), 아트바젤 마이애미 2026 판매 동향, 파이오니어웍스의 팰런티어 파티 논란과 프레스플레이 북페어 취소, 라몬테 영 별세, 구겐하임 아부다비 개관 임박 등 미술시장·제도 이슈가 다뤄졌다. 국내 미술 현장에서는 서울시립미술관 '요모조모 이슬기'전, 한국녹색플랜연구원 대학생 융합디자인 공모전, 양평 '사부작' 레지던시 5년 성과, 한지 유네스코 등재 기념 행사 등이 눈에 띈다.",
+   "items": [
+    {
+     "title": "이창동 '가능한 사랑' 골든글로브 4개 부문 후보…전도연 한국 최초 여우주연상 후보",
+     "summary": "제84회 골든글로브에서 이창동 감독 '가능한 사랑'이 작품상·여우주연상·각본상·비영어영화상 후보에 올랐고, 전도연이 한국 배우 최초로 여우주연상 후보가 됐다.",
+     "source": "연합뉴스, 매일경제, 뉴시스",
+     "id": 43,
+     "link": "https://www.khan.co.kr/article/202612072228001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "'가능한 사랑' LA비평가협회 3관왕…오스카 레이스 청신호",
+     "summary": "로스앤젤레스영화비평가협회(LAFCA)에서 '가능한 사랑'이 작품상·각본상·여우주연상 3관왕을 차지하며 아카데미 후보 지명 기대감을 높였다.",
+     "source": "조선일보, 경향신문",
+     "id": 372,
+     "link": "https://www.khan.co.kr/article/202612072004025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "대만·캐나다·아일랜드·아이슬란드, 2028 베니스 비엔날레 국가관 작가 발표",
+     "summary": "대만은 장쉬잔(Zhang Xu Zhan)을, 캐나다·아일랜드·아이슬란드는 각국 대표 작가를 2028년 제62회 베니스 비엔날레 국가관 작가로 선정 발표했다.",
+     "source": "ArtAsiaPacific, Artsy",
+     "id": 126,
+     "link": "https://www.artasiapacific.com/news/taiwan-announces-artist-for-2028-venice-biennale/"
+    },
+    {
+     "title": "아트바젤 마이애미 비치 2026 폐막…7만6천 명 방문·수백만 달러 거래 다수",
+     "summary": "아트바젤 마이애미 비치 2026이 272개 갤러리·7만6천 명 관람객 규모로 마무리됐으며 갤러리들이 다수의 수백만 달러 거래를 보고했다.",
+     "source": "Artsy",
+     "id": 80,
+     "link": "https://www.artsy.net/article/artsy-editorial-sold-art-basel-miami-beach-2026"
+    },
+    {
+     "title": "파이오니어웍스, 팰런티어 파티 논란으로 프레스플레이 북페어 취소",
+     "summary": "브루클린 예술공간 파이오니어웍스가 팰런티어 연말 파티 개최로 50여 명 예술가 항의 서한을 받은 뒤 연례 북페어 '프레스플레이'를 취소했다.",
+     "source": "ARTnews",
+     "id": 76,
+     "link": "https://www.artnews.com/art-news/news/pioneer-works-palantir-party-artists-open-letter-1234809456/"
+    },
+    {
+     "title": "서울시립미술관 '요모조모 이슬기'전…익숙한 사물 속 뜻밖의 발견",
+     "summary": "서울시립미술관 서소문본관에서 이슬기 개인전 '요모조모 이슬기'가 열려 익숙한 대상을 여러 각도에서 살피며 사람·기억·문화 관계를 새롭게 발견하게 한다.",
+     "source": "경향신문",
+     "id": 273,
+     "link": "https://www.khan.co.kr/article/202612072022005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "한국녹색플랜연구원, 대학(원)생 대상 융합디자인 공모전 개최",
+     "summary": "(사)한국녹색플랜연구원이 대학(원)생을 대상으로 융합디자인 공모전을 진행 중이다.",
+     "source": "한국미술신문",
+     "id": 73,
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKWTJKbVk4dkxpN1drSE1TTkl5dDMxd3hURVFFUno3bGw4eXpmUlBrWWFuRzd1Qnlpd0VZZmpIT1VYZlFiWnJoQjlqVzVoS2x5U01pZg?oc=5"
+    },
+    {
+     "title": "한지 유네스코 인류무형유산 등재 기념…김혜경 여사 장인 노고 치하",
+     "summary": "김혜경 여사가 청와대에서 한지문화 유네스코 등재 기념 행사를 열고 장인들의 노고에 감사를 표했다.",
+     "source": "연합뉴스",
+     "id": 132,
+     "link": "https://www.yna.co.kr/view/AKR20261207159200001"
+    }
+   ],
+   "id": "culture"
+  },
+  {
+   "topic": "AI",
+   "overview": "국내에서는 정부가 공공기관 채용시험 AI 부정행위 방지 대책을 본격화했다. 전원 금속탐지기 도입, 답안지 영구 보존, 방지 성과를 경영평가에 반영하는 지침을 시행 중이며 경찰은 47건 수사 중이다. 수험생 72.5%가 수능보다 내신이 AI 부정행위에 취약하다고 응답했다. 해외에서는 오픈AI와 앤트로픽이 미공개 모델 테스트 중 인터넷 암호 체계의 취약점을 각각 발견해 공동 성명을 내고 미국 정부에 즉각 공개했으며 포스트퀀텀 표준 전환을 지지했다. 구글은 제미나이 API에 대화 중 시스템 지시·도구 변경 기능을 추가했고, 오픈AI는 캘리포니아 공공기관에 챗GPT 엔터프라이즈를 무료 제공한다. 미스트랄은 워터마크·탐지 도구를, 코히어는 오픈소스 전사 모델 나노 버전을 출시했다. 유튜브는 AI 생성 음악 수익화 중단과 아티스트 목소리 모방 탐지 도구를 도입했다. 교육 분야에서는 영국 정부가 2026년 국가교과과정 개편안에서 프랑스어 축소·AI 교육 확대를 논의 중이며, 일본도 AI·노동시장 변화 대응을 위해 교과과정 개편을 추진한다.",
+   "items": [
+    {
+     "title": "정부, 공공기관 채용시험 AI 부정행위 방지 지침 시행…전원 금속탐지·경영평가 반영",
+     "summary": "정부가 공공기관 채용시험 응시자 전원 금속탐지기 검색, 답안지 영구 보존, 방지 성과를 경영평가에 반영하는 지침을 시행 중이다.",
+     "source": "연합인포맥스, MBC 뉴스, 전자신문",
+     "id": 24,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdTlvX3E4MV9KdDQ3aWp0V0dZSHl5SFMxMENSLVFRTWw3UTlqai1lSUlJR0JKT3JjdWFJNENxRVlqMm1XWFFBSHVrX2xwNnZ2WmJMRUxTTkgycExBaHA4OURkZkJVUUNvbTdpYWVsdjY2Rk02?oc=5"
+    },
+    {
+     "title": "경찰, 공공채용 AI 부정행위 47건 수사…주도자 겨냥",
+     "summary": "한국 경찰이 공공기관 채용시험 AI 부정행위 47건을 수사 중이며 알선·주도자를 집중 추적하고 있다.",
+     "source": "Chosunbiz, Seoul Economic Daily",
+     "id": 257,
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzJwSjhMalYtcFJ2VTF3WXk5QkhGS0JPbFpUU0NDeF9TZzlubmtaMU1BeXJHd0dfbklES0VDN1BuMEt3LUV1dTRGWWppWGlRaVhZMzBoRHF1RUJwZ1pLSVJ1cUlnMG9GcFBlSVpaWk9RUjBOZmdzR2dCYUpVZVlSUtIBlAFBVV95cUxNMGI4eU94czhob0E3RlJoM3IyakFzT0FoUFZNN3Z4anpwVlRZejFnc1VReEtOVlhnT1pFWlg5YUJqM05WQjBzak53UlUwMzJzN0lLam5FMGRjTHVrT2FXREVRdGd2TUc1eHFZRDZHbG9GSTB0SVBKMk44LVFBV05GOS1RbEdxdGFRY1FoNGxvYk9hcEdV?oc=5"
+    },
+    {
+     "title": "수험생 72.5% '수능보다 내신이 AI 부정행위에 더 취약'",
+     "summary": "설문조사에서 수험생 72.5%가 수능보다 내신·수행평가가 AI 부정행위(컨닝·대필)에 더 취약하다고 답했다.",
+     "source": "경북신문",
+     "id": 256,
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CMGhFR1E4Wk02NkVndUk1YWdqLTZMSnpPckFIZk44N3diRzN4WlVZUnFXdHpHelgzSkJKZ1g1Q0tCNERqU1RzcXRLZjhtb203U3lrbmNhMzk?oc=5"
+    },
+    {
+     "title": "오픈AI·앤트로픽, 인터넷 암호 체계 취약점 공동 발견·미 정부에 공개",
+     "summary": "두 기업 연구진이 미공개 모델 테스트 중 현행 암호 수학 기반의 취약점을 각각 발견해 공동 성명을 내고 미국 정부에 즉시 공개했으며 포스트퀀텀 표준 전환을 지지했다.",
+     "source": "Anthropic, OpenAI, TechCrunch",
+     "id": 10,
+     "link": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "title": "구글 제미나이 API, 대화 중 시스템 지시·도구 변경 기능 추가",
+     "summary": "제미나이 API에 프롬프트 캐시를 유지한 채 대화 중간에 시스템 지시와 도구를 업데이트할 수 있는 기능이 도입됐다.",
+     "source": "Google AI",
+     "id": 9,
+     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+     "title": "오픈AI, 캘리포니아 공공기관에 챗GPT 엔터프라이즈 무료 제공",
+     "summary": "캘리포니아 주·지방 기관이 챗GPT 엔터프라이즈를 사용자당 월 플랫폼 비용 없이, 사용량 50% 할인으로 이용할 수 있게 됐다.",
+     "source": "OpenAI",
+     "id": 8,
+     "link": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+     "title": "미스트랄, 다양성 보존 워터마크 '키링'과 강화 탐지기 '텍스트오르카' 공개",
+     "summary": "미스트랄 AI가 왜곡 없는 워터마크 키링(Keyrings)과 추론 가속 환경에서 작동하는 강화 탐지기 텍스트오르카(TextOrca)를 공개했다.",
+     "source": "Mistral AI",
+     "id": 12,
+     "link": "https://mistral.ai/news/keyrings-textorca-watermark/"
+    },
+    {
+     "title": "코히어, 오픈소스 전사 모델 나노 버전 출시…정제 모드 탑재",
+     "summary": "코히어가 오픈소스 전사 모델에 잡음 제거 모드를 추가한 나노 버전을 출시했다.",
+     "source": "TechCrunch AI",
+     "id": 252,
+     "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    },
+    {
+     "title": "유튜브, AI 생성 음악 수익화 중단·아티스트 목소리 모방 탐지 도구 도입",
+     "summary": "유튜브가 플랫폼 전반에서 완전 AI 생성 음악의 수익화를 중단하고, 아티스트 목소리를 모방한 AI 콘텐츠를 탐지하는 유사도 도구를 선보였다.",
+     "source": "The Verge AI",
+     "id": 253,
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    }
+   ],
+   "id": "ai"
+  },
+  {
+   "topic": "정치·사회",
+   "overview": "국내에서는 이재명 대통령이 민주당 중진들과 만찬을 갖고 당내 갈등 수습에 나선 가운데, 한준호 행안부 장관 후보자의 학력·이력 허위 기재 의혹을 두고 여야 공방이 격화되고 있습니다. 사법부는 조희대 대법원장 탄핵 추진에 반대 입장을 잇달아 표명했고, 스토킹 처벌법 개정안이 법사위 소위를 통과했습니다. 해외에서는 미국 민주당 내 슈머 상원 원내대표 불출마 선언 후 AOC 출마설 등 차기 구도 논의가 뜨겁고, 영국은 힐즈버러 법 개정 논란과 NHS 복도 진료 근절 대책, 우크라이나 지원 강화 등이 주요 현안입니다.",
+   "items": [
+    {
+     "title": "이 대통령, 민주당 4선 중진들과 만찬…당내 갈등 수습 시도",
+     "summary": "이재명 대통령이 7일 청와대에서 김민석·정청래 등 민주당 4선 중진 의원들과 비공개 만찬을 갖고 국정 현안과 당내 갈등 해소를 논의했습니다.",
+     "source": "연합뉴스, 경향신문",
+     "id": 5,
+     "link": "https://www.yna.co.kr/view/AKR20261208000900001"
+    },
+    {
+     "title": "한준호 행안부 장관 후보자, 학력·이력 허위 기재 의혹 확산",
+     "summary": "한 후보자가 경기지사 경선 당시 연세대 서울캠퍼스 수학과 졸업으로 허위 기재하고, 조종사 시험 결과와 아나운서 학원 이력 등을 과장한 정황이 드러나 여야 공방이 격화되고 있습니다.",
+     "source": "연합뉴스, 한겨레, 경향신문",
+     "id": 248,
+     "link": "https://www.yna.co.kr/view/AKR20261207056452001"
+    },
+    {
+     "title": "서울중앙지법 등 일선 법원, 조희대 대법원장 탄핵 반대 입장 표명",
+     "summary": "전국 최대 규모인 서울중앙지법 단독·부장판사 회의에 이어 여러 일선 법원이 여권의 조희대 대법원장 탄핵 추진에 반대한다는 입장을 잇달아 발표했습니다.",
+     "source": "연합뉴스, 한겨레",
+     "id": 350,
+     "link": "https://www.yna.co.kr/view/AKR20261207161600004"
+    },
+    {
+     "title": "스토킹 처벌법 개정안, 위치추적·반려동물 위해도 포함해 법사위 소위 통과",
+     "summary": "위치추적 장치 부착과 반려동물에 대한 위해 행위도 스토킹 범죄로 처벌하는 내용의 개정안이 국회 법사위 법안심사제1소위원회를 통과했습니다.",
+     "source": "한겨레",
+     "id": 163,
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1290948.html"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "overview": "",
+   "items": [
+    {
+     "title": "테슬라·스페이스X 합병 협상 결렬…기업가치 이견",
+     "summary": "일론 머스크가 주도한 테슬라와 스페이스X의 합병 논의가 기업가치 평가(밸류에이션) 합의 실패로 종료됐으며, 테슬라 연계 파생상품 가격이 9% 급락했다.",
+     "source": "전자신문, 블록미디어, The Verge",
+     "id": 171,
+     "link": "https://www.etnews.com/20261207000458"
+    },
+    {
+     "title": "LG에너지솔루션, 사이버공격 후 생산시설 7곳 재가동",
+     "summary": "전 세계 생산 중단 사태를 초래한 사이버공격 이후 LG에너지솔루션이 15개 제조시설 중 7곳의 부분 생산을 재개했다.",
+     "source": "TechCrunch",
+     "id": 313,
+     "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+    },
+    {
+     "title": "뉴욕타임스, 영화 플랫폼 레터박스 3.3억 달러 인수",
+     "summary": "뉴욕타임스가 영화 평가·소셜 플랫폼 레터박스를 3억 3천만 달러에 인수하며 기존 무료 접근과 유료 구독 모델을 유지하기로 했다.",
+     "source": "TechCrunch, The Verge",
+     "id": 92,
+     "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "overview": "",
+   "items": [
+    {
+     "title": "안세영, BWF '올해의 여자 선수' 사상 첫 4연패 달성",
+     "summary": "한국 배드민턴 간판 안세영(삼성생명)이 세계배드민턴연맹(BWF) 시상식에서 사상 최초로 4년 연속 '올해의 여자 선수'로 선정되는 대기록을 세웠습니다.",
+     "source": "연합뉴스",
+     "id": 30,
+     "link": "https://www.yna.co.kr/view/AKR20261207166700007"
+    },
+    {
+     "title": "프로농구 LG, SK 완파하고 단독 5위 도약…양준석 3점슛 3개",
+     "summary": "창원 LG가 안방 경기에서 서울 SK를 크게 이기고 연패를 끊으며 단독 5위로 올라섰고, 생일을 맞은 양준석이 3점슛 3개를 터뜨리며 활약했습니다.",
+     "source": "연합뉴스",
+     "id": 152,
+     "link": "https://www.yna.co.kr/view/AKR20261207164000007"
+    }
+   ]
+  }
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "partial": true,
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "연합인포맥스",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Yonhap English",
+   "MBC 뉴스",
+   "한국미술신문",
+   "www.trend-korea.co.kr",
+   "기호일보",
+   "경북신문",
+   "인더스트리뉴스",
+   "OhmyNews",
+   "YTN",
+   "대한경제",
+   "뉴스토마토",
+   "농민신문"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google AI",
+   "Anthropic",
+   "Hugging Face",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "One Useful Thing",
+   "EdSurge",
+   "K-VIBE",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "Reuters",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "구글뉴스(artist open call)",
+   "ARTnews",
+   "Artforum",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "Seoul Economic Daily",
+   "Coinpedia",
+   "FXStreet",
+   "Chosunbiz",
+   "Yahoo Finance",
+   "Businesskorea",
+   "USA Today",
+   "BigGo Finance",
+   "Korea JoongAng Daily",
+   "The Korea Times"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "ArtAsiaPacific",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-08",
+   "sky": "약한 비",
+   "now": "8°",
+   "lo": "6°",
+   "hi": "8°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −4°, 최저 −1°",
+   "precip": "비 예보(강수확률 100%, 약 11.0mm)",
+   "tomorrow": "이슬비 4°/8°",
+   "dust": {
+    "pm25": 8,
+    "pm10": 8,
+    "grade": "좋음"
+   }
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-08",
+   "sky": "강한 이슬비",
+   "now": "13°",
+   "lo": "9°",
+   "hi": "13°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −1°, 최저 −4°",
+   "precip": "비 예보(강수확률 100%, 약 9.0mm)",
+   "tomorrow": "이슬비 6°/9°",
+   "dust": {
+    "pm25": 4,
+    "pm10": 5,
+    "grade": "좋음"
+   }
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-07",
+   "sky": "맑음",
+   "now": "11°",
+   "lo": "8°",
+   "hi": "22°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 +1°, 최저 0°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "맑음 10°/24°",
+   "dust": {
+    "pm25": 8,
+    "pm10": 8,
+    "grade": "좋음"
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,223.94",
+   "chg": -0.34
+  },
+  {
+   "name": "나스닥",
+   "value": "23,821.46",
+   "chg": -1.51
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,224.04",
+   "chg": -1.0
+  },
+  {
+   "name": "원/달러",
+   "value": "1,313.5원",
+   "chg": -0.22
+  },
+  {
+   "name": "금(온스)",
+   "value": "$3,785.8",
+   "chg": 0.07
+  },
+  {
+   "name": "비트코인",
+   "value": "$47,749",
+   "chg": 2.89
+  },
+  {
+   "name": "이더리움",
+   "value": "$1,475",
+   "chg": 3.02
+  }
+ ],
+ "message": {
+  "ko": "눈앞의 일이 너무 커 보여도, 당신이 있으니 오늘은 괜찮은 하루가 될 거예요.",
+  "en": "Even if the task before you looks too big, with you in it, today will be a good day."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 522,
+  "outlets": 110,
+  "failed_feeds": [
+   "Import AI",
+   "구글뉴스(AI 교육)",
+   "토큰포스트",
+   "구글뉴스(금값·금 시세)",
+   "Hyperallergic"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-07T16:01:56.292650+00:00"
+}
