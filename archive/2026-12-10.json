@@ -1,0 +1,553 @@
+{
+ "headline": "무료 AI가 한도·혼잡으로 응답하지 못해 오늘은 헤드라인만 제공합니다 (잠시 뒤 자동으로 다시 시도하며, 안 되면 다음 발송부터 요약이 돌아옵니다)",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "items": [
+    {
+     "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+     "summary": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to ge…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html"
+    },
+    {
+     "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+     "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Min…",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "News Analysis: Netanyahu, on verge of ouster, leaves trail of political wreckage in U.S.",
+     "summary": "Israeli Prime Minister Benjamin Netanyahu's strategy of sustained military offensives — drawing Israel into conflicts in…",
+     "source": "LA Times",
+     "link": "https://www.latimes.com/politics/story/2026-12-09/netanyahu-on-verge-of-ouster-leaves-trail-of-political-wreckage-in-u-s"
+    },
+    {
+     "title": "Ukraine-Russia war latest: Putin’s generals mocked for living in ‘parallel reality’ after claiming they can capture city",
+     "summary": "Ukrainian analysts say Moscow is playing up its territorial threat so they can bargain for more in talks",
+     "source": "The Independent",
+     "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-nato-uk-b3099277.html"
+    },
+    {
+     "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+     "summary": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html"
+    },
+    {
+     "title": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
+     "summary": "Russian forces will soon launch an operation to seize the city of Zaporizhzhia in southeastern Ukraine, a key military t…",
+     "source": "NBC News",
+     "link": "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661"
+    },
+    {
+     "title": "Russia is chasing European satellites, and Europe must catch up",
+     "summary": "In October 2026, a Russian military satellite, Kosmos 2612, approached ICEYE-X36, a commercial satellite operated by the…",
+     "source": "Kyiv Independent",
+     "link": "https://kyivindependent.com/russia-is-chasing-european-satellites-and-europe-must-catch-up/"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "items": [
+    {
+     "title": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap",
+     "summary": "Wall Street traders gearing up for the Federal Reserve interest-rate decision sent stocks down, with the market also awa…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+     "title": "Trump pressed Fed to cut interest rates in email to Board of Governors, sources say",
+     "summary": "The Federal Reserve is expected to raise interest rates when it meets Wednesday, according to sources.",
+     "source": "ABC News",
+     "link": "https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258"
+    },
+    {
+     "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+     "summary": "Reports say Harp contacted members of central bank’s board days before vote that is expected to raise rates An aide to D…",
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+    },
+    {
+     "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
+     "summary": "",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan"
+    },
+    {
+     "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
+     "summary": "도널드 트럼프 미국 대통령이 연방준비제도(Fed·연준)의 기준금리 결정을 앞두고 연준 이...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261209053551071"
+    },
+    {
+     "title": "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
+     "summary": "Canadian bonds rallied across the curve after the Bank of Canada raised its policy interest rate but hinted that it’s co…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-09/canada-bonds-surge-as-macklem-adopts-a-neutral-rate-stance"
+    },
+    {
+     "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+     "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "items": [
+    {
+     "title": "BTC 5만달러 탈환·증시 약세…연준 금리 결정 앞두고 엇갈린 위험자산",
+     "summary": "미국 연방준비제도(Fed·연준)의 올해 마지막 기준금리 결정을 앞두고 뉴욕증시가 약세를 보이는 가운데 비트코인은 9% 넘게 급등하며 5만달러선을 탈환했다. 금리 인상 우려에도 대규모 숏 포지션 청산과 현물 상장지수펀…",
+     "source": "블록미디어",
+     "link": "https://www.blockmedia.co.kr/archives/1177059?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "Gold price today, Wednesday, December 9, 2026: Gold prices open lower ahead of widely expected Fed decision",
+     "summary": "",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUlNGNURudXhTYWhiUzVXRXZ5YXVtMFhYVmNiREJRUkgwaGNkVjJNNUE5WG1UMEdPNUszSWtpNkZjZFVMdmR3OWlYeUFxbkxLa1ZsdzBJR1daQUFoNUkxVTJLS3hPRnJsUThMdUZCVHl3Y2hTTnA2aDk2cXNoYllPQWVzbGd1VXlvUTJkV2lvNHU3cVN0Z2xwektPeGlVZjRPRzU1UFVNMUU1U25ZYkpmUEJ3QUpyUFRZY01VU2w0eVp2enYzc25OSzFfbG9qMFd3dVNmbHpER2xCT2tRY2N6UFpEZEFJN1hKSk4xUms3VFVoZ2FWVHBBRWp6Y2trbzVTdXlubVUwQmNxb2c?oc=5"
+    },
+    {
+     "title": "Dollar, Euro and Yuan Weaken on Belarusian Currency and Stock Exchange on December 9",
+     "summary": "",
+     "source": "REFORM.news",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVJoVDlpYUE0RFJiejFGOXpYTGwzX2JPNjRST0Nabjd6RzdLOGJSZ0JBaXNkQmVkZHVyUmhrUXdVY0RTYkNzWVNDbXBCVmtncTZYWmtCZjZ4YzB5aURmcUlxNXNieDJCcEQyeF95LUJmUm9Idlh6V0Y4Q3p1NERtMi1pbVpXU1hXeTRoYm1wQzh4bnZaOC1tWGo2cjkzbnRPVUY1aTIyVUV1S3fSAbABQVVfeXFMT0hnbXhWNzYzRXJ0X3E2ZDBuMVFBd3dRYWp2dTJrTjNreHNCSExvYVlMcURGQzNDbUwyNklBTjdTYXVSRGNtdTJfTmhqcm9FcHZLaUUtQ0pQaXd0RmpmN0hfSW03U29CQVIzVi1SMWVBZGEzel9CemhYX0luQzREcDhOREp3SnZXZExwU1laUGVMSE1uOHZsZWpXeVVKc29SY19wMDA2RVFxaEtNQjVEYlA?oc=5"
+    },
+    {
+     "title": "Crypto’s Quantum Selloff",
+     "summary": "Quantum of Selloff The price of Bitcoin fell by nearly 30% in a 3-day span from Wednesday, December 2nd, as it now sits…",
+     "source": "The Block",
+     "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615"
+    },
+    {
+     "title": "[외환] 원/달러 환율 0.3원 내린 1,319.9원(15:30 기준가)",
+     "summary": "",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NS0lzSEZqTnZISjd3UjJubEVvVHlVTjFXRUd1NncxYUFxV25oRm81c0h5ZHo0SmNDMm03THZYSTNfLU5oX1U3MnBRUHd1cmpfc2c?oc=5"
+    },
+    {
+     "title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
+     "summary": "Coinbase has expanded its Coinbase One credit card rewards beyond bitcoin, allowing users to earn stocks, cash or other…",
+     "source": "The Block",
+     "link": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "items": [
+    {
+     "title": "Mark Leckey to represent the U.K. at the 2028 Venice Biennale.",
+     "summary": "Artist Mark Leckey will represent the United Kingdom at the 62nd Venice Biennale in 2028, the British Council announced.…",
+     "source": "Artsy",
+     "link": "https://www.artsy.net/article/artsy-editorial-mark-leckey-represent-uk-2028-venice-biennale"
+    },
+    {
+     "title": "공간의 권위 내려놓은 삼성가 미술관, 파격 빛바래지 않으려면",
+     "summary": "",
+     "source": "한겨레",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291244.html"
+    },
+    {
+     "title": "[붓 끝의 美학]‘갑 속의 칼’ 세워두고 바람을 맞는 검선…쓸쓸한 서얼 지식인의 초상",
+     "summary": "이인상 ‘소나무와 선인’이인상 ‘소나무와 선인’, 1750년대, 종이에 담채, 96.7×61.8㎝, 국립중앙박물관 소장.도교 팔선 중 한 명 여동빈 그려 유후에게 좌절된 의지와 쓰임 얻지 못한 신세 한탄하늘로 곧게…",
+     "source": "경향신문",
+     "link": "https://www.khan.co.kr/article/202612092024015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "Artwork by David Letterman and Julia Roberts heads to Artsy auction benefiting the New Museum.",
+     "summary": "A painting created by television host David Letterman and Academy Award–winning actress Julia Roberts is heading to auct…",
+     "source": "Artsy",
+     "link": "https://www.artsy.net/article/artsy-editorial-artwork-david-letterman-julia-roberts-heads-artsy-auction-benefiting-new-museum"
+    },
+    {
+     "title": "Taiwan Announces Artist for 2028 Venice Biennale",
+     "summary": "The Taipei Fine Arts Museum (TFAM) has appointed artist-filmmaker Zhang Xu Zhan as the representative of Taiwan’s collat…",
+     "source": "ArtAsiaPacific",
+     "link": "https://www.artasiapacific.com/news/taiwan-announces-artist-for-2028-venice-biennale/"
+    },
+    {
+     "title": "From One Exhibition to the Next: Rethinking Display Systems",
+     "summary": "Exhibition architecture operates across different timescales. While a selection of artworks, a curatorial narrative, or…",
+     "source": "ArchDaily",
+     "link": "https://www.archdaily.com/1189869/from-one-exhibition-to-the-next-rethinking-display-systems"
+    },
+    {
+     "title": "The artist’s palate: Monet’s favourite dishes served up for new exhibition",
+     "summary": "Henry Harris to recreate courses inspired by Monet’s own vegetable garden and passion for bananas for Tate show When bad…",
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/artanddesign/2026/dec/09/the-artists-palate-monets-favourite-dishes-served-up-for-new-exhibition"
+    },
+    {
+     "title": "“기교는 1등인데…모두가 같은 발레 춘다” 로열발레학교 前 교장의 쓴소리 [인터뷰]",
+     "summary": "올렉시 베스메르티니 탄츠올림프국제무용콩쿠르 창립자는 지난여름 한국에서 본 발레 갈라 ‘2026 발레스타즈’(성남아트센터)를 돌아보며 “기술적으로는 훨씬 정교해졌고 기교의 표현력이 더 풍부해졌지만 제겐 춤의 내면, 우…",
+     "source": "헤럴드경제",
+     "link": "https://biz.heraldcorp.com/article/10964606"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "items": [
+    {
+     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+     "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynami…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers…",
+     "source": "Anthropic",
+     "link": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+     "summary": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says…",
+     "source": "The Guardian AI",
+     "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"
+    },
+    {
+     "title": "How AI Can Help Students to Improve Their Own Thinking",
+     "summary": "My son recently used artificial intelligence (AI) to turn an 18 into a 20. The educator in me was delighted. At least, i…",
+     "source": "EdSurge",
+     "link": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking"
+    },
+    {
+     "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+     "summary": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry's biggest names: Ope…",
+     "source": "The Verge",
+     "link": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
+    },
+    {
+     "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등",
+     "summary": "문샷 AI의 오픈웨이트 모델 '키미 K3.1 프로'가 사이버 공격 능력 평가에서 앤트로픽의 폐쇄형 모델 '클로드 미소스 5'와 대등한 성능을 보였다. 미국 AI 기업들이 위험성을 이유로 모델 접근을 제한하더라도 불과…",
+     "source": "AI타임스",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218247"
+    },
+    {
+     "title": "Content authenticity and detection tools for generative AI transparency",
+     "summary": "",
+     "source": "Mistral AI",
+     "link": "https://mistral.ai/news/content-authenticity/"
+    },
+    {
+     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+     "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with…",
+     "source": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
+    {
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet…",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "items": [
+    {
+     "title": "대법원장 탄핵안 보고에 본회의 아수라장…여야 고성·설전 난무(종합)",
+     "summary": "조희대 대법원장 탄핵소추안이 국회 본회의에 보고된 9일 국회 본회의장은 여야 간 고성과 항의로 ...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261209142451001"
+    },
+    {
+     "title": "11 University Leaders Speak Before City Council on Campus Sexual Assault",
+     "summary": "Council members had questions for New York City schools about misconduct reports and student punishments in the wake of…",
+     "source": "NYT 교육",
+     "link": "https://www.nytimes.com/2026/12/08/nyregion/campus-sexual-assault-universities-hearing.html"
+    },
+    {
+     "title": "More universities at risk of going bust, report says",
+     "summary": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
+     "source": "BBC 교육",
+     "link": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "[반론보도] 「회의 주재 장동혁, 배현진 ‘조작 징계’ 의혹 발언 나오자 “...”」기사 관련",
+     "summary": "",
+     "source": "한겨레",
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1291188.html"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "items": [
+    {
+     "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+     "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/"
+    },
+    {
+     "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+     "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant UK pol…",
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister"
+    },
+    {
+     "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+     "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of…",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "items": [
+    {
+     "title": "전무후무 '12승' 정조준 안세영, 배드민턴 왕중왕전 첫판 완승(종합)",
+     "summary": "무적의 배드민턴 '퀸' 안세영(삼성생명)이 연말 마지막 대회인 배드민턴 '왕중왕전' 첫판을 시원한 승리로 장식...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261209099251007"
+    },
+    {
+     "title": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
+     "summary": "A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Josh…",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "ai": false,
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "인천투데이",
+   "동양일보",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Korea Times",
+   "Yonhap English",
+   "국제뉴스",
+   "KBC광주방송",
+   "이투데이",
+   "연합인포맥스",
+   "CBC뉴스",
+   "매일경제 마켓",
+   "글로벌이코노믹",
+   "남도일보",
+   "머니투데이",
+   "굿모닝충청",
+   "뉴스;트리",
+   "SBS 뉴스"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "Hugging Face",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "One Useful Thing",
+   "EdSurge",
+   "The Korea Times",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "Reuters",
+   "CNBC",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "구글뉴스(artist open call)",
+   "ARTnews",
+   "Artforum",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "조선일보",
+   "Yahoo Finance",
+   "REFORM.news",
+   "USA Today",
+   "BigGo Finance",
+   "국민일보",
+   "Forbes",
+   "www.tmgm.com",
+   "재경일보",
+   "파이낸셜뉴스"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "ArtAsiaPacific",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-10",
+   "sky": "이슬비",
+   "now": "4°",
+   "lo": "3°",
+   "hi": "6°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −1°, 최저 −2°",
+   "precip": "비 예보(강수확률 100%, 약 5.3mm)",
+   "tomorrow": "흐림 0°/6°",
+   "dust": {
+    "pm25": 11,
+    "pm10": 11,
+    "grade": "좋음"
+   }
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-10",
+   "sky": "약한 비",
+   "now": "5°",
+   "lo": "5°",
+   "hi": "7°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −2°, 최저 −1°",
+   "precip": "비 예보(강수확률 100%, 약 6.9mm)",
+   "tomorrow": "구름 조금 3°/9°",
+   "dust": {
+    "pm25": 5,
+    "pm10": 6,
+    "grade": "좋음"
+   }
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-09",
+   "sky": "맑음",
+   "now": "18°",
+   "lo": "9°",
+   "hi": "25°",
+   "mood": "어제보다 따뜻함",
+   "diff": "최고 +2°, 최저 +2°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "맑음 11°/28°",
+   "dust": {
+    "pm25": 15,
+    "pm10": 17,
+    "grade": "좋음"
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,260.88",
+   "chg": -1.27
+  },
+  {
+   "name": "나스닥",
+   "value": "23,991.43",
+   "chg": -0.14
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,238.45",
+   "chg": -0.26
+  },
+  {
+   "name": "원/달러",
+   "value": "1,319.9원",
+   "chg": 0.62
+  },
+  {
+   "name": "금(온스)",
+   "value": "$3,803.0",
+   "chg": 0.16
+  },
+  {
+   "name": "비트코인",
+   "value": "$50,829",
+   "chg": 7.47
+  },
+  {
+   "name": "이더리움",
+   "value": "$1,510",
+   "chg": 5.7
+  }
+ ],
+ "message": {
+  "ko": "완벽하게 해내지 못했다는 생각이 들어도, 오늘 만나는 순간마다 배울 것이 있어요. 언제나 당신 편이에요.",
+  "en": "Even if you feel you didn't do it perfectly, every moment today has something to teach. Always on your side."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 526,
+  "outlets": 115,
+  "failed_feeds": [
+   "Import AI",
+   "토큰포스트",
+   "Hyperallergic"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-09T18:18:33.110885+00:00"
+}
