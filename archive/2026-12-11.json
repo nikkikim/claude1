@@ -1,366 +1,378 @@
 {
- "headline": "러·우크라 전쟁 5년째 역대 최대 국방비·푸틴 '동부 점령 불가피' 발언, 북한 G20 앞두고 탄도미사일 도발·김여정 '핵보유 절대불가침', 한국 헌정사 첫 대법원장 탄핵소추안 가결·한준호 후보자 문자·골수기증 논란",
+ "headline": "이스라엘 의회 에이젠코트 정부 인준 투표·한국 헌정사 첫 대법원장 탄핵·북한 G20 앞 탄도미사일 도발",
  "sections": [
   {
    "topic": "세계 이슈",
-   "overview": "러시아·우크라이나 전쟁이 5년째를 맞으며 양국 모두 내년 역대 최대 국방비를 편성했고, 푸틴 대통령은 동부 점령이 '불가피하다'고 공언했다. 북한은 G20 정상회의를 앞두고 이틀 연속 단거리 탄도미사일을 발사했고, 김여정은 한미 핵협의그룹(NCG)의 비핵화 목표에 '핵보유국 지위 절대 불가침'으로 맞섰다. 이스라엘은 아이젠코트 신정부 출범으로 네타냐후 시대가 막을 내렸고, 레바논 남부·가자지구 폭격과 구호 통제가 이어졌다. 영국은 에리트레아 국민 입국을 전면 금지하는 초유의 비자 중단 조치를 단행했다.",
+   "overview": "이스라엘 의회가 에이젠코트 전 참모총장 주도의 신정부 인준 투표를 진행해 네타냐후 시대 종식이 임박했습니다. 푸틴 러시아 대통령은 연례 회견에서 핵 무력을 과시하며 유럽에 확대전쟁을 경고했고, 러시아는 키이우에 탄도미사일을 발사해 인프라를 타격했습니다. 북한은 G20 정상회의를 앞두고 이틀 연속 탄도미사일을 발사하며 핵보유국 지위가 불변임을 재천명했습니다. 한미는 중단됐던 핵추진 잠수함 협의를 재개하고 핵연료 농축 논의를 포함한 포괄적 핵협력에 착수하기로 합의했습니다. 캐나다는 G7 중 유일하게 없던 독자 해외정보기관 창설을 결정했고, 영국은 에리트레아 국민에 대한 입국 비자를 전면 금지했습니다.",
    "items": [
     {
-     "title": "러·우크라이나, 내년 역대 최대 국방비 책정…전쟁 5년째 접어들어",
-     "summary": "러시아와 우크라이나가 5년 가까이 이어지는 전쟁을 감당하기 위해 2025년 예산안에 각각 역대 최대 규모의 국방비를 반영했다.",
-     "source": "연합뉴스, Yonhap English",
-     "id": 1,
-     "link": "https://www.yna.co.kr/view/AKR20261211000800109"
+     "title": "이스라엘 의회, 에이젠코트 신정부 인준 투표…네타냐후 시대 종식 임박",
+     "summary": "이스라엘 크네세트가 기디 에이젠코트 전 참모총장 주도의 소수 연립정부 신임안을 표결 중이며, 가결 시 2009년 이후 네타냐후 총리 체제가 처음 교체된다.",
+     "source": "NYT, NBC News, Middle East Eye",
+     "id": 54,
+     "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
     },
     {
-     "title": "푸틴 \"동부 우크라이나 점령 불가피\"…연례 기자회견·전화연결서 전쟁 지속 천명",
-     "summary": "푸틴 러시아 대통령은 연례 기자회견과 국민 전화연결에서 전장 우위를 주장하며 동부 지역 완전 장악이 시간문제라고 밝혔다.",
-     "source": "NYT, BBC, Japan Times",
-     "id": 54,
+     "title": "푸틴, 연례 회견서 핵 무력 과시하며 유럽에 확대전쟁 경고",
+     "summary": "블라디미르 푸틴 러시아 대통령이 연례 기자회견에서 전술핵 배치 등 핵 능력을 강조하고 우크라이나 지원 유럽 국가들에 '더 넓은 전쟁' 위험을 경고했다.",
+     "source": "NYT, Japan Times",
+     "id": 181,
      "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
     },
     {
-     "title": "북한, G20 앞두고 이틀 연속 단거리 탄도미사일 발사…김여정 \"핵보유 절대불가침\"",
-     "summary": "북한이 주요 20개국 정상회의를 코앞에 두고 동해상으로 단거리 탄도미사일 여러 발을 쐈으며, 김여정은 한미 NCG 회의의 비핵화 목표를 '뻔뻔하다'고 비난하며 핵무력 고수를 선언했다.",
-     "source": "연합뉴스, Yonhap English",
-     "id": 254,
-     "link": "https://www.yna.co.kr/view/AKR20261210161853504"
+     "title": "러시아 탄도미사일 키이우 강타…주요 인프라 피격·최소 3명 부상",
+     "summary": "러시아가 10일 저녁 키이우에 두 차례 탄도미사일 공습을 가해 주요 기반시설이 타격받고 최소 3명이 다쳤다고 키이우 인디펜던트가 전했다.",
+     "source": "Kyiv Independent",
+     "id": 475,
+     "link": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
     },
     {
-     "title": "이스라엘 의회, 아이젠코트 주도 새 연정 승인…네타냐후 17년 집권 마침표",
-     "summary": "크네세트가 기디 아이젠코트 전 참모총장을 총리로 하는 좌우 연립정부를 인준하면서 베냐민 네타냐후 총리 시대가 공식 종료됐다.",
-     "source": "NBC News, NYT, Al-Monitor",
-     "id": 86,
-     "link": "https://www.nbcnews.com/now/video/israeli-parliament-to-vote-on-new-coalition-government-led-by-eisenkot-275023429902"
+     "title": "북한, G20 앞두고 이틀 연속 탄도미사일 발사…'핵보유 불변' 재천명",
+     "summary": "북한이 G20 정상회의를 앞두고 동해상으로 탄도미사일 최소 2발을 발사했으며, 김여정은 한미 NCG 회의의 '비핵화' 목표에 반발해 핵보유국 지위가 절대 불변이라고 밝혔다.",
+     "source": "연합뉴스, Yonhap English, Korea Times",
+     "id": 132,
+     "link": "https://www.yna.co.kr/view/AKR20261210198401504"
     },
     {
-     "title": "영국, 에리트레아 국민 입국 전면 금지…추방 거부국 대상 최초 비자 중단",
-     "summary": "내무부는 에리트레아 정부가 범죄자와 망명 거부자를 받아들이지 않는다는 이유로 해당 국적자 전체에 대한 비자 발급을 중단했다.",
-     "source": "BBC, NYT, The Guardian",
-     "id": 100,
-     "link": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
+     "title": "한미, 핵추진 잠수함 협의 재개·핵연료 농축 논의 합의",
+     "summary": "한국과 미국이 중단됐던 핵추진 잠수함 협의를 신속 재개하고, 핵연료 농축 문제를 포함한 포괄적 핵협력 논의에 착수하기로 합의했다.",
+     "source": "Yonhap English, Korea Times",
+     "id": 53,
+     "link": "https://en.yna.co.kr/view/AEN20261211000352315"
     },
     {
-     "title": "수단 내전서 기아 전술 자행…영국 장관 \"인류에 대한 모욕\"",
-     "summary": "영국 아프리카 담당 장관은 수단 정부군과 신속지원군(RSF)이 식량을 무기로 민간인을 굶기고 있다는 보고서를 인용해 강력 규탄했다.",
-     "source": "The Guardian",
+     "title": "캐나다, 독자 해외정보기관 창설…미국과 갈등 속 안보주권 강화",
+     "summary": "캐나다 정부가 G7 중 유일하게 없던 해외 첩보기관을 신설하기로 했으며, 마크 카니 총리는 대미 관계 악화 속에서 정보 자립을 추진한다고 밝혔다.",
+     "source": "연합뉴스, BBC, NYT",
+     "id": 257,
+     "link": "https://www.yna.co.kr/view/AKR20261211005800072"
+    },
+    {
+     "title": "영국, 에리트레아 국민 입국 비자 전면 금지…추방 비협조 대응",
+     "summary": "영국 내무부가 에리트레아 정부가 범죄자와 망명 거부자 송환을 거부한다는 이유로 에리트레아 국민 전체에 대한 방문 비자 발급을 중단했다.",
+     "source": "The Guardian, BBC, DW",
      "id": 103,
-     "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
-    },
-    {
-     "title": "중국 중앙경제공작회의, 내년 키워드 '내수·고용·AI'…대외 불확실성 대비",
-     "summary": "시진핑 주재 회의에서 내수 확대와 고용 안정, 인공지능 기술 경쟁력 강화를 내년 경제 운용의 3대 축으로 제시했다.",
-     "source": "연합뉴스",
-     "id": 253,
-     "link": "https://www.yna.co.kr/view/AKR20261210197152089"
+     "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
     }
    ]
   },
   {
    "topic": "경제·증시",
-   "overview": "AI 요약에서 빠져 원문 헤드라인으로 보충했습니다.",
-   "backfilled": true,
+   "overview": "미국 11월 CPI가 전년 대비 3.7% 상승해 연준이 내년 2~3차례 추가 금리인상을 시사했습니다. 연준의 매파적 기조와 AI 인프라 투자 자금조달 우려로 뉴욕증시가 급락해 나스닥이 2%대 하락했습니다. 반면 코스피는 '네 마녀의 날' 변수에도 외국인 매수세에 힘입어 1.7% 상승하며 2500선을 회복했습니다. DL케미칼은 여천NCC 지분을 50%로 확대하기 위해 1조1742억원을 추가 투자했고, DL이앤씨는 CDP 기후변화 대응 평가에서 최고 A등급을 획득했습니다. 통계청 추계에 따르면 2075년 고령층 비중이 50%에 육박하고 인구 감소 시점이 10년 늦춰질 전망입니다. 금융당국은 주담대 4억원 초과와 고가주택 25억원 초과 대출의 위험가중치를 내년부터 3배로 강화하기로 했습니다.",
    "items": [
     {
-     "title": "DL케미칼, 여천NCC 주식 1조1천742억원에 추가취득…지분율 50%",
-     "summary": "코스피 상장사 DL[000210]은 자회사인 DL케미칼이 석유화학제품 제조업 업체 여천NCC의 주식 6천213만6천846주를 ...",
+     "title": "美 11월 CPI 3.7% 상승…연준 내년 2~3차례 추가 인상 시사",
+     "summary": "미국 11월 소비자물가가 전년 대비 3.7% 올라 예상치에 부합했으나 근원 물가 압력이 지속돼 연준이 내년 2~3차례 추가 금리인상을 예고했다.",
+     "source": "한국경제, 경향신문, 연합뉴스",
+     "id": 496,
+     "link": "https://www.hankyung.com/article/2026121030937"
+    },
+    {
+     "title": "뉴욕증시, AI 과잉투자·금리 공포에 급락…나스닥 2%대 하락",
+     "summary": "연준의 매파적 기조와 AI 인프라 투자 자금조달 우려가 겹치며 S&P500이 2% 넘게 하락하고 나스닥 100이 큰 폭으로 떨어졌다.",
+     "source": "NYT, 블룸버그, 가디언",
+     "id": 183,
+     "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+    },
+    {
+     "title": "코스피, '네 마녀의 날'에도 1.7% 상승 2500선 회복",
+     "summary": "선물·옵션 동시 만기와 지수 정기변경 변수에도 외국인 매수세에 힘입어 코스피가 5350선으로 올라섰다.",
+     "source": "매일경제",
+     "id": 498,
+     "link": "https://www.mk.co.kr/news/stock/12231320"
+    },
+    {
+     "title": "DL케미칼, 여천NCC 지분 50%로 확대…1조1742억 추가 취득",
+     "summary": "DL케미칼이 여천NCC 주식 6213만주를 1조1742억원에 추가 취득해 지분율을 50%로 높였다.",
      "source": "연합뉴스",
+     "id": 3,
      "link": "https://www.yna.co.kr/view/AKR20261210184200008"
     },
     {
-     "title": "코스피 급등에 불안했다는 李대통령…“한국 증시 여전히 저평가”",
-     "summary": "이재명 대통령이 국내 주식시장에 대해 여전히 저평가돼 있다며 자본시장 정상화를 핵심 경제 정책으로 꼽았다. 코스피가 당초 예상보다 빠르게 상승해 불안감을 느끼기도 했다면서도 구조적..",
-     "source": "매일경제",
-     "link": "https://www.mk.co.kr/news/economy/12231428"
+     "title": "DL이앤씨, 기후변화 대응 평가 CDP 최고 'A등급' 획득",
+     "summary": "DL이앤씨가 탄소정보공개프로젝트(CDP) 기후변화 대응 부문에서 최고 등급인 A등급을 받았다.",
+     "source": "한겨레",
+     "id": 42,
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291508.html"
     },
     {
-     "title": "US Stocks Fall With Rate-Hike Bets Reinforced, AI Fears Renewed",
-     "summary": "US stocks fell after an in-line inflation report bolstered the case for the Federal Reserve to keep raising interest rat…",
-     "source": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment"
-    },
-    {
-     "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-     "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federa…",
-     "source": "The Guardian",
-     "link": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
-    },
-    {
-     "title": "US inflation held steady at 3.7% in November",
-     "summary": "Persistent price pressures bolster bets on further interest rate increases by Federal Reserve",
-     "source": "Financial Times",
-     "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1"
-    },
-    {
-     "title": "Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street",
-     "summary": "",
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878"
-    },
-    {
-     "title": "미국 기준금리 내년 2~3차례 더 올린다",
-     "summary": "연준, 0.25%P↑…주요국 동참 기조세계 경제 위축 땐 국내 수출 타격취약계층 부담 덜 재정 정책 필요미국 중앙은행인 연방준비제도(Fed)가 9일(현지시간) 기준금리를 올리면서 내년에도 두세 차례 기준금리를 더 인…",
+     "title": "한국 인구 2075년 고령층 50% 육박…감소 시점 10년 늦춰져",
+     "summary": "통계청 장래인구추계에서 2075년 65세 이상 인구 비중이 50%에 달하고 인구 감소 시작 시점이 2030년으로 10년 연기됐다.",
      "source": "경향신문",
-     "link": "https://www.khan.co.kr/article/202612102026035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+     "id": 46,
+     "link": "https://www.khan.co.kr/article/202612102125005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "주담대 4억·고가주택 25억 초과 대출 내년부터 가중치 3배 강화",
+     "summary": "금융당국이 고액 주택담보대출과 고가주택 담보대출의 위험가중치를 3배로 높여 대출 심사를 강화하기로 했다.",
+     "source": "경향신문",
+     "id": 294,
+     "link": "https://www.khan.co.kr/article/202612102106005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
     }
    ]
   },
   {
    "topic": "코인·금·환율",
-   "overview": "AI 요약에서 빠져 원문 헤드라인으로 보충했습니다.",
-   "backfilled": true,
+   "overview": "미국 11월 CPI 발표 후 연준 추가 인상 전망에 달러 인덱스가 21개월 고점으로 치솟으며 비트코인이 4만7000달러 아래로 하락했습니다. 달러 강세와 금리 인상 부담으로 국제 금값이 2.3% 급락해 온스당 2000달러 선을 내줬습니다. 원/달러 환율은 달러 강세에도 당국 개입 경계와 수출업체 네고 물량으로 1321원대에서 제한적 등락에 그쳤습니다. ING는 연준 금리인상 사이클 마무리 시점인 내년 2분기부터 금값이 본격 회복세로 전환할 것으로 전망했습니다. 이더리움은 양자내성 합의 알고리즘 '오빗' 개발을 가속화하기 위해 비핵심 업그레이드를 보류했습니다. 나스닥은 2027년 토큰화 주식 거래소 출범을 추진합니다.",
    "items": [
     {
-     "title": "[속보] 비트코인 4만7000달러대 하락",
-     "summary": "10일(현지시각) 코인마켓캡에 따르면 비트코인(BTC)은 전일 대비 5.50% 하락한 4만7749달러에 거래되고 있다. 최근 1시간 동안 1.39% 하락했으며 일주일간 하락률은 9.40%에 달한다. 비트코인 시가총액…",
-     "source": "블록미디어",
-     "link": "https://www.blockmedia.co.kr/archives/1177583?utm_source=general&utm_medium=rss"
+     "title": "비트코인 4만7000달러 붕괴…연준 금리인상·달러 강세 직격탄",
+     "summary": "미국 11월 CPI 발표 후 연준 추가 인상 전망에 달러 인덱스가 21개월 고점으로 치솟으며 비트코인이 4만7000달러 아래로 하락했다.",
+     "source": "코인데스크, 디크립트, 코인텔레그래프",
+     "id": 425,
+     "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-     "title": "Here’s what happened in crypto today",
-     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price,…",
-     "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "국제 금값 2.3% 급락…달러 강세·금리 인상 부담",
+     "summary": "연준 매파 기조와 달러 초강세로 금 현물 가격이 2주래 최대 일일 낙폭을 기록하며 온스당 2000달러 선을 내줬다.",
+     "source": "로이터, 블룸버그, 야후파이낸스",
+     "id": 72,
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5"
     },
     {
-     "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-     "summary": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, A…",
-     "source": "Decrypt",
-     "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase"
+     "title": "원/달러 환율 1321.2원 소폭 상승…美 금리인상에도 제한적 상승",
+     "summary": "달러 강세에도 당국 개입 경계와 수출업체 네고 물량에 원/달러 환율이 1321원대에서 제한적 등락에 그쳤다.",
+     "source": "연합뉴스, 연합인포맥스, 산경투데이",
+     "id": 71,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TFQ2dUtsT3ZWaDdWUVp4UHBKSTJpdXNZbUNuNjEtd2hjeGhXVGVoVXpuQWhWckFFX0loQ3BjOGhkcFFFODhUT3hYaUc4WHpJZzliMXVXajNlY3PSAWBBVV95cUxPengwd3d4eGlHQ3JHRElkckNnR2RuRC1ibkVLMjg2eWJzd1dybjJQa2hDZ3duZm9uQkZSbVhhc1pXV2VCdVU0Z0FTZWo5SEstenBsTFBWanlxWHZzWjBsR1M?oc=5"
     },
     {
-     "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-     "summary": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin…",
-     "source": "Decrypt",
-     "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc"
+     "title": "ING \"국제 금값 내년 2분기부터 본격 회복세 전환\"",
+     "summary": "ING가 연준 금리인상 사이클 마무리 시점인 내년 2분기부터 금값이 구조적 상승 추세로 돌아설 것으로 전망했다.",
+     "source": "글로벌이코노믹",
+     "id": 70,
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2c2SEZEcDFNemYzNXlFdkxHMWo3MDQzTks0MlJJYmw5U0tpTng2TGs2dTRraTRLRXJYNFNHREgydFdYMTRvbE9NZXkxX2N4VmdZVVpRVkc3WWdodEJyb3NOMlp5N3hpTm5DTXVzR1NWeHNTLUc3emVkVlNVdHllMDhB?oc=5"
     },
     {
-     "title": "Crypto Regulation Explained",
-     "summary": "Crypto Regulation 101 explains how rules apply to digital assets. It covers why regulation matters, how assets are class…",
-     "source": "The Block",
-     "link": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172"
+     "title": "이더리움, 양자내성 합의 '오빗' 위해 비핵심 업그레이드 연기",
+     "summary": "비탈릭 부테린이 양자컴퓨터 위협에 대비한 포스트퀀텀 합의 알고리즘 '오빗' 개발을 가속화하기 위해 H* 포크의 비핵심 업그레이드를 보류한다고 밝혔다.",
+     "source": "더블록",
+     "id": 195,
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"
     },
     {
-     "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
-     "summary": "Bitcoin Magazine Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Senator…",
-     "source": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold"
+     "title": "나스닥 2027년 토큰화 주식 거래소 출범 추진",
+     "summary": "나스닥이 상장기업이 주식 토큰화 여부를 직접 결정할 수 있는 디지털 자산 거래 플랫폼을 2027년 선보일 계획이다.",
+     "source": "코인텔레그래프",
+     "id": 193,
+     "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ]
   },
   {
    "topic": "문화예술",
-   "overview": "국내에서는 뮤지컬 '시카고' 26주년 공연 개막과 LG아트센터 2027 시즌 라인업 공개, 최경 경주교동법주 보유자 별세 등 공연·전통예술 소식이 주를 이뤘습니다. 해외에서는 프리즈 LA 임팩트 프라이즈 수상, 베니스비엔날레 영국관 작가 선정, 터너·랄란 경매 기록, 필라델피아 미술관 이집트관 재개관, 리야드 아트 공공미술 위촉 등 미술시장·기관·비엔날레 동향이 활발했습니다.",
+   "overview": "국내에서는 조선일보 신춘문예가 AI 작성 응모작을 전량 탈락시켰고, 뮤지컬 '시카고'가 26년 만에 1729회 공연을 돌파하며 개막했습니다. 연극 '안티고네'는 원로배우 이호재 별세로 중단됐다가 남기애 합류로 17일 재개되며, 제12회 '청계천의 빛' 축제가 발달장애 작가 작품전과 함께 개막했습니다. 해외에서는 영국 작가 시메온 바클레이가 퍼포먼스 시 'The Ruin'으로 2026 터너상을 수상했고, 프랭크 게리 설계의 구겐하임 아부다비가 20년 만에 개관했습니다. 크리스티와 소더비 런던 올드마스터 경매가 전년 대비 큰 폭 상승세를 기록했으며, 사우디 리야드 아트는 비전 2030 일환으로 12점의 공공미술 영구 설치를 위촉했습니다.",
    "items": [
     {
-     "title": "뮤지컬 '시카고' 26주년 공연 개막…브로드웨이 데뷔 아이비·최정원 출연",
-     "summary": "2000년 초연 이후 1,729회 공연, 180만 관객을 모은 '시카고'가 LG아트센터에서 개막했으며, 브로드웨이 데뷔한 아이비와 26년 개근 최정원이 주연을 맡았습니다.",
-     "source": "연합뉴스, 뉴시스, 한국경제",
-     "id": 373,
+     "title": "조선일보 신춘문예, AI 작성 응모작 전량 탈락 처리",
+     "summary": "2027년 조선일보 신춘문예 8개 부문 1만57편 접수 중 AI가 쓴 글은 모두 탈락시켰으며, 역대 최다였던 작년보다 응모작이 감소했다.",
+     "source": "조선일보",
+     "id": 49,
+     "link": "https://www.chosun.com/culture-life/culture_general/2026/12/11/JXZYQQS2VBBGXPYYPTGNSUXJ2M/"
+    },
+    {
+     "title": "뮤지컬 '시카고' 26년 만에 1729회 공연 돌파하며 개막",
+     "summary": "2000년 초연 이후 누적 관객 180만 명을 넘긴 국내 대표 스테디셀러 '시카고'가 LG아트센터 서울에서 5일 개막해 13일까지 프레스콜을 진행했다.",
+     "source": "연합뉴스, 뉴시스",
+     "id": 485,
      "link": "https://www.yna.co.kr/view/AKR20261210187600005"
     },
     {
-     "title": "LG아트센터 2027 시즌 'CoMPAS 27' 라인업 공개…하루키 첫 연극·보르도 발레 내한",
-     "summary": "무라카미 하루키 원작 첫 연극, 보르도 국립 오페라 발레 '노트르담 드 파리' 국내 초연 등 무용 3편, 연극 5편, 음악 3편 등 총 13편을 내년 3월부터 11월까지 선보입니다.",
-     "source": "뉴시스",
-     "id": 500,
-     "link": "https://www.newsis.com/view/NISX20261210_0003904309"
-    },
-    {
-     "title": "APEC·세계유산위 만찬주 빚은 최경 '경주교동법주' 보유자 별세",
-     "summary": "국가무형유산 경주교동법주 보유자 최경 씨가 82세로 별세했으며, 평생 전통주 계승과 후계자 양성에 힘썼습니다.",
-     "source": "뉴시스, 연합뉴스",
-     "id": 396,
-     "link": "https://www.newsis.com/view/NISX20261210_0003904323"
-    },
-    {
-     "title": "픽사 출신 에릭 오 감독, 서울시무용단 '스노우볼링'에 캐릭터 '오스' 협업",
-     "summary": "아카데미 후보작 감독 에릭 오가 한국무용과 협업해 신작 '스노우볼링'에 대표 캐릭터 오스를 출연시킵니다.",
+     "title": "연극 '안티고네' 고 이호재 별세로 중단 뒤 남기애 합류해 17일 재개",
+     "summary": "예언자 테이레시아스 역을 맡았던 원로배우 이호재 별세로 잠정 중단됐던 국립극단 '안트로폴리스V-안티고네/에필로그'가 후배 남기애 캐스팅으로 17일 공연을 재개한다.",
      "source": "헤럴드경제",
-     "id": 397,
-     "link": "https://biz.heraldcorp.com/article/10966136"
+     "id": 502,
+     "link": "https://biz.heraldcorp.com/article/10966124"
     },
     {
-     "title": "피델리스 조셉, 2027 프리즈 LA 임팩트 프라이즈 수상…2만5천달러·개인 부스 제공",
-     "summary": "뉴헤이븐 기반 작가 피델리스 조셉이 프리즈 LA 임팩트 프라이즈를 수상해 2만5천달러 지원금과 페어 내 솔로 부스를 받게 됐습니다.",
-     "source": "ARTnews",
-     "id": 200,
-     "link": "https://www.artnews.com/art-news/news/fidelis-joseph-2027-frieze-la-impact-prize-industry-moves-1234810179/"
+     "title": "제12회 '청계천의 빛' 축제 11일 개막…발달장애 작가 작품도 전시",
+     "summary": "서울 중구 청계광장 일대에서 18m 트리와 꿈빛 기차, 시민 꿈 메시지 LED 전광판, 발달장애 작가 작품전이 연말까지 이어진다.",
+     "source": "경향신문",
+     "id": 45,
+     "link": "https://www.khan.co.kr/article/202612102059015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
     },
     {
-     "title": "마크 레키, 2028 베니스비엔날레 영국관 대표 작가 선정",
-     "summary": "브리티시 카운슬이 마크 레키를 제62회 베니스비엔날레 영국관 대표로 선정했으며, 2013년 제53회 참여 이후 전체 파빌리온을 맡게 됐습니다.",
-     "source": "Artforum",
-     "id": 202,
-     "link": "https://www.artforum.com/news/mark-leckey-to-represent-great-britain-at-venice-biennale-1234765522/"
+     "title": "시메온 바클레이, 퍼포먼스 시 'The Ruin'으로 2026 터너상 수상",
+     "summary": "허더즈필드 출신 리즈 기반 작가 시메온 바클레이가 M62 고속도로 야간 운전을 다룬 1시간짜리 시 퍼포먼스로 영국 최고 미술상 터너상을 수상했다.",
+     "source": "The Guardian, BBC",
+     "id": 231,
+     "link": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize"
     },
     {
-     "title": "터너 회화 4,550만달러·랄란 양 경매 기록 경신…필립스 시계 경매 1억1,010만달러",
-     "summary": "터너 '로마 풍경'이 런던 경매에서 4,550만달러, 랄란 형제 양 조각이 추정가 초과 낙찰됐으며, 필립스 시계 경매는 역대 최대 1억1,010만달러를 기록했습니다.",
-     "source": "Artnet News, ARTnews",
-     "id": 321,
-     "link": "https://news.artnet.com/market/jmw-turner-auction-record-2847316"
+     "title": "프랭크 게리 설계 구겐하임 아부다비, 20년 만에 사디야트 섬에서 개관",
+     "summary": "2006년 최초 공개 후 공사 지연을 겪던 게리의 마지막 주요 미술관 프로젝트인 구겐하임 아부다비가 11일 대중에게 문을 열었다.",
+     "source": "Dezeen",
+     "id": 111,
+     "link": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/"
     },
     {
-     "title": "필라델피아 펜 뮤지엄, 6,230만달러 투입 이집트관 전면 재개관",
-     "summary": "펜실베이니아대 박물관이 1,000점 소장 이집트 유물 전시실을 6,230만달러 프로젝트로 전면 개편해 공개했습니다.",
-     "source": "The Art Newspaper",
-     "id": 352,
-     "link": "https://www.theartnewspaper.com/2026/12/09/philadelphias-penn-museum-unveils-radical-overhaul-of-its-ancient-egypt-displays"
+     "title": "크리스티·소더비 런던 올드마스터 경매, 전년 대비 큰 폭 상승세 기록",
+     "summary": "터너 '로마, 마운트 아벤틴에서'가 기대치에 미치지 못했으나 양사 올드마스터 세일 모두 전년 동기 대비 상당한 매출 증가를 보였다.",
+     "source": "The Art Newspaper, ARTnews",
+     "id": 238,
+     "link": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys"
+    },
+    {
+     "title": "리야드 아트, 사우디 비전 2030 일환으로 12점 공공미술 영구 설치 위촉",
+     "summary": "리야드 왕립위원회 주도로 지역·국제 작가 12명의 대형 공공미술이 리야드 주요 교통 축에 설치될 예정이다.",
+     "source": "ArtAsiaPacific",
+     "id": 254,
+     "link": "https://www.artasiapacific.com/news/riyadh-art-announces-12-public-art-commissions/"
     }
    ]
   },
   {
    "topic": "AI",
-   "overview": "",
+   "overview": "국회는 AI를 이용한 수능·세무사시험 등 부정행위 시 10년간 응시를 제한하는 법안을 본회의에서 통과시켰습니다. 대학 교수들은 생성형 AI 확산으로 학생 과제와 졸업논문의 AI 작성 여부 판별이 어려워져 검증 업무 과부하를 호소했습니다. 안민석 경기도교육감은 AI가 대체할 수 없는 배움을 지키는 'AI 프리 스쿨' 구상을 제시했습니다. 오픈AI는 개인 AI 에이전트 '닷츠'로 사용자 대신 전화 걸기 기능을 소규모 테스트 중이며, 16개 AI 에이전트 협업으로 마쓰다 자동차 공기저항을 9.3% 감축하는 설계안을 도출했습니다. 구글은 제미나이 노트북을 제미나이 4 모델로 이관해 환각을 93% 감소시켰고, 크롬에 제미나이 스킬 자동 적용과 참조 파일 첨부 기능을 추가했습니다. 신스아이디 디텍터에 C2PA 콘텐츠 자격증명 검증과 Verify AI API를 출시했으며, 앤트로픽은 클로드 '익스플로어' 베타를 통해 조직 내 아티팩트 공유·수정·재사용을 지원합니다.",
    "items": [
     {
-     "title": "국회, 수능·국가시험 AI 부정행위 10년 응시제한법 통과…올해 수능부터 소급 적용",
-     "summary": "국회 본회의에서 AI를 이용한 수능·세무사시험 등 국가시험 부정행위자에게 10년간 응시 자격을 제한하는 법안이 통과돼 올해 수능부터 소급 적용됩니다.",
-     "source": "KBS 뉴스, 한겨레, 연합뉴스TV",
+     "title": "국회, 수능·세무사시험 등 'AI 커닝' 적발 시 10년 응시제한 법안 본회의 통과",
+     "summary": "AI를 이용한 부정행위(커닝·대리시험) 시 대학수학능력시험 등 국가시험 응시를 10년간 제한하는 법안이 10일 국회 본회의를 통과해 올해 수능부터 소급 적용된다.",
+     "source": "KBS 뉴스, 연합뉴스, 한겨레",
      "id": 25,
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uMUdzWTdyN0s1MHRMUnNndnIzU21GalRHVUs4a25XX1lyNHJaS2ZTRFh5bnB1cDM2b1hoVnYtOTNKczQxUzJkemltZV8xWUN3S0N2VGx4QU80dmM?oc=5"
     },
     {
-     "title": "세무사시험 수석 합격자 'AI 커닝' 혐의 경찰 출석…부정행위 수법 시연 협의",
-     "summary": "올해 세무사시험 수석 합격자가 AI 부정행위 혐의로 경찰에 출석해 수법을 시연하기로 협의했습니다.",
-     "source": "연합뉴스, MBC 뉴스",
-     "id": 152,
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kRXR1cE1sdTE4Y2RVWWNiVTcyLUVZdm02VTNtNnBHM1hObEdIamltZHNvaUUwQS10TUpFeW1DVFhSYnFmSUZaMnZwRVhfX0pHWkJrRVJlYTl2c3PSAWBBVV95cUxNRFpnUVkwSGh0Z1dKR1R0dzhkYy15V3lsNS1NQ2JRTVczakM0cGZjc21ON0d3QXJySmxna19fNkhMWWQ0OFREZUROYndGdDdiaUZOck1jc1Y0Rk9pRUdoVE8?oc=5"
-    },
-    {
-     "title": "대학교수들 과제부터 졸업논문까지 AI 검증에 '고통'…교육 현장 혼란 가중",
-     "summary": "교수들이 학생 과제·졸업논문 AI 작성 여부 검증에 어려움을 겪고 있으며, AI 탐지 도구 신뢰성 문제로 교육 현장 혼란이 커지고 있습니다.",
+     "title": "대학 교수들, 과제부터 졸업논문까지 AI 검증에 '고통' 호소",
+     "summary": "생성형 AI 확산으로 학생 과제·졸업논문에서 AI 작성 여부 판별이 어려워져 교수들이 검증 업무 과부하를 겪고 있다.",
      "source": "동양일보",
      "id": 26,
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxUkNtRmpDNEZuMnlBV3FWMFFhdVdLcTNkZ0xDbll5TkRtRnV4WnBZN0Z5VzJLcks5T3F2VEkySkpWU2Znbk0zc3B1ZXBQTmMtZThUYklzczBSVlRHdzlZRGhpNEhaSURNTDBz?oc=5"
     },
     {
-     "title": "안민석 경기도교육감 'AI 프리 스쿨' 구상…AI 시대 교육 본질 지키기 논의",
-     "summary": "안민석 경기도교육감이 국내외 석학·학생·학부모·교직원과 함께 AI가 대체할 수 없는 배움의 본질을 지키는 'AI 프리 스쿨'을 제안했습니다.",
+     "title": "안민석 경기도교육감, 'AI 프리 스쿨' 구상 제시…AI 대체 불가능한 배움 강조",
+     "summary": "AI 시대에도 교육이 지켜야 할 본질을 논의하기 위해 국내외 석학·학생·학부모·교직원이 모인 자리에서 AI가 대신할 수 없는 배움을 지키는 'AI 프리 스쿨' 개념을 제안했다.",
      "source": "오마이뉴스",
      "id": 50,
      "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293367"
     },
     {
-     "title": "오픈AI, 개인 AI 에이전트 '닷츠'로 사용자 대신 전화 걸기 기능 소규모 테스트",
-     "summary": "오픈AI가 '닷츠(Dots)'를 통해 사용자 대신 전화를 걸어 업무를 처리하는 기능을 소규모 그룹 대상으로 테스트 중이며, 통화 시 AI임을 고지합니다.",
-     "source": "AI타임스, OpenAI",
-     "id": 7,
+     "title": "오픈AI, 개인 AI 에이전트 '닷츠'로 사용자 대신 전화 걸기 소규모 테스트",
+     "summary": "오픈AI가 '닷츠(Dots)'를 통해 AI가 사용자 대신 전화를 걸어 업무를 처리하는 기능을 소규모 그룹 대상으로 시험 중이며, 통화 시 AI임을 고지한다고 밝혔다.",
+     "source": "AI타임스",
+     "id": 137,
      "link": "https://www.aitimes.com/news/articleView.html?idxno=218311"
     },
     {
-     "title": "앤트로픽, 클로드 '익스플로어' 공개…조직 내 업무용 앱·대시보드 공유·재사용",
-     "summary": "앤트로픽이 클로드로 만든 업무 도구 '아티팩트'를 조직 내에서 찾아 수정·재사용하는 '익스플로어' 베타 버전을 팀·엔터프라이즈 고객과 일반 공개했습니다.",
+     "title": "오픈AI, 16개 AI 에이전트 협업으로 마쓰다 자동차 공기저항 9.3% 감축 설계안 도출",
+     "summary": "범용 AI의 추론·코딩·도구 활용 능력을 자동차 공기역학 설계에 적용해 그릴-보닛 사이 전면 패널 형상 최적화로 공기저항을 9.3% 줄이는 시뮬레이션 결과를 얻었다.",
      "source": "AI타임스",
-     "id": 137,
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218312"
-    },
-    {
-     "title": "구글, 검색에 '나노 바나나 3' 이미지 모델 탑재…단계별 편집·투명 배경 지원",
-     "summary": "구글이 검색창에서 직접 이미지 생성·편집 가능한 '나노 바나나 3'를 선보이며 정밀한 단계별 편집과 투명 배경을 지원합니다.",
-     "source": "Google AI",
-     "id": 261,
-     "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
-    },
-    {
-     "title": "오픈AI-마쓰다, AI 에이전트 16개 협업으로 자동차 공기저항 9.3% 감소 설계안 도출",
-     "summary": "오픈AI가 마쓰다와 공동 연구해 16개 AI 에이전트가 설계·시뮬레이션·분석·수정을 반복해 전면 패널 형상 최적화로 공기저항 9.3% 감소를 달성했습니다.",
-     "source": "AI타임스, OpenAI",
-     "id": 376,
+     "id": 488,
      "link": "https://www.aitimes.com/news/articleView.html?idxno=218296"
     },
     {
-     "title": "뉴럴링크 BCI 임상시험 참가자, 가정에서 생각만으로 로봇 팔 조종해 자립 식사 성공",
-     "summary": "뉴럴링크 임상시험 '컨보이' 참가자가 엔지니어 지원 없이 집에서 생각만으로 로봇 팔을 움직여 식사하는 데 성공했으며, FDA 승인으로 가정 내 자립 사용 범위가 확대됐습니다.",
+     "title": "구글, 제미나이 노트북을 제미나이 4 모델로 이관…환각 93% 감소 주장",
+     "summary": "노트북LM으로 불리던 제미나이 노트북을 최신 제미나이 4 모델로 마이그레이션해 환각 현상을 93% 줄였다고 발표했다.",
+     "source": "Ars Technica",
+     "id": 146,
+     "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+    },
+    {
+     "title": "구글 크롬, 제미나이 스킬 자동 적용·참조 파일 첨부 기능 추가",
+     "summary": "크롬에서 저장된 제미나이 스킬을 자동 적용하고, 채팅으로 스킬을 만들며 지침과 함께 참조 파일을 추가할 수 있게 됐다.",
+     "source": "TechCrunch",
+     "id": 15,
+     "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+     "title": "구글, 신스아이디 디텍터에 C2PA 콘텐츠 자격증명 검증·Verify AI API 출시",
+     "summary": "신스아이디 디텍터가 C2PA 표준 메타데이터를 확인하고, 새로운 Verify AI API를 통해 AI 생성 콘텐츠 식별 기능을 확장했다.",
+     "source": "Google AI",
+     "id": 10,
+     "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+     "title": "앤트로픽, 클로드 '익스플로어(Explore)' 베타 출시…조직 내 아티팩트 공유·수정·재사용 지원",
+     "summary": "직원들이 만든 클로드 앱·대시보드 등 아티팩트를 조직 내에서 찾아 재사용하고 자기 업무에 맞게 수정할 수 있는 '익스플로어'를 팀·엔터프라이즈 고객과 일반 공개 페이지로 베타 제공한다.",
      "source": "AI타임스",
-     "id": 259,
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218307"
+     "id": 263,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218312"
     }
    ]
   },
   {
    "topic": "정치·사회",
-   "overview": "국회가 헌정 사상 처음으로 조희대 대법원장 탄핵소추안을 가결해 권한대행 체제로 전환됐고, 여야는 '사법부 독립 훼손' 대 '정치적 편향 시정'으로 맞섰다. 한준호 행정안전부 장관 후보자는 청와대 관계자 추정 인물과의 문자 메시지, 골수 기증 경력 진위, 뉴스타파 보도 무마 청탁 의혹 등으로 청문회에서 집중 추궁을 받았다. 임웅순 외교부 장관 후보자 청문회에서도 조 대법원장 탄핵을 둘러싼 공방이 이어졌다.",
+   "overview": "국회가 헌정 사상 처음으로 대법원장 탄핵소추안을 가결해 헌법재판소가 본격 심리에 착수했습니다. 한준호 행안부 장관 후보자는 청와대 추정 인사와 문자메시지 주고받은 사실, 골수기증 진위 논란, 뉴스타파 청탁 의혹 등으로 청문회에서 난타를 당했습니다. 여당은 조희대 대법원장의 탄핵 반박 입장문에 대해 '변명 아닌 반성문 내라'고 압박했고, 임웅순 외교부 장관 후보자 청문회에서도 여야가 탄핵 정국을 두고 공방을 벌였습니다.",
    "items": [
     {
-     "title": "국회, 조희대 대법원장 탄핵소추안 가결…헌정사 최초 대법원장 탄핵",
-     "summary": "더불어민주당 주도로 발의된 탄핵소추안이 본회의에서 통과돼 조 대법원장 직무가 정지되고 천대엽 대법관이 권한대행을 맡게 됐다.",
+     "title": "국회, 헌정 사상 첫 대법원장 탄핵소추 가결…헌재 심판 개시",
+     "summary": "국회 본회의에서 조희대 대법원장 탄핵소추안이 통과돼 헌법재판소가 주심 재판관을 배당하고 본격 심리에 착수했다.",
      "source": "연합뉴스, 한겨레, 경향신문",
-     "id": 177,
-     "link": "https://en.yna.co.kr/view/AEN20261210005054315"
+     "id": 6,
+     "link": "https://www.yna.co.kr/view/AKR20261210200800004"
     },
     {
-     "title": "한준호 행안부 장관 후보자, '청와대 관계자 문자·골수기증·뉴스타파 청탁' 3중 의혹",
-     "summary": "청문회 중 청와대 참모로 추정되는 인물과 '상황 어떤가요·잘하고 계셔요' 문자 주고받은 사실이 포착됐고, 과거 골수 기증 주장은 성분헌혈로 확인됐으며, 뉴스타파 보도 무마 청탁 의혹도 제기됐다.",
+     "title": "한준호 행안부 장관 후보자, 청와대 추정 인사와 문자·골수기증 진위·뉴스타파 청탁 의혹로 청문회 난타",
+     "summary": "한 후보자가 청문회 중 청와대 관계자로 추정되는 인물과 문자메시지를 주고받은 사실이 포착됐고, 과거 골수 기증 주장이 성분헌혈로 확인돼 사과했으며, 뉴스타파 보도 무마 청탁 의혹도 제기됐다.",
      "source": "연합뉴스, 한겨레, 경향신문",
-     "id": 5,
+     "id": 135,
      "link": "https://www.yna.co.kr/view/AKR20261210205100001"
     },
     {
-     "title": "임웅순 외교부 장관 후보자 청문회, 조희대 탄핵 공방으로 파행",
-     "summary": "야당은 탄핵을 '삼권분립 사망'이라 비판하고 여당은 '내로남불'이라 맞서며 북핵·외교 현안 질의는 뒷전으로 밀렸다.",
+     "title": "여당, 조희대 대법원장 탄핵 반박에 '변명 아닌 반성문 내라' 압박",
+     "summary": "더불어민주당이 조 대법원장의 탄핵사유 반박 입장문에 대해 '반헌법적 정치행위'라 규정하며 반성문 제출을 요구했다.",
      "source": "연합뉴스",
-     "id": 257,
-     "link": "https://www.yna.co.kr/view/AKR20261210104852001"
+     "id": 486,
+     "link": "https://www.yna.co.kr/view/AKR20261210201300001"
     },
     {
-     "title": "민주당 윤리심판원, 최민희 최고위원 '당원권 정지 2년' 재심 21일 개최",
-     "summary": "언행 논란으로 중징계를 받은 최민희 최고위원에 대한 재심 심의가 오는 21일 열릴 예정이다.",
+     "title": "임웅순 외교부 장관 후보자 청문회서도 여야 '조희대 탄핵' 공방 재연",
+     "summary": "임 후보자 인사청문회에서 야당은 '삼권분립 사망'을, 여당은 '내로남불'을 주장하며 탄핵 정국 공방이 외교안보 검증으로 번졌다.",
      "source": "연합뉴스",
-     "id": 135,
-     "link": "https://www.yna.co.kr/view/AKR20261210204200001"
+     "id": 378,
+     "link": "https://www.yna.co.kr/view/AKR20261210104852001"
     }
    ]
   },
   {
    "topic": "IT·과학",
-   "overview": "AI 요약에서 빠져 원문 헤드라인으로 보충했습니다.",
-   "backfilled": true,
+   "overview": "엔비디아 젠슨 황 CEO가 연봉을 1달러로 삭감하고 하원 청문회에 출석해 중국 반도체 유출 의혹 관련 보안 강화 조치를 발표했습니다. 정부는 LG CNS, LG에너지솔루션, LG전자 해킹 사고에 대한 민관합동조사단을 구성해 원인 규명과 재발 방지 대책을 마련합니다. SK하이닉스는 말레이시아에 범용 메모리 패키징 생산거점을 구축해 공급망을 다변화합니다.",
    "items": [
     {
-     "title": "Nvidia Outlines New Risks to Its Business in Filing",
-     "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additi…",
-     "source": "NYT",
+     "title": "엔비디아 젠슨 황, 연봉 1달러 삭감·하원 청문회 출석…中 반도체 유출 의혹 대응",
+     "summary": "젠슨 황 CEO가 보상 체계를 기본급 1달러로 전환하고 하원 정보위 비공개 청문회에서 중국 반도체 밀반출 의혹 관련 보안 강화 조치를 발표했다.",
+     "source": "블룸버그, NYT, BBC",
+     "id": 57,
      "link": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
     },
     {
-     "title": "정부, LG 계열사 해킹 조사 착수…민관합동조사단 구성",
-     "summary": "정부가 LG CNS와 LG에너지솔루션[373220], LG전자[066570]에서 발생한 사이버 침해 사고와 관...",
-     "source": "연합뉴스",
-     "link": "https://www.yna.co.kr/view/AKR20261210188800017"
+     "title": "정부, LG CNS·LG엔솔·LG전자 해킹 민관합동조사단 구성",
+     "summary": "과기정통부가 LG 계열 3사 사이버 침해 사고에 대한 민관합동조사를 착수해 원인 규명과 재발 방지 대책을 마련한다.",
+     "source": "한겨레, 연합뉴스",
+     "id": 169,
+     "link": "https://www.hani.co.kr/arti/economy/it/1291505.html"
     },
     {
-     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-     "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss"
+     "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 생산거점 구축",
+     "summary": "SK하이닉스가 말레이시아에 후공정 패키징 시설을 신설해 범용 메모리 공급망을 다변화한다.",
+     "source": "연합뉴스",
+     "id": 391,
+     "link": "https://www.yna.co.kr/view/AKR20261210187800003"
     }
    ]
   },
   {
    "topic": "스포츠",
-   "overview": "",
+   "overview": "배드민턴 세계 1위 안세영이 BWF 월드투어 파이널스 조별리그에서 2연승을 거두며 단일 시즌 12승 기록에 도전합니다. 대한항공 신인 세터 송정민이 18세 나이로 데뷔전 승부처에 투입돼 팀의 연패 탈출에 기여했습니다.",
    "items": [
     {
-     "title": "안세영, 배드민턴 왕중왕전 조별리그 2연승…단일 시즌 12승 도전 청신호",
-     "summary": "세계랭킹 1위 안세영(삼성생명)이 BWF 월드투어 파이널스 조별리그에서 2승을 거두며 역대 최초 단일 시즌 12회 우승에 한 발 다가섰다.",
+     "title": "안세영, 배드민턴 왕중왕전 조별리그 2연승…단일 시즌 12승 도전",
+     "summary": "세계 1위 안세영이 BWF 월드투어 파이널스 조별리그에서 2승을 거두며 사상 첫 단일 시즌 12회 우승 기록에 한 발 다가섰다.",
      "source": "연합뉴스",
      "id": 32,
      "link": "https://www.yna.co.kr/view/AKR20261210105851007"
     },
     {
-     "title": "대한항공 신인 세터 송정민 당찬 데뷔전…한선수도 \"잘했다\"",
-     "summary": "남자 프로배구 대한항공 신인 세터 송정민(18)이 승부처 코트에 깜짝 투입돼 팀의 연패 탈출에 힘을 보태며 당...",
+     "title": "대한항공 신인 세터 송정민, 데뷔전 승부처 투입…연패 탈출 기여",
+     "summary": "18세 신인 세터 송정민이 중요한 세트 코트에 들어가 팀 승리를 돕고 선배 한선수로부터 '잘했다'는 평가를 받았다.",
      "source": "연합뉴스",
-     "id": 275,
+     "id": 280,
      "link": "https://www.yna.co.kr/view/AKR20261210201500007"
     }
    ]
   }
  ],
  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
- "partial": true,
  "outlets": {
   "국내": [
    "연합뉴스",
@@ -375,20 +387,19 @@
    "경향신문",
    "조선일보",
    "오마이뉴스",
-   "전자신문",
    "블록미디어",
+   "Korea Times",
    "Yonhap English",
-   "이투데이",
-   "IDNFinancials",
-   "Chosunbiz",
-   "CBC뉴스",
+   "글로벌이코노믹",
+   "국제뉴스",
    "연합인포맥스",
+   "이투데이",
+   "Chosunbiz",
    "MBC 뉴스",
-   "남도일보",
+   "CBC뉴스",
    "산경투데이",
    "연합뉴스TV",
-   "서울신문",
-   "주간경향"
+   "서울신문"
   ],
   "미국": [
    "OpenAI",
@@ -406,7 +417,7 @@
    "Interconnects",
    "One Useful Thing",
    "EdSurge",
-   "Korea JoongAng Daily",
+   "Yonhap News Agency",
    "NYT 교육",
    "NYT",
    "Bloomberg",
@@ -441,15 +452,14 @@
    "The Verge",
    "Wired",
    "Ars Technica",
-   "Yonhap News Agency",
-   "USA Today",
-   "The Mighty 790 KFGO",
+   "Korea JoongAng Daily",
+   "World Gold Council",
+   "Fresno Bee",
    "헤럴드경제",
-   "Kitco",
+   "Yahoo Finance",
    "TradingView",
    "매일경제",
-   "Yahoo Finance",
-   "Bloomberg.com"
+   "USA Today"
   ],
   "기타 해외": [
    "Mistral AI",
@@ -488,13 +498,13 @@
    "city": "서울",
    "date": "2026-12-11",
    "sky": "구름 조금",
-   "now": "4°",
+   "now": "3°",
    "lo": "0°",
    "hi": "7°",
    "mood": "어제와 비슷함",
    "diff": "최고 +2°, 최저 −2°",
    "precip": "비 예보(강수확률 45%, 약 0.0mm)",
-   "tomorrow": "대체로 맑음 -3°/5°",
+   "tomorrow": "흐림 -3°/4°",
    "dust": {
     "pm25": 16,
     "pm10": 16,
@@ -504,14 +514,14 @@
   {
    "city": "대구",
    "date": "2026-12-11",
-   "sky": "대체로 맑음",
-   "now": "5°",
+   "sky": "구름 조금",
+   "now": "4°",
    "lo": "3°",
    "hi": "10°",
    "mood": "어제와 비슷함",
    "diff": "최고 +3°, 최저 −2°",
    "precip": "강수 가능성 낮음(0%)",
-   "tomorrow": "흐림 1°/9°",
+   "tomorrow": "대체로 맑음 1°/8°",
    "dust": {
     "pm25": 12,
     "pm10": 14,
@@ -522,13 +532,13 @@
    "city": "LA",
    "date": "2026-12-10",
    "sky": "맑음",
-   "now": "13°",
+   "now": "26°",
    "lo": "12°",
    "hi": "28°",
    "mood": "어제보다 따뜻함",
    "diff": "최고 +2°, 최저 +3°",
    "precip": "강수 가능성 낮음(0%)",
-   "tomorrow": "맑음 11°/24°",
+   "tomorrow": "맑음 11°/23°",
    "dust": {
     "pm25": 20,
     "pm10": 22,
@@ -544,33 +554,33 @@
   },
   {
    "name": "나스닥",
-   "value": "23,727.49",
-   "chg": -1.4
+   "value": "23,383.62",
+   "chg": -2.82
   },
   {
    "name": "S&P 500",
-   "value": "7,147.12",
-   "chg": -1.53
+   "value": "7,062.35",
+   "chg": -2.7
   },
   {
    "name": "원/달러",
-   "value": "1,325.1원",
-   "chg": 0.6
+   "value": "1,328.6원",
+   "chg": 0.86
   },
   {
    "name": "금(온스)",
-   "value": "$3,770.7",
-   "chg": -0.82
+   "value": "$3,722.5",
+   "chg": -2.09
   },
   {
    "name": "비트코인",
-   "value": "$47,572",
-   "chg": -5.65
+   "value": "$47,544",
+   "chg": -5.7
   },
   {
    "name": "이더리움",
-   "value": "$1,456",
-   "chg": -3.54
+   "value": "$1,474",
+   "chg": -2.38
   }
  ],
  "message": {
@@ -579,14 +589,15 @@
  },
  "notices": [],
  "meta": {
-  "articles": 524,
-  "outlets": 112,
+  "articles": 523,
+  "outlets": 110,
   "failed_feeds": [
    "Import AI",
    "토큰포스트",
-   "Hyperallergic"
+   "Hyperallergic",
+   "전자신문"
   ]
  },
  "sent": true,
- "sent_at": "2026-12-10T15:37:10.933403+00:00"
+ "sent_at": "2026-12-10T20:05:39.330282+00:00"
 }
