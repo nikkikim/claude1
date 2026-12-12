@@ -1,0 +1,644 @@
+{
+ "headline": "세르비아 폭발물 공장 대형 폭발로 11명 사망·1600명 부상…벨기에 총리 사임·가자지구 이스라엘 공습 지속",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "overview": "세르비아 국방 공장에서 연쇄 폭발이 발생해 11명이 사망하고 1600여 명이 부상당했으며 당국은 사보타주 가능성을 조사 중입니다. 벨기에 더베버르 총리가 예산안 갈등으로 사임해 정국 불안과 EU 예산 협상 차질이 우려됩니다. 이스라엘 신정부 출범 이틀 만에 가자지구 공습으로 임산부 등 4명이 숨졌고, 후티 반군은 예멘 아덴 해안경비대를 공격해 4명이 사망했습니다. 북한은 일본 홋카이도 장사정 미사일 배치를 중요 표적으로 위협했고, 미 FBI는 북한 국적자 24명을 사이버범죄 혐의로 공개수배했습니다. 호주 전역에 폭염 경보가 발령돼 최고 기온 40도대 더위가 이어질 전망입니다.",
+   "items": [
+    {
+     "title": "세르비아 폭발물 공장 대폭발…11명 사망·1600명 부상, 사보타주도 조사",
+     "summary": "베오그라드 남서쪽 프르바 이스크라 국방 공장에서 연쇄 폭발이 일어나 11명이 숨지고 1600여 명이 다쳤으며, 당국은 사보타주 가능성을 포함해 원인을 조사 중입니다.",
+     "source": "연합뉴스, BBC, NYT",
+     "id": 1,
+     "link": "https://www.yna.co.kr/view/AKR20261212038952009"
+    },
+    {
+     "title": "벨기에 더베버르 총리, 예산안 갈등 끝 사임…정국 불안·EU 예산 차질 우려",
+     "summary": "바르트 더베버르 총리가 연정 내 예산안 합의 실패로 사임해 벨기에 정국이 불안해졌으며, EU 2027년 예산 협상과 우크라이나 지원에도 영향이 예상됩니다.",
+     "source": "연합뉴스, 가디언, France24",
+     "id": 127,
+     "link": "https://www.yna.co.kr/view/AKR20261213000200085"
+    },
+    {
+     "title": "이스라엘 신정부 출범 이틀 만에 가자지구 공습…임산부 포함 4명 사망",
+     "summary": "가디 에이젠코트 총리 취임 이틀 만에 이스라엘군이 가자지구를 공습해 임산부와 태아 등 4명이 숨졌으며, 응급 제왕절개로 영아 1명이 구조됐습니다.",
+     "source": "연합뉴스, Al-Monitor, BBC",
+     "id": 249,
+     "link": "https://www.yna.co.kr/view/AKR20261212049800109"
+    },
+    {
+     "title": "후티 반군, 예멘 아덴 해안경비대 공격…'선박 나포 보복' 주장",
+     "summary": "친이란 후티 반군이 예멘 정부군 소속 아덴 해안경비대를 공격해 4명이 사망했으며, 자국 유조선 나포에 대한 보복이라고 밝혔습니다.",
+     "source": "연합뉴스, Middle East Eye",
+     "id": 463,
+     "link": "https://www.yna.co.kr/view/AKR20261212049500109"
+    },
+    {
+     "title": "북한, 일본 홋카이도 장사정 미사일 배치에 '중요 표적' 위협",
+     "summary": "북한 외무성이 일본 자위대의 홋카이도 장사정 미사일 배치를 '조선반도 정세 격화' 이유로 들며 중요 표적으로 삼겠다고 경고했습니다.",
+     "source": "조선일보, Yonhap English, CNA",
+     "id": 47,
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/12/GI4GMZLEHE4TINDGMFRDGMLFMI/"
+    },
+    {
+     "title": "미 FBI, 사이버범죄 혐의 북한 국적자 24명 공개수배",
+     "summary": "미 연방수사국(FBI)이 해외 IT 노동자로 위장 취업해 수익을 북한에 송금한 혐의 등으로 북한 국적자 24명을 공개수배 명단에 올렸습니다.",
+     "source": "연합뉴스, 경향신문, VOA",
+     "id": 128,
+     "link": "https://www.yna.co.kr/view/AKR20261212019500504"
+    },
+    {
+     "title": "호주 전역 폭염 경보…최고 기온 40도대 진입",
+     "summary": "호주 기상청이 뉴사우스웨일스·빅토리아·서호주·노던테리토리 전역에 폭염 경보를 발령했으며, 다음 주 중반까지 더위가 이어질 전망입니다.",
+     "source": "가디언",
+     "id": 101,
+     "link": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "overview": "원·달러 환율이 6.5원 상승해 1327.7원에 마감했습니다. 전문가는 삼성전자 주가가 저점 구간에 진입했으나 본격 매수는 내년 1분기부터일 것으로 전망했습니다. 미국 야간거래 첫 주에 반도체·레버리지 ETF로 약 53조 원이 몰렸습니다. 5대 시중은행 신용대출이 올 들어 4조7000억 원 증가해 5년 만에 최대 폭을 기록했습니다. 유가 하락에 나스닥이 1% 반등했고 월가는 연준 금리 인상 두 차례 후 연착륙을 전망했습니다. 증권사들은 AI 투자 불안과 미국 긴축 우려로 내년 코스피 목표치를 하향 조정했습니다. BNK금융그룹이 자회사 5곳 대표이사 최종 후보를 확정했습니다.",
+   "items": [
+    {
+     "title": "원·달러 환율 6.5원 상승 1327.7원 마감",
+     "summary": "서울 외환시장에서 원·달러 환율이 전일 대비 6.5원 오른 1327.7원에 거래를 마쳤다.",
+     "source": "Chosunbiz",
+     "id": 71,
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORjZINEpia3JXOHBSc2I5MEREV054QW5oc3EwODNSN3NSWmpfSUEzLWQ1VlN6N3oxdzBDNGZrVlUtVGFwTmdVLVR4Q1JNU1hVNWJpYmI2VXg4RjJnRzZ0djk0bzBOTTh1UHFZVGxKSnp2c3RLX21JRU9jNkVydG5NdzFUaUZpd9IBmgFBVV95cUxOS0NMS0dzNkE0ZzQycExnSW9xWFhSYVFiQUVOaTFocEp5TUt4SGt4cDcxV3dyQURTeDgzYkwyejY5WFlfUU1hVTRodlNxOWlJc2VEc2FJUXk2QkJQRm9GRWNJZXRQX2w5cWVkclRXaU9RV1lKb042eVJBQUpxVXZyS01CUWJ1RVVyZEJjY0NxUng3TlFOQWNZekFB?oc=5"
+    },
+    {
+     "title": "조윤남 \"삼성전자 최저점 부근…진짜 매수는 내년 1분기부터\"",
+     "summary": "전문가 조윤남이 삼성전자 주가가 저점 구간에 진입했으나 본격적인 매수 시점은 내년 1분기가 될 것이라고 전망했다.",
+     "source": "한국경제",
+     "id": 32,
+     "link": "https://www.hankyung.com/article/202612087347i"
+    },
+    {
+     "title": "미국 야간거래 첫 주 반도체·레버리지 ETF에 53조 원 몰려",
+     "summary": "미국 증시 야간거래 도입 첫 주 거래대금이 403억 달러(약 53조 원)에 달했으며 SOXL, 엔비디아, SOXS, 마이크론 순으로 거래가 집중됐다.",
+     "source": "매일경제",
+     "id": 157,
+     "link": "https://www.mk.co.kr/news/stock/12232543"
+    },
+    {
+     "title": "올해 5대 은행 신용대출 4조7000억 원 증가…5년 만에 최대",
+     "summary": "KB국민·신한·하나·우리·NH농협 5대 시중은행의 신용대출 잔액이 올 들어 4조7000억 원 넘게 늘어나 5년 만에 최대 증가폭을 기록했다.",
+     "source": "매일경제",
+     "id": 275,
+     "link": "https://www.mk.co.kr/news/economy/12232550"
+    },
+    {
+     "title": "유가 하락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\"",
+     "summary": "국제유가 폭락 영향으로 나스닥이 1%대 상승 마감했으며 월가는 연준의 금리 인상 두 차례 후 경기침체 없이 연착륙할 것으로 전망했다.",
+     "source": "한국경제",
+     "id": 380,
+     "link": "https://www.hankyung.com/article/202612125609i"
+    },
+    {
+     "title": "증권사들 내년 코스피 목표치 하향…\"AI 투자 불안·美 긴축 우려\"",
+     "summary": "AI 투자 위축 우려와 미국 긴축 경계감으로 국내 증권사들이 내년 코스피 목표치를 줄줄이 낮추며 변동성 장세를 예고했다.",
+     "source": "매일경제",
+     "id": 383,
+     "link": "https://www.mk.co.kr/news/stock/12232450"
+    },
+    {
+     "title": "BNK금융그룹 자회사 5곳 대표이사 최종 후보 선정",
+     "summary": "BNK금융지주가 자회사 CEO 후보추천위를 열어 부산은행·경남은행 등 5개 자회사 차기 대표이사 최종 후보를 확정했다.",
+     "source": "연합뉴스",
+     "id": 364,
+     "link": "https://www.yna.co.kr/view/AKR20261212030700051"
+    }
+   ],
+   "id": "economy"
+  },
+  {
+   "topic": "코인·금·환율",
+   "overview": "비트코인이 9주 연속 하락을 마감 짓기 직전 4만8000달러 선까지 반등했습니다. 비트코인 해시프라이스가 2022년 약세장 저점 대비 63% 하락해 채굴업체 수익이 압박받고 있습니다. 연준이 100억 달러 규모 국채 매입을 재개해 단기 자금시장 유동성을 공급합니다. 국제 금값이 저가 매수세로 반등했으나 추가 상승 동력은 약하고 인도 수요만 증가했습니다. 달러 인덱스가 21개월 고점 아래서 7주 연속 주간 상승을 눈앞에 두고 있습니다. 골드만삭스가 비트코인 프리미엄 인컴 ETF 출시 계획을 철회했습니다.",
+   "items": [
+    {
+     "title": "비트코인 4만8000달러 선 반등…9주 하락 마감 눈앞",
+     "summary": "비트코인이 9주 연속 주간 하락을 마감 짓기 직전 4만8000달러 부근까지 회복하며 기술적 반등을 시도하고 있다.",
+     "source": "CoinDesk",
+     "id": 186,
+     "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+    },
+    {
+     "title": "비트코인 해시프라이스 2022년 약세장 저점 대비 63% 하락…채굴업체 수익 압박",
+     "summary": "비트코인 채굴 수익성 지표인 해시프라이스가 2022년 베어마켓 저점보다 63% 낮아져 채굴업체들이 비트코인 매도와 AI 인프라 전환을 병행하고 있다.",
+     "source": "The Block",
+     "id": 502,
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
+    },
+    {
+     "title": "연준, 100억 달러 국채 매입 재개…단기 자금시장 유동성 공급",
+     "summary": "뉴욕 연은이 8월 이후 처음으로 향후 한 달간 100억 달러 규모 국채 매입을 통해 은행 시스템 유동성을 지원한다고 발표했다.",
+     "source": "블록미디어",
+     "id": 489,
+     "link": "https://www.blockmedia.co.kr/archives/1178298?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "국제 금값 반등했으나 모멘텀 지속 불투명…인도 수요 증가",
+     "summary": "금값이 저가 매수세로 반등했으나 추가 상승 동력은 약하며, 가격 하락으로 인도 내수 수요만 늘어난 것으로 나타났다.",
+     "source": "Livemint, Mining.com",
+     "id": 72,
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOUNyR00xN0xsR20xTzdGalRycVl4V19DcHozSk55Q0JVbDEySGFhSUtsRnpVaXpzODFnOXhHaUV5Q05YaVRtNnAtLTk0RFhudVNtX0VvaFNFUE83OS0zWGF4RVI1NHg3R1Fhc0w0bFJIb2dRenRpYjRMZUhvU2Q3SjhNaDV0TUN4MmoySENSRHNZXzZmNkx3cUh4bTRNU1hYVFl5ZUROelJjVVQwRkxRT182bGk0YUFuXzlSNkVkajBaSC1FeW9HS01weXBjc2lETURmOWpKZEgtXy0wd2UtN1VYLVliU1BsUDlocmZoS1ZPLTFGcFZxOGNaTHBvbFpf0gGGAkFVX3lxTFBwdDI4b1ZaUGdnYmUySFNJdmg1aEQ5X3k4TU9yOVhGc2YxUTVvRFdBTlJvTE1xMTQ3TXRPTHlWSzV0VU9pNzJLblBhc3R2V2Y3SmRrQVl5MTZJU3ZlcHc3T2oxQmZGSGU2S3ZUTFFueFJ3OVVySVozLU1JSmowMmJsY253TWc5OEJQZXp5b3pydEsxQnBCLWJXeWRjSlU5QkF1bDhJdmpUZlBZY2haLTBaVDcxaktxUjk4a1RzaVRvYUplaVFzTGVoazdkYTRqcGljSjUtRGRyWjZlVGxNTUhJcUdqdXBUNWk3UFJaeE9PY2tFR1lMdXVLY1kzaU0takdUbFgzanc?oc=5"
+    },
+    {
+     "title": "달러 인덱스 21개월 고점 아래서 7주 연속 주간 상승 노려",
+     "summary": "달러가 21개월래 고점 직전에서 숨고르기 중이나 주간 기준 7주 연속 상승 마감을 눈앞에 두고 있다.",
+     "source": "Investing.com",
+     "id": 195,
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUxKVWV4ZkVYQk8xMHYxMDNKVS1qR0FVWW5ldmt6VDdfUG9VZGU0bFVSQS1wWDh1TFhONGNJTVJtekJPNHVQNnBtVkJoSXhkc21FTVk5WGNiTUZjQ2g1WmkwZEd4dXBrdUpkQmwweXJmZ0RleFhDSVY0dUoyeUp2V2Q1anVJeXJ6NktrZm5UUWJ6Vm91Q1lBaFZrTDhLYnlqcGFjVG5jUkJMRDQ2UTk4WVF0MmdhQ1RxWkktamxwRVpHcE5OTUItXzFn?oc=5"
+    },
+    {
+     "title": "골드만삭스, 비트코인 프리미엄 인컴 ETF 출시 철회",
+     "summary": "골드만삭스가 NEOS 인수 후 SEC에 비트코인 프리미엄 인컴 ETF 등록 철회를 요청하며 출시 계획을 백지화했다.",
+     "source": "The Block, Bitcoin Magazine",
+     "id": 411,
+     "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+    }
+   ],
+   "id": "crypto_gold_fx"
+  },
+  {
+   "topic": "문화예술",
+   "overview": "국내에서는 BTS가 한국 가수 최초로 빌보드와 폴스타 연말 투어 차트를 동시 석권하며 공연 1회당 약 166억 원 매출을 기록했고, 이창동 감독 신작 '가능한 사랑'이 BBC 선정 올해 최고의 영화 26편에 포함됐습니다. 원로 화가 이봉열 전 숙명여대 교수가 별세했고, 마포희희낙락 송년음악회와 서울윈터페스티벌이 개막했습니다. 해외에서는 영화 '어벤져스: 둠스데이' 사전 예매가 100만 장을 돌파해 올해 최고 기록을 세웠고, 시메온 바클레이가 퍼포먼스 'The Ruin'으로 2026년 터너상을 수상했습니다. 프랭크 게리 설계의 구겐하임 아부다비가 20년 만에 개관했습니다.",
+   "items": [
+    {
+     "title": "BTS, 빌보드·폴스타 연말 투어 차트 1위…공연 1회당 약 166억 원 매출",
+     "summary": "방탄소년단이 한국 가수 최초로 미국 빌보드와 폴스타 연말 투어 차트를 동시 석권했으며, 투어 누적 매출 1조 원을 돌파했습니다.",
+     "source": "한겨레, 매일경제",
+     "id": 40,
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
+    },
+    {
+     "title": "영화 '어벤져스: 둠스데이' 사전 예매 100만 장 돌파, 올해 최고 기록",
+     "summary": "개봉 전 예매량 100만 장을 넘어서며 2026년 최고 사전 예매 기록을 세웠습니다.",
+     "source": "한겨레, 매일경제",
+     "id": 179,
+     "link": "https://www.nytimes.com/2026/12/11/arts/design/best-art-of-2026.html"
+    },
+    {
+     "title": "이창동 감독 '가능한 사랑', BBC 선정 '2026년 최고의 영화 26편' 포함",
+     "summary": "BBC가 발표한 올해 최고의 영화 26편 목록에 이창동 감독의 신작 '가능한 사랑'이 이름을 올렸습니다.",
+     "source": "한겨레, 조선일보",
+     "id": 162,
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291712.html"
+    },
+    {
+     "title": "원로 화가 이봉열(전 숙명여대 교수) 별세…향년 89세",
+     "summary": "1960~70년대 국전 스타 작가였던 서양화가 이봉열 전 숙명여대 교수가 11일 자택에서 별세했습니다.",
+     "source": "경향신문",
+     "id": 44,
+     "link": "https://www.khan.co.kr/article/202612121218001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "제1회 마포희희낙락 송년음악회 성료…뮤지컬·재즈·트로트 등 다채로운 공연",
+     "summary": "마포아트센터에서 열린 첫 송년음악회에 온 가족이 즐길 수 있는 다양한 장르 공연이 펼쳐졌습니다.",
+     "source": "헤럴드경제",
+     "id": 161,
+     "link": "https://biz.heraldcorp.com/article/10967545"
+    },
+    {
+     "title": "서울윈터페스티벌 개막…광화문광장 미디어파사드·마켓·뮤지컬 갈라쇼",
+     "summary": "광화문광장에서 '윤슬, 시간의 수면' 주제로 미디어아트 빛 축제와 시민 참여 행사가 내년 1월 10일까지 열립니다.",
+     "source": "뉴시스",
+     "id": 277,
+     "link": "https://www.newsis.com/view/NISX20261212_0003906510"
+    },
+    {
+     "title": "시메온 바클레이, 2026년 터너상 수상…퍼포먼스 'The Ruin'으로 선정",
+     "summary": "영국 테이트가 미들즈브러 시상식에서 시메온 바클레이에게 2만 5천 파운드 상금과 함께 터너상을 수여했습니다.",
+     "source": "Artsy, NYT",
+     "id": 202,
+     "link": "https://www.artsy.net/article/artsy-editorial-simeon-barclay-wins-2026-turner-prize"
+    },
+    {
+     "title": "구겐하임 아부다비 20년 만에 개관…프랭크 게리 설계, 사디야트 섬에 위치",
+     "summary": "장기 지연 끝에 프랭크 게리 설계의 구겐하임 아부다비가 대중에게 문을 열었습니다.",
+     "source": "ARTnews, Dezeen",
+     "id": 418,
+     "link": "https://www.artnews.com/art-news/reviews/guggenheim-abu-dhabi-review-frank-gehry-1234810348/"
+    }
+   ],
+   "id": "culture"
+  },
+  {
+   "topic": "AI",
+   "overview": "오픈AI가 새로운 플래그십 모델 GPT-6.3 Astra를 공개했습니다. 구글은 신스ID 디텍터에 C2PA 콘텐츠 자격증명 검증 기능을 추가하고 Verify AI API를 공개했습니다. 앤트로픽과 오픈AI가 양자 내성 암호(PQC) 신속 전환을 지지하는 공동 성명을 냈습니다. 영국 항소법원은 AI 모델 학습에 저작권 사진 사용이 불법 복제물이 아니라고 판결해 게티이미지 항소를 기각했습니다. 국회는 AI 활용 국가시험 부정행위 시 최대 10년 응시 제한하는 고등교육법 개정안을 통과시켰습니다. 경찰은 '내신냥이' AI 부정행위 의혹 게시글이 허위로 확인돼 수사를 종결했습니다. 대학가에서 생성형 AI 부정행위를 실시간 탐지하는 국내 최초 감시 시스템이 개발됐습니다. 모질라는 GPT-6 사이버 모델로 파이어폭스 버그 146건을 3주 만에 자동 탐지했습니다. 구글 딥마인드는 알파폴드 키놈을 공개해 6개 종 세포 신호 전달 3D 매핑을 완성했습니다.",
+   "items": [
+    {
+     "title": "Introducing GPT‑6.3 Astra",
+     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+     "source": "OpenAI, The Verge, Latent Space",
+     "id": 8,
+     "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+     "title": "구글, 신스ID 디텍터에 C2PA 콘텐츠 자격증명 검증 기능 추가·Verify AI API 공개",
+     "summary": "AI 생성·편집 미디어 탐지 도구가 C2PA 메타데이터까지 확인 가능해졌고, 개발자용 검증 API도 함께 제공됩니다.",
+     "source": "Google AI, The Verge",
+     "id": 10,
+     "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+     "title": "앤트로픽·오픈AI 공동 성명…'양자 내성 암호(PQC) 신속 전환 지지'",
+     "summary": "미공개 모델 테스트 중 발견한 암호 취약점을 공개하며 미국 정부의 PQC 전환 촉구에 동참했습니다.",
+     "source": "Anthropic",
+     "id": 137,
+     "link": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "title": "영국 항소법원, 'AI 모델 학습에 저작권 사진 사용=불법 복제물 아님' 판결…게티 항소 기각",
+     "summary": "스태빌리티AI를 상대로 한 게티이미지 소송에서 재판부 만장일치로 모델 자체를 불법 복제물로 볼 수 없다고 판단했습니다.",
+     "source": "AI타임스",
+     "id": 7,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218379"
+    },
+    {
+     "title": "국회, 'AI 활용 국가시험 부정행위 최대 10년 응시 제한' 고등교육법 개정안 본회의 통과",
+     "summary": "한정애 의원 대표발의안이 통과돼 수능 등 국가시험에서 AI 부정행위 적발 시 최대 10년간 응시 자격이 박탈됩니다.",
+     "source": "대한뉴스통신, 경기매일, Qazinform",
+     "id": 473,
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zOU84dl9scDVmOU9RRnEyTm96ZFI4ak5obk14UnB5Y2QwMFJXd2NSdGptSl9aSm5mOTA3ZlMzMUhoeGlfMWZlaU1XRjM1X0ZSTDJPZXk5Yw?oc=5"
+    },
+    {
+     "title": "경찰, '내신냥이' AI 부정행위 의혹 '허위 인증 글…실제 부정행위 없었다' 결론",
+     "summary": "온라인 커뮤니티에 올라온 AI 컨닝 장비 인증 게시글이 조작된 것으로 확인돼 수사 종결했습니다.",
+     "source": "대전MBC",
+     "id": 266,
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxc3M1RE9RSUVJT3lGREdoV0dqemtfMHh6TFlKOGEzVlBIZkhXeWdnR1hCZ0paa3otSFFxYy1qRWdCWnpJMFg1Q1htaW1qSm8?oc=5"
+    },
+    {
+     "title": "대학가 'AI 부정행위' 감시 시스템 첫 개발…YTN 단독 보도",
+     "summary": "대학 시험·과제에서 생성형 AI 활용 부정행위를 실시간 탐지하는 국내 최초 시스템이 도입됐습니다.",
+     "source": "YTN",
+     "id": 25,
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yUldFZWZhZV9GWm9SY19oNnZnOEVGMUxLZ3lxTGVtSHN5aVlENEc1NW9GVWFnVl9GMmdKRlVJV0dFYUs5Q2lfTHJnVmpaejBhZ2cxUUdaSk9WdGU0Nnc?oc=5"
+    },
+    {
+     "title": "모질라, GPT-6 사이버로 파이어폭스 버그 146건 발견…3주 만에 자동 탐지",
+     "summary": "오픈AI의 보안 특화 모델을 활용해 브라우저 취약점을 대량 발굴했으며 엔지니어 검토 후 패치 중입니다.",
+     "source": "OpenAI",
+     "id": 134,
+     "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    {
+     "title": "구글 딥마인드, 알파폴드 키놈 공개…6개 종 세포 신호 전달 3D 매핑",
+     "summary": "단백질 3차원 구조를 이용해 인체 등 6종 생물의 키나아제 매개 신호 네트워크를 정밀 분석했습니다.",
+     "source": "Google DeepMind",
+     "id": 257,
+     "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    }
+   ],
+   "id": "ai"
+  },
+  {
+   "topic": "정치·사회",
+   "overview": "조희대 대법원장 탄핵소추를 두고 여야가 정면충돌하고 헌법재판소 심판을 준비 중입니다. 한미가 유사시 자국군을 각각 지휘하는 병렬형 지휘구조 도입을 다시 논의하고 있습니다. 영국 번햄 총리가 맨체스터시티 관계자와 54차례 회동 내역을 공개하며 적절성을 주장했습니다. 벨기에 바르트 더베버 총리가 예산안 합의 실패로 사임해 새로운 정치 위기가 닥쳤습니다.",
+   "items": [
+    {
+     "title": "조희대 대법원장 탄핵소추 두고 여야 정면충돌·헌재 심판 대비",
+     "summary": "민주당 주도로 탄핵소추안이 제출되자 국민의힘은 '새 독재의 문'이라 반발하고, 법사위 범여권 의원들은 중국 방문을 취소하며 헌재 심판 준비에 돌입했다.",
+     "source": "연합뉴스, 한겨레, 경향신문",
+     "id": 46,
+     "link": "https://www.khan.co.kr/article/202612121943001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    },
+    {
+     "title": "한미 '병렬형' 지휘구조 논의 재부상…자국군 별도 지휘 검토",
+     "summary": "한미가 유사시 자국군을 각각 지휘하는 병렬형 지휘구조 도입을 다시 논의 중인 것으로 알려졌다.",
+     "source": "한겨레",
+     "id": 42,
+     "link": "https://www.hani.co.kr/arti/politics/polibar/1291693.html"
+    },
+    {
+     "title": "영국 번햄 총리, 맨체스터시티 54건 회동 내역 공개…'적절했다' 주장",
+     "summary": "총리실이 시장 재임 시절 맨시티 관계자와 54차례 만난 기록을 공개하며 부적절 의혹을 정면 반박했다.",
+     "source": "BBC, 가디언",
+     "id": 333,
+     "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "벨기에 바르트 더베버 총리, 예산안 합의 실패로 사임",
+     "summary": "연정 파트너와 예산 협상 결렬로 총리가 사임하며 벨기에에 새로운 정치 위기가 닥쳤다.",
+     "source": "블룸버그",
+     "id": 405,
+     "link": "https://www.bloomberg.com/news/articles/2026-12-12/belgian-prime-minister-bart-de-wever-set-to-resign-media-report"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "overview": "풀무원 온라인몰 해킹으로 고객 57만 명의 개인정보와 공동현관 비밀번호가 유출됐습니다. 나이스정보통신 해킹으로 고객 정보가 유출돼 대형 PG사 연이어 피해가 발생했습니다. 행정안전부는 텔레그램 '채팅방 이전'을 가장한 피싱 링크 확산에 주의보를 발령했습니다.",
+   "items": [
+    {
+     "title": "풀무원 고객 57만 명 개인정보 유출…공동현관 비밀번호까지 포함",
+     "summary": "풀무원 온라인몰 해킹으로 고객 57만 명의 이름·연락처·주소·공동현관 비밀번호 등 개인정보가 유출됐다.",
+     "source": "연합뉴스, 한겨레, 경향신문",
+     "id": 152,
+     "link": "https://www.yna.co.kr/view/AKR20261212033451030"
+    },
+    {
+     "title": "나이스정보통신 해킹으로 정보 유출…대형 PG사 연이어 피해",
+     "summary": "국내 대형 전자지급결제대행사 나이스정보통신이 해킹당해 고객 정보가 유출됐으며, 앞서 NHN KCP·웰컴페이먼츠·KIS정보통신도 피해를 입었다.",
+     "source": "전자신문",
+     "id": 396,
+     "link": "https://www.etnews.com/20261212000034"
+    },
+    {
+     "title": "행안부, 텔레그램 '채팅방 이전' 피싱 주의 공지",
+     "summary": "텔레그램 채팅방 이전 안내를 가장한 피싱 링크가 업무용 방까지 확산돼 행정안전부가 내부 주의보를 발령했다.",
+     "source": "연합뉴스, 블록미디어",
+     "id": 30,
+     "link": "https://www.yna.co.kr/view/AKR20261212040500530"
+    }
+   ],
+   "id": "it_science"
+  },
+  {
+   "topic": "스포츠",
+   "overview": "AI 요약에서 빠져 원문 헤드라인으로 보충했습니다.",
+   "backfilled": true,
+   "items": [
+    {
+     "title": "이소희·백하나, 배드민턴 '왕중왕전' 3연패 무산…4강서 덜미",
+     "summary": "배드민턴 '왕중왕전' 3연패에 도전했던 여자복식 세계랭킹 2위 이소희-백하나 조(이상 인천국제공항)가 결승 ...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261212049700007"
+    },
+    {
+     "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+     "summary": "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the…",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "YTN",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Yonhap English",
+   "글로벌이코노믹",
+   "Chosunbiz",
+   "CBC뉴스",
+   "대전MBC",
+   "한경매거진",
+   "KB Think",
+   "MBC 뉴스",
+   "굿모닝경제",
+   "대한뉴스통신",
+   "굿모닝베트남미디어",
+   "매일경제 마켓",
+   "얼리어답터뉴스",
+   "경기매일"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "Hugging Face",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "One Useful Thing",
+   "EdSurge",
+   "The Gazette",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "CryptoSlate",
+   "Livemint",
+   "Robinhood",
+   "Investing.com 원자재",
+   "ARTnews",
+   "Artforum",
+   "Hyperallergic",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "조선일보",
+   "Elko Daily Free Press",
+   "The Courier Mail",
+   "Mining.com",
+   "BigGo Finance",
+   "Chosunbiz",
+   "FXEmpire",
+   "www.tmgm.com",
+   "Qazinform",
+   "Malay Mail"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-13",
+   "sky": "흐림",
+   "now": "1°",
+   "lo": "1°",
+   "hi": "6°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 +1°, 최저 +3°",
+   "precip": "강수 가능성 낮음(23%)",
+   "tomorrow": "흐림 3°/8°",
+   "dust": {
+    "pm25": 32,
+    "pm10": 32,
+    "grade": "보통"
+   }
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-13",
+   "sky": "약한 이슬비",
+   "now": "4°",
+   "lo": "4°",
+   "hi": "8°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −1°, 최저 +3°",
+   "precip": "비 예보(강수확률 96%, 약 1.2mm)",
+   "tomorrow": "이슬비 6°/8°",
+   "dust": {
+    "pm25": 18,
+    "pm10": 20,
+    "grade": "보통"
+   }
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-12",
+   "sky": "흐림",
+   "now": "12°",
+   "lo": "11°",
+   "hi": "20°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −2°, 최저 +1°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "맑음 6°/20°",
+   "dust": {
+    "pm25": 17,
+    "pm10": 18,
+    "grade": "보통"
+   }
+  }
+ ],
+ "weekly": {
+  "range": "12/7~12/13",
+  "headline": "이스라엘 정권교체·북 미사일·연준 금리인상·AI 부정행위법 통과",
+  "items": [
+   {
+    "topic": "세계 이슈",
+    "text": "이스라엘에서 네타냐후 총리가 축출되고 에이젠코트 전 참모총장이 새 총리에 오르며 정권교체가 이뤄졌다. 북한은 G20 정상회의를 앞두고 이틀 연속 탄도미사일을 발사했고, IAEA는 북한 핵무기 보유량이 100기에 육박한다고 경고했다."
+   },
+   {
+    "topic": "경제·증시",
+    "text": "연준이 기준금리를 0.25%포인트 인상하고 추가 인상을 시사해 한미 금리차가 1%포인트로 벌어졌다. 코스피는 AI 데이터센터 투자 불안과 외국인 매도 폭주로 5% 넘게 급락하며 2,500선 초입까지 밀렸다."
+   },
+   {
+    "topic": "코인·금·환율",
+    "text": "연준 금리 인상과 달러 강세로 비트코인이 4만 6천 달러 아래로 하락했고, 국제 금값도 2.3% 급락했다. 원/달러 환율은 강달러와 위험회피 심리로 1,330원대를 돌파했다."
+   },
+   {
+    "topic": "문화예술",
+    "text": "BTS가 한국 가수 최초로 빌보드와 폴스타 연말 투어 차트를 동시 석권했고, 이창동 감독 신작이 BBC 선정 올해 최고의 영화에 포함됐다. 영국 작가 시메온 바클레이가 퍼포먼스 시로 터너상을 수상했다."
+   },
+   {
+    "topic": "AI",
+    "text": "오픈AI가 새로운 플래그십 모델 GPT-6.3 Astra를 공개했다. 국회는 AI를 이용한 국가시험 부정행위 시 최대 10년 응시 제한하는 법안을 통과시켰고, 대학가에서는 실시간 탐지 시스템이 개발됐다."
+   },
+   {
+    "topic": "정치·사회",
+    "text": "헌정 사상 처음으로 대법원장 탄핵소추안이 국회 본회의를 통과해 헌법재판소 심리가 시작됐다. 여야는 탄핵 정국을 놓고 정면충돌했고, 국민의힘은 장외 투쟁에 나섰다."
+   },
+   {
+    "topic": "IT·과학",
+    "text": "엔비디아 젠슨 황 CEO가 하원 청문회에서 칩 밀수출 방지와 보안 강화를 약속했으나 의원들 우려는 더 커졌다. 중국 핵융합 스타트업이 3시간 이상 고온 플라즈마 유지 세계 신기록을 세웠다."
+   },
+   {
+    "topic": "스포츠",
+    "text": "배드민턴 안세영이 BWF '올해의 여자 선수'상을 4년 연속 수상하며 역대 최초 기록을 세웠다. 음바페의 멀티골로 레알 마드리드가 아스널을 꺾고 16강 진출을 확정지었다."
+   }
+  ]
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,064.32",
+   "chg": -5.36
+  },
+  {
+   "name": "나스닥",
+   "value": "23,587.96",
+   "chg": 1.09
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,066.17",
+   "chg": 0.28
+  },
+  {
+   "name": "원/달러",
+   "value": "1,323.7원",
+   "chg": -0.17
+  },
+  {
+   "name": "금(온스)",
+   "value": "$3,743.7",
+   "chg": -0.06
+  },
+  {
+   "name": "비트코인",
+   "value": "$48,078",
+   "chg": 2.45
+  },
+  {
+   "name": "이더리움",
+   "value": "$1,472",
+   "chg": 1.61
+  }
+ ],
+ "message": {
+  "ko": "걱정이 자꾸 떠올라도, 한 걸음이면 충분해요. 천천히, 그러나 힘차게.",
+  "en": "Even if worries keep coming up, one step is enough. Slowly, but with strength."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 524,
+  "outlets": 112,
+  "failed_feeds": [
+   "Import AI"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-12T15:46:41.595204+00:00"
+}
