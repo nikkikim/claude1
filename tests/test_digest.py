@@ -2369,3 +2369,27 @@ def test_art_opportunities_feeds_and_prompt_for_an_artist_reader():
     assert len(opp) >= 3 and any(f["region"] == "국내" for f in opp) and any("open+call" in f["url"] or "open%20call" in f["url"] for f in opp)
     assert all(f.get("max_age_hours", 0) >= 96 for f in opp)                       # 공모 소식은 하루짜리가 아니라 며칠 유효
     assert "기회 소식" in nd.SYSTEM_PROMPT and "레지던시" in nd.SYSTEM_PROMPT and "마감일" in nd.SYSTEM_PROMPT
+
+
+# ---------- 2026-12-12: 점검에서 찾은 이상 징후 ----------
+
+def test_backfilled_placeholder_is_not_shown_as_core_summary_but_noted_in_footer():
+    d = {"headline": "h", "ai": True, "model": "m", "meta": {"articles": 9, "outlets": 3, "failed_feeds": []},
+         "sections": [{"topic": "세계 이슈", "overview": "진짜 핵심입니다", "items": []},
+                      {"topic": "스포츠", "overview": "AI 요약에서 빠져 원문 헤드라인으로 보충했습니다.", "backfilled": True,
+                       "items": [{"title": "t", "summary": "s", "source": "A", "link": "https://ex.com/1"}]}]}
+    day = datetime(2026, 12, 12)
+    assert nd._overviews(d) == [("세계 이슈", "진짜 핵심입니다")]
+    for out in (nd.render_markdown(d, day), nd.render_html(d, day)):
+        assert out.count("AI 요약에서 빠져") == 0                                   # 안내문구가 핵심 요약에 끼지 않음
+        assert "원문 헤드라인으로 보충한 카테고리: 스포츠" in out                     # 대신 하단에 어떤 칸이 보충됐는지 표시
+    assert "원문 헤드라인으로 보충한 카테고리" not in nd._meta_line({**d, "partial": True})    # 일부 요약이면 기존 문구가 대신 나옴
+
+
+def test_feeds_do_not_contain_urls_known_to_fail_every_day():
+    root = Path(__file__).resolve().parent.parent
+    feeds = json.loads((root / "feeds.json").read_text(encoding="utf-8"))["feeds"]
+    urls = [f["url"] for f in feeds]
+    assert "https://hyperallergic.com/feed/" not in urls and "https://hyperallergic.com/latest/rss/" in urls    # 404 → 새 주소
+    assert not [f for f in feeds if f["outlet"] == "토큰포스트"]                                                  # 403(자동 접속 차단)이라 제거
+    assert len(urls) == len(set(urls))                                                                         # 같은 주소가 두 번 들어 있지 않음

@@ -1632,8 +1632,11 @@ def _meta_line(digest: dict) -> str:
         return ""
     parts = [f"기사 {meta.get('articles', 0)}건", f"매체 {meta.get('outlets', 0)}곳"]
     if digest.get("ai", True):
+        filled = [str(x.get("topic", "")) for x in digest.get("sections", []) if x.get("backfilled")]
         if digest.get("partial"):
             parts.append("AI 요약 일부(나머지는 원문 헤드라인으로 보충)")
+        elif filled:
+            parts.append("원문 헤드라인으로 보충한 카테고리: " + ", ".join(filled))
         parts.append("요약 모델: " + (str(digest.get("model") or "").replace(":free", "") or "알 수 없음"))
     else:
         parts.append("AI 요약 없음")
@@ -1651,7 +1654,7 @@ def _message_line(digest: dict) -> tuple[str, str]:
 def _overviews(digest: dict) -> list[tuple[str, str]]:
     """카테고리별 핵심 요약(overview) 목록. AI 요약이 없는 헤드라인 모드에서는 비어 있다."""
     return [(s.get("topic", ""), s["overview"].strip())
-            for s in digest.get("sections", []) if (s.get("overview") or "").strip()]
+            for s in digest.get("sections", []) if (s.get("overview") or "").strip() and not s.get("backfilled")]   # 헤드라인으로 보충한 칸의 안내문구는 '핵심'이 아니므로 제외
 
 
 def render_html(digest: dict, date: datetime) -> str:

@@ -142,7 +142,9 @@
   function metaLine(d) {
     var m = d.meta; if (!m) return "";
     var p = ["기사 " + (m.articles || 0) + "건", "매체 " + (m.outlets || 0) + "곳"];
+    var filled = (d.sections || []).filter(function (s) { return s.backfilled; }).map(function (s) { return s.topic; });
     if (d.partial) p.push("AI 요약 일부(나머지는 원문 헤드라인으로 보충)");
+    else if (filled.length && d.ai !== false) p.push("원문 헤드라인으로 보충한 카테고리: " + filled.join(", "));
     p.push(d.ai === false ? "AI 요약 없음" : "요약 모델: " + (String(d.model || "").replace(":free", "") || "알 수 없음"));
     if (m.failed_feeds && m.failed_feeds.length) p.push("읽지 못한 매체: " + m.failed_feeds.join(", "));
     return p.join(" · ");
@@ -176,7 +178,7 @@
       q.appendChild(el("p", "ko", d.message.ko)); q.appendChild(el("p", "en", d.message.en || "")); v.appendChild(q);
     }
     var secs = d.sections || [];
-    var core = secs.filter(function (s) { return s.overview && String(s.overview).trim(); });
+    var core = secs.filter(function (s) { return s.overview && String(s.overview).trim() && !s.backfilled; });
     if (core.length) {
       var cp = el("section", "panel core"); cp.appendChild(el("h2", null, "📌 카테고리별 오늘의 핵심"));
       var ul = el("ul");
