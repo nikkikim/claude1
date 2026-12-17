@@ -1,0 +1,605 @@
+{
+ "headline": "미 의회 트럼프 거부권 무효화·에프스타인 법안 통과, 북한 김정일 15주기·러 항공협력, 영국 번햄 상원 폐지 추진",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "overview": "미 의회가 트럼프 대통령의 거부권을 무효화하며 에프스타인 파일 공개 법안을 확정했고, 러트닉 미 상무장관은 엔비디아 칩의 중국 유출 의혹으로 상원 청문회에서 집중 추궁을 받았습니다. 북한은 김정일 15주기 중앙추모대회를 열어 김정은에 대한 충성을 강조했으며, 러시아와 항공정보 네트워크를 현대화해 직항노선 확대 기반을 마련했습니다. 영국 번햄 총리는 상원 폐지와 선출직 대체안을 담은 10년 헌법 개편 계획을 발표했고, 이스라엘 신정부는 요르단강 서안 정착촌 3000가구 건설을 승인했습니다. 이집트는 미국의 '평화위원회' 및 가자 행정위원회와 가자지구 민간 경찰력 양성 협정을 체결했습니다.",
+   "items": [
+    {
+     "title": "미 의회, 트럼프 거부권 무효화하고 에프스타인 파일 공개 법안 통과",
+     "summary": "상하원이 트럼프 대통령의 거부권을 초당적으로 무효화하며 에프스타인 파일 투명성 법안을 법률로 확정했다.",
+     "source": "NBC News, ABC News, BBC",
+     "id": 87,
+     "link": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714"
+    },
+    {
+     "title": "러트닉 미 상무장관, 엔비디아 칩 중국 유출 의혹으로 상원 청문회서 집중 추궁",
+     "summary": "하워드 러트닉 상무장관이 엔비디아 고성능 AI 칩의 중국 유출 경위와 수출통제 지연 책임을 놓고 여야 의원들로부터 강도 높은 질의를 받았다.",
+     "source": "연합뉴스, Bloomberg, France 24",
+     "id": 260,
+     "link": "https://www.yna.co.kr/view/AKR20261218003952071"
+    },
+    {
+     "title": "북한, 김정일 15주기 중앙추모대회 개최…김정은 충성 강조",
+     "summary": "북한이 김정일 사망 15주기를 맞아 5년 만에 중앙추모대회를 열고 김정은에 대한 충실과 혁신 계승을 독려했다.",
+     "source": "연합뉴스",
+     "id": 385,
+     "link": "https://www.yna.co.kr/view/AKR20261217084551504"
+    },
+    {
+     "title": "북한-러시아, 항공정보 네트워크 현대화…직항노선 확대 가능성",
+     "summary": "북한과 러시아가 항공정보 교환 체계를 국제표준에 맞게 현대화하며 정기 직항노선 확대 기반을 마련했다.",
+     "source": "연합뉴스",
+     "id": 132,
+     "link": "https://www.yna.co.kr/view/AKR20261217147100504"
+    },
+    {
+     "title": "영국 번햄 총리, 상원 폐지·선출직 상원 대체안 담은 10년 계획 발표",
+     "summary": "앤디 번햄 영국 총리가 비선출 상원인 귀족원을 폐지하고 간접 선출 상원으로 대체하는 등 헌법 개편안을 제시했다.",
+     "source": "NYT, BBC, The Guardian",
+     "id": 52,
+     "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+    },
+    {
+     "title": "이스라엘 신정부, 요르단강 서안 정착촌 3000가구 건설 승인",
+     "summary": "이스라엘 신임 국방장관 하에 정착촌 강화 기조로 3000가구 규모의 새 정착촌 건설 계획이 승인됐다.",
+     "source": "BBC, Sky News",
+     "id": 351,
+     "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "이집트, 미 지원 '평화위원회'·가자 행정위와 가자 경찰력 양성 협정 체결",
+     "summary": "이집트가 트럼프 행정부의 '평화위원회' 및 팔레스타인 행정위원회와 가자지구 민간 경찰력 양성 협정에 서명했다.",
+     "source": "The Guardian, Al-Monitor, NYT",
+     "id": 104,
+     "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "overview": "뉴욕증시에서 나스닥이 4.1%, 엔비디아가 11.9% 급등하는 등 AI 투자 우려 완화에 따른 저가 매수세가 유입됐고, 코스피도 2.26% 상승해 2513으로 마감하며 삼성전자와 SK하이닉스가 강세를 보였습니다. 외국인은 11월 국내 주식 20조 원을 순매도해 3개월 연속 매도세를 이어갔으며, 마이크론은 실적 전망이 시장 예상을 상회했음에도 시간외 거래에서 4% 하락했습니다. 삼성전자는 13년 만에 임원 연봉 동결 등 비상경영 체제를 도입했고, 강남 아파트값 하락이 본격화하며 매물 적체가 강북으로 확산되고 있습니다. 영국 중앙은행은 기준금리를 4%로 동결했으나 2월 인상 가능성을 시사했습니다.",
+   "items": [
+    {
+     "title": "나스닥 4.1%·엔비디아 11.9% 급등…AI 투자 우려 완화에 저가 매수세 유입",
+     "summary": "뉴욕증시가 AI 투자 우려 완화와 저가 매수세로 다우 2.2%, S&P 3.1%, 나스닥 4.1% 상승했으며 엔비디아가 11.9% 급등했다.",
+     "source": "경향신문",
+     "id": 43,
+     "link": "https://www.khan.co.kr/article/202612180725021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "코스피 2.26% 상승 2513 마감…미 반도체지수 5.99% 급등에 삼성전자·SK하이닉스 강세",
+     "summary": "국내 증시가 미국 반도체 훈풍에 힘입어 이틀 연속 상승, 외국인 매도세에도 기관·개인 매수로 지수를 방어했다.",
+     "source": "매일경제",
+     "id": 289,
+     "link": "https://www.mk.co.kr/news/stock/12237217"
+    },
+    {
+     "title": "외국인 11월 국내 주식 20조 원 순매도…3개월 연속 '팔자' 보유비중 33%로 하락",
+     "summary": "외국인 투자자가 지난달 코스피·코스닥에서 약 20조 원 순매도하며 3개월째 매도세를 이어가 보유 비중이 역대 최고치 대비 3%p 떨어졌다.",
+     "source": "매일경제, 한국경제",
+     "id": 33,
+     "link": "https://www.mk.co.kr/news/stock/12237353"
+    },
+    {
+     "title": "마이크론 실적 전망 시장 예상 상회에도 시간외 4% 하락…AI 수요 기대치 더 높았나",
+     "summary": "마이크론이 2분기 매출 680억 달러 가이던스로 컨센서스 673억 달러를 웃돌았으나 주가는 시간외 거래에서 4% 하락했다.",
+     "source": "한국경제, 블록미디어, Bloomberg",
+     "id": 30,
+     "link": "https://www.hankyung.com/article/202612187634i"
+    },
+    {
+     "title": "삼성전자 임원 연봉 동결 13년 만 재도입…갤럭시 적자 경고에 비상경영 체제",
+     "summary": "삼성이 갤럭시 사업부 적자 우려 등 실적 부진 대응으로 2011년 이후 13년 만에 임원 연봉 동결 등 비상경영 조치를 시행한다.",
+     "source": "한국경제",
+     "id": 160,
+     "link": "https://www.hankyung.com/article/202612176579g"
+    },
+    {
+     "title": "강남 아파트값 하락 본격화…아리팍 8.6억↓ 원베일리 매물 35% 쌓여 강북 확산",
+     "summary": "서울 강남권 대표 단지 가격이 수억 원 하락하고 매물이 급증하는 등 집값 한파가 강북으로 번지는 양상이다.",
+     "source": "매일경제",
+     "id": 34,
+     "link": "https://www.mk.co.kr/news/realestate/12237394"
+    },
+    {
+     "title": "영국 중앙은행 금리 4% 동결…2월 인상 가능성 시사 '칼날 투표'",
+     "summary": "영란은행이 기준금리를 4%로 동결했으나 다수 위원이 2월 인상 가능성을 열어두며 인플레이션 경계감을 유지했다.",
+     "source": "BBC",
+     "id": 99,
+     "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "overview": "원/달러 환율이 장중 1356원 고점을 찍고 1344.8원으로 마감해 달러 랠리가 일시 멈췄고, 국제 금값은 달러 약세와 숏커버링으로 2% 반등해 국내 금시세는 70만 원선을 유지했습니다. 비트코인이 4만6000달러를 회복했으나 JP모건은 양자컴퓨팅 위협으로 극단적 약세 구간에 진입했다고 경고했습니다. 트럼프 가문 USD1 스테이블코인 유통량이 63% 급감해 CZ 보유분 처분 의혹이 제기됐고, SEC는 적격 스테이블코인에 차등 공제 혜택을 주는 자본규제 개정안을 제안했습니다. 바이낸스는 2027년까지 포스트퀀텀 인프라와 콜드월렛 업그레이드 완료를 목표로 1000만 달러 펀딩 계획을 발표했습니다.",
+   "items": [
+    {
+     "title": "원/달러 환율 1356원 고점 찍고 1344.8원 마감…달러 랠리 일시 멈춤",
+     "summary": "장중 21개월 만의 고점 1356원까지 올랐던 환율이 뉴욕장 달러 약세 전환에 1340원대 중반으로 하락 마감했다.",
+     "source": "동아일보, 연합뉴스, 연합인포맥스",
+     "id": 199,
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56YjlVeXY5WFlyWDdqLTlNdTBsOEhab0FTSVdLRk9yQUNqZG9lTFYxZU5PSlVuN3o0cUxvcF9sWGNFbnBtVEE2TTJ6eE12ZjBlUWdrRjJIZmt4NUd6c2RQWmJyU0pEeEIyQmJYdkxjUWVXWm5nZ1HSAWZBVV95cUxOQTRCSG1rNHRNTFR1T0U4WDRzUXA4TnBrLXhMZGdkWXVYMjY1S29qM3dxVnNfRF9zU3pnUmJQcEhmZVBhV19yLUNhNGVXSzU5Zjc3dHV3NDZfNnNYYk5ZakRUaWVuRkE?oc=5"
+    },
+    {
+     "title": "국제 금값 2주 저점서 반등…달러 약세·숏커버링에 선물 2%↑ 국내 금시세 70만 원선 유지",
+     "summary": "달러 후퇴와 기술적 반등에 힘입어 금 선물이 2% 이상 상승, 국내 금값도 70만 원대에서 보합세를 보였다.",
+     "source": "Reuters, Investing.com, 톱스타뉴스",
+     "id": 71,
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5"
+    },
+    {
+     "title": "비트코인 4만6000달러 회복 MSTR·ASST 10%↑…JP모건 '양자 공포로 극단적 약세' 경고",
+     "summary": "비트코인 가격이 4.6만 달러 위로 올랐으나 JP모건은 양자컴퓨팅 위협으로 포지셔닝 지표가 극단적 약세 구간에 진입했다고 진단했다.",
+     "source": "Bitcoin Magazine, The Block",
+     "id": 196,
+     "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000"
+    },
+    {
+     "title": "트럼프 가문 USD1 스테이블코인 유통량 63% 급감…CZ 보유분 처분 의혹",
+     "summary": "월드리버티파이낸셜 USD1 발행잔액이 2월 고점 대비 63% 줄어든 20억 달러로 축소, 초기 투자자 CZ가 보유분 매도한 정황이 포착됐다.",
+     "source": "블록미디어",
+     "id": 49,
+     "link": "https://www.blockmedia.co.kr/archives/1180873?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "SEC 스테이블코인 차등 공제 제안…월가 특정 스테이블코인에 98만 달러 인센티브",
+     "summary": "SEC 브로커딜러 자본규제 개정안이 적격 스테이블코인 보유 시 차등 공제 혜택을 줘 특정 코인에 유리하게 작용할 수 있다는 분석이다.",
+     "source": "CryptoSlate",
+     "id": 68,
+     "link": "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another/"
+    },
+    {
+     "title": "바이낸스 2027년까지 포스트퀀텀 인프라·콜드월렛 업그레이드 완료·1000만 달러 펀딩",
+     "summary": "바이낸스가 양자컴퓨터 위협 대비해 2027년 초까지 인프라·지갑 마이그레이션 완료 목표로 1000만 달러 투입 계획을 발표했다.",
+     "source": "The Block",
+     "id": 195,
+     "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "overview": "국내에서는 천만문화재단이 차세대 미술 인재 33명을 선발해 총상금 1억2100만원을 수여했고, 서울책보고와 아트책보고가 겨울 기획전을 열었으며, 명동성당에서 성탄축제가 개최되고 배수아 작가가 신간 인터뷰에서 사랑의 본질을 논했습니다. 해외에서는 뉴욕과 홍콩 등 주요 미술관이 만화·애니메이션 전시로 제도권 인정을 확대하고 있으며, 아트두바이가 2027년 4월 개최와 새 참여 금융 모델을 도입하고, 크리스티가 50주년 기념 경매를 레인보우룸에서 열며, 소더비가 2026년 예상 매출 97억 달러로 역대 최고치를 기록할 전망입니다.",
+   "items": [
+    {
+     "title": "천만문화재단, 차세대 미술 인재 33명 선발…상금 1억2100만원",
+     "summary": "천만문화재단이 청년 미술인재 공모를 통해 33명을 선발하고 총상금 1억2100만원과 해외 크리틱 기회를 제공한다.",
+     "source": "뉴스로드, 핀포인트뉴스",
+     "id": 75,
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lOFZpWjFtRS1Vbzg5Rm10Yl9HNXJjbGxzR3pVT0JQVVVoODBWQkFVNXZDS01ZMmNCOVAyVTJYTDlGZGhRdHRWM3hGaGdiQ28zYVVhNFc5aDZndUFuaHRBUDJ0Z3hoMlA0YzN30gFvQVVfeXFMTXQ5c1pPdFNkd1cySkVNN0h1UVdLenFrQ3lrTEZVZlNMSHhfRDRyTzlDLTA5RnVBb2xVRjljMjZnNDJVRXM2dTlhOEpNTE1BbUZEN1J0WFd6WlhqYkFmQUxrUWNybi1hLUhHWUZGM2VN?oc=5"
+    },
+    {
+     "title": "서울책보고·아트책보고 겨울 기획전 개최",
+     "summary": "서울시가 복합도서문화공간 서울책보고와 서울아트책보고에서 겨울 기획 프로그램을 18일부터 선보인다.",
+     "source": "연합뉴스",
+     "id": 387,
+     "link": "https://www.yna.co.kr/view/AKR20261217174600004"
+    },
+    {
+     "title": "명동성당 성탄축제 '2026 명동, 겨울을 밝히다' 24~25일 열려",
+     "summary": "천주교 서울대교구가 성탄절을 맞아 명동대성당 일대에서 성탄마켓, 음악공연, 미디어파사드 등 축제를 개최한다.",
+     "source": "뉴시스",
+     "id": 36,
+     "link": "https://www.newsis.com/view/NISX20261217_0003913990"
+    },
+    {
+     "title": "배수아 작가 \"사랑은 사랑이 없다면 몰랐을 거대한 상실의 경험\"",
+     "summary": "소설가 배수아가 신간 관련 인터뷰에서 사랑의 본질을 상실과 연결해 설명했다.",
+     "source": "연합뉴스",
+     "id": 134,
+     "link": "https://www.yna.co.kr/view/AKR20261217184100005"
+    },
+    {
+     "title": "뉴욕·홍콩 등 주요 미술관, 만화·애니메이션 전시로 아트월드 승인",
+     "summary": "뉴욕부터 홍콩까지 박물관들이 만화·애니메이션 전시를 열고 경매에서도 고가에 낙찰되며 제도권 인정이 확대되고 있다.",
+     "source": "The Art Newspaper",
+     "id": 242,
+     "link": "https://www.theartnewspaper.com/2026/12/17/manga-anime-art-world-seal-approval-blockbuster-museum-shows"
+    },
+    {
+     "title": "아트두바이 2027년 4월 개최·참가비 새 모델 도입",
+     "summary": "아트두바이가 2027년 4월로 일정을 되돌리고 새로운 '참여 금융 모델'을 도입한다.",
+     "source": "ARTnews",
+     "id": 331,
+     "link": "https://www.artnews.com/art-news/market/art-dubai-2027-exhibitor-list-new-finance-model-1234811093/"
+    },
+    {
+     "title": "크리스티 50주년 기념 2027년 5월 경매 레인보우룸에서 개최",
+     "summary": "크리스티가 뉴욕 첫 경매 50주년을 맞아 록펠러센터 레인보우룸에서 봄 경매를 연다.",
+     "source": "ARTnews",
+     "id": 450,
+     "link": "https://www.artnews.com/art-news/market/christies-rainbow-room-may-auctions-50th-anniversary-1234810765/"
+    },
+    {
+     "title": "소더비 2026년 예상 매출 97억 달러 역대 최고",
+     "summary": "소더비가 럭셔리·걸작·중동 수요로 2026년 매출 97억 달러를 기록해 전년 대비 36% 증가할 전망이다.",
+     "source": "ARTnews, The Art Newspaper",
+     "id": 207,
+     "link": "https://www.artnews.com/art-news/market/sothebys-projected-2026-sales-results-luxury-masterpieces-1234810871/"
+    }
+   ],
+   "id": 75
+  },
+  {
+   "topic": "AI",
+   "overview": "한양대 논술 시험에서 AI 앱을 이용한 부정행위로 6명이 기소돼 10년간 응시제한과 국내 대학 입학 금지를 받았으며, 교육계와 언론은 AI 커닝이 기존 평가 방식의 한계를 드러내 교육 체계 전반의 개편이 필요하다고 지적했습니다. 지슨은 AI 부정행위 탐지 전파탐지기 대여·구독 서비스를 출시했고, 앤트로픽은 클로드 데스크톱에 '퀵 라이트' 베타와 실시간 음성 협업 기능을 추가했습니다. 구글은 실시간 동시 대화가 가능한 제미나이 라이브와 듀플렉스 모델을 공개했고, 메타는 뮤즈 이미지·비디오 생성 모델을 동시 출시해 영상 길이를 30초로 확대했습니다. 앤트로픽은 클로드 추측 카탈로그 공개와 생물학 연구 1억 달러 그랜트 지원 계획을 발표했습니다.",
+   "items": [
+    {
+     "title": "수능 AI 부정행위 6명 기소…10년간 응시제한·국내 대학 입학 불허",
+     "summary": "한양대 논술 시험에서 AI 앱을 자체 개발해 부정행위를 한 10수생 등 6명이 기소돼 10년 응시제한과 국내 대학 입학 금지를 받았다.",
+     "source": "KBS 뉴스, JTBC, 연합뉴스TV",
+     "id": 24,
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZWJCOTlhSml2Z0ZpTFg5OTVOQUsxakxPSHBoXy0tQnpkLXZ1WjVac3dkaFB2dzdxSEIycjQ3VTFSTXdBSVJYaU5Yd1N2YnVOajRSb3BRUTQtY1lNcXZxeEoteFhLUQ?oc=5"
+    },
+    {
+     "title": "교육계 \"AI 커닝이 기존 평가 방식 구시대적임을 드러냈다\"",
+     "summary": "교수신문 기고에서 AI 부정행위가 평가 체계를 넘어 교육 체계 전체를 바꿔야 함을 보여준다는 지적이 나왔다.",
+     "source": "교수신문",
+     "id": 521,
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kRll3Z2xOLXJ4ZkdmMV9LeTZYb2YzZlRTekl2eEFtQXlIVkRfNGNHTzdIN3NYbFRIajJXX0FQR3NrUktQT1lDXzdzZjBMcE5XRHlYYnRTc2xiNU5kYTBtNlloSU1oVWc?oc=5"
+    },
+    {
+     "title": "경향신문 \"AI 커닝이 불붙인 수능 개편론…평가 넘어 교육 체계 바꿔야\"",
+     "summary": "언론 보도에서 AI 부정행위를 계기로 수능 등 평가 제도 전면 개편 논의가 확산되고 있다고 전했다.",
+     "source": "경향신문",
+     "id": 523,
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kNHBlLTZkTUNpZ0h5ZkJaeGZCek9wemd4RVAwUy0waExKOUt2Q1J4dUNJLWdhNGpxRnMyUms3WWdYOEYyUUJwR3ZhZE1LRzRtQmRoT2ljbHhVd9IBX0FVX3lxTE5ONnR2anNzeFNHaWxyUXNVSlVscVBQYVF6NnNxamVpZERQT3dGd1dMUVl3LTlKM3Z4UklaTC00TkJlV2x3ZU5UR3BhYkVlU2otUFQ1SHhaT3lPcWp5V05F?oc=5"
+    },
+    {
+     "title": "지슨, AI 시험 부정행위 탐지 전파탐지기 대여·구독 서비스 출시",
+     "summary": "지슨이 시험장 내 AI 기기 사용을 탐지하는 전파탐지기를 대여·구독 형태로 공급하기 시작했다.",
+     "source": "전자신문",
+     "id": 511,
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rSUotbUJTM2hJSHRlSHlHMlBMWlN5c3pxWFhYbWxtbWw0bTFnU2x0d1NMX1hKTmlpWTR1Y3lSSXY3Q0c4M01tOEpOLUpTZw?oc=5"
+    },
+    {
+     "title": "앤트로픽, 클로드 데스크톱 '퀵 라이트' 베타 출시…범용 음성 입력 도구로",
+     "summary": "앤트로픽이 클로드 데스크톱 앱에 음성으로 타 앱·웹에서 글쓰기·편집 가능한 '퀵 라이트' 기능을 베타로 공개했다.",
+     "source": "AI타임스, The Verge",
+     "id": 137,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218582"
+    },
+    {
+     "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 기능 추가",
+     "summary": "개발자가 자연어로 지시하면 클로드 코드가 수행하고 음성으로 결과를 전달하는 실시간 음성 협업 기능을 도입했다.",
+     "source": "AI타임스",
+     "id": 266,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218555"
+    },
+    {
+     "title": "구글, 제미나이 라이브 1·듀플렉스 1 공개…실시간 동시 대화 모델",
+     "summary": "구글이 사용자 발화 종료를 기다리지 않고 맞장구·선발화 등 자연스러운 실시간 대화가 가능한 모델 2종을 발표했다.",
+     "source": "AI타임스, Google DeepMind",
+     "id": 506,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218569"
+    },
+    {
+     "title": "메타, 뮤즈 이미지 2·비디오 2 동시 출시…영상 생성 30초로 확대",
+     "summary": "메타가 개인용 AI '뮤즈'에 이미지·동영상 생성 모델을 추가하며 영상 길이를 최대 30초로 늘리고 편집·음향 동기화 기능을 넣었다.",
+     "source": "AI타임스",
+     "id": 390,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218551"
+    },
+    {
+     "title": "앤트로픽, 클로드 추측 카탈로그 공개·생물학 연구 1억 달러 그랜트",
+     "summary": "앤트로픽이 클로드로 공공 과학데이터에서 찾아낸 수만 개 후보 발견 중 유망 아이디어를 공개하고 과학자 연구비 최대 1억 달러를 지원한다.",
+     "source": "Anthropic",
+     "id": 11,
+     "link": "https://www.anthropic.com/conjectures"
+    }
+   ],
+   "id": 24
+  },
+  {
+   "topic": "정치·사회",
+   "overview": "고려대 학생총회에서 조희대 대법원장 탄핵 규탄 결의안이 압도적 찬성으로 가결돼 전국 대학가로 시국선언이 확산되고 있으며, 민주당은 우박 피해 점검 직후 해외 골프 여행을 다녀온 함평군수에 대한 윤리감찰을 지시했습니다. 한미 국방장관은 전시작전통제권 전환에 원론적으로 합의하고 정상회담에서 구체적 진전을 논의하기로 했으며, 국민의힘은 서울역에서 조희대 탄핵 기각과 이재명 재판 재개를 촉구하는 집회를 열었습니다.",
+   "items": [
+    {
+     "title": "고려대 학생총회, 조희대 대법원장 탄핵 규탄 결의안 가결…전국 대학가 확산",
+     "summary": "고려대 학생 2201명 중 2166명이 찬성해 탄핵 규탄 결의안을 가결했으며 계명대 등 전국 대학가로 시국선언이 확산되고 있다.",
+     "source": "한겨레, 연합뉴스, 조선일보",
+     "id": 41,
+     "link": "https://www.hani.co.kr/arti/society/society_general/1292553.html"
+    },
+    {
+     "title": "민주당, 우박 피해 방문 이틀 뒤 해외 골프 여행 함평군수 윤리감찰 지시",
+     "summary": "김민석 대표가 우박 피해 현장 점검 직후 해외 골프 여행을 다녀온 이남오 함평군수에 대한 감찰 조사를 지시했다.",
+     "source": "한겨레, 경향신문",
+     "id": 169,
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1292545.html"
+    },
+    {
+     "title": "한미 국방장관, 전작권 전환 원론적 합의…정상회담서 돌파구 모색",
+     "summary": "한미 국방당국이 전시작전통제권 전환에 원론적으로 합의하고 정상회담에서 구체적 진전을 논의할 예정이다.",
+     "source": "한겨레",
+     "id": 296,
+     "link": "https://www.hani.co.kr/arti/politics/defense/1292543.html"
+    },
+    {
+     "title": "국민의힘, 서울역서 조희대 탄핵 기각·이재명 재판 재개 촉구 집회",
+     "summary": "여당이 서울역에서 대법원장 탄핵안 기각과 대통령 재판 재개를 요구하는 현장 원내대책회의를 열었다.",
+     "source": "연합뉴스",
+     "id": 388,
+     "link": "https://www.yna.co.kr/view/AKR20261217166600001"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "overview": "미국의 새로운 칩 수출 제한으로 중국 AI 기업들이 고성능 GPU 확보에 난항을 겪으며 자국 반도체 생태계의 한계를 호소하고 있습니다. 미 상원 은행위원회는 엔비디아 이사회 의장과 이사 3인, 법무자문, 상무부 관료를 소환해 대중국 칩 유출 경위를 조사할 방침이며, 청문회에서 러트닉 상무장관이 책임을 엔비디아와 타 부처로 돌리자 여야 의원들이 강하게 질타했습니다.",
+   "items": [
+    {
+     "title": "중국 AI 기업들 '엔비디아 칩 차단에 포탄받이 신세'…자국 칩 설계·제조 역량 부족 호소",
+     "summary": "미국의 새로운 칩 수출 제한으로 중국 기업들이 고성능 GPU 확보에 난항을 겪으며 국내 반도체 생태계 한계를 토로하고 있다.",
+     "source": "NYT",
+     "id": 55,
+     "link": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
+    },
+    {
+     "title": "상원 패널 엔비디아 이사회 의장·이사 3인 증언 강제 추진…대중국 칩 유출 경위 조사",
+     "summary": "상원 은행위원회가 엔비디아 수출통제 감독 이사들과 법무자문, 상무부 관료를 공개 청문·비공개 면담 대상으로 소환할 방침이다.",
+     "source": "Decrypt, NYT",
+     "id": 65,
+     "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china"
+    },
+    {
+     "title": "루트닉 상무장관 '엔비디아 스캔들 내 탓 아냐' 발언에 여야 의원들 '믿기 어렵다' 질타",
+     "summary": "청문회에서 루트닉 장관이 메가스피드 칩 차단 책임을 엔비디아 내부 조치·타 부처로 돌리자 의원들이 강하게 반박했다.",
+     "source": "Wired, NYT",
+     "id": 225,
+     "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "overview": "NBA 토론토 랩터스의 프랜차이즈 스타 커와이 레너드가 무릎 수술로 최소 2개월 결장이 확정됐으며, 영국 크리켓 대표팀 데뷔전인 아사 트라이브가 요하네스버그 테스트 경기에서 하프센추리를 기록했습니다.",
+   "items": [
+    {
+     "title": "NBA 토론토 레너드, 무릎 수술로 최소 2개월 결장",
+     "summary": "토론토 랩터스의 프랜차이즈 스타 커와이 레너드가 무릎 수술을 받아 최소 2개월간 경기에 나서지 못하게 됐다.",
+     "source": "연합뉴스",
+     "id": 29,
+     "link": "https://www.yna.co.kr/view/AKR20261218017300007"
+    },
+    {
+     "title": "영국 크리켓 데뷔전 트라이브, 요하네스버그 테스트서 하프센추리",
+     "summary": "잉글랜드 대표팀 발탁 24시간 만에 테스트 데뷔한 아사 트라이브가 남아공 요하네스버그에서 하프센추리를 기록했다.",
+     "source": "BBC",
+     "id": 103,
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "KBS 뉴스",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Korea Times",
+   "Yonhap English",
+   "이투데이",
+   "뉴스로드",
+   "JTBC",
+   "톱스타뉴스",
+   "동아일보",
+   "핀포인트뉴스",
+   "연합뉴스TV",
+   "Chosunbiz",
+   "YTN",
+   "센머니",
+   "연합인포맥스",
+   "교수신문",
+   "세계일보"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "Hugging Face",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "EdSurge",
+   "TRT World",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "CryptoSlate",
+   "Reuters",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "fundsforNGOs",
+   "ARTnews",
+   "Artforum",
+   "Hyperallergic",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "China Daily",
+   "WSJ",
+   "TradingView",
+   "Times Higher Education",
+   "USA Today",
+   "Times Union",
+   "Yahoo Finance",
+   "The Business Times",
+   "조선일보",
+   "헤럴드경제"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-18",
+   "sky": "구름 조금",
+   "now": "-2°",
+   "lo": "-3°",
+   "hi": "4°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −2°, 최저 −6°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "흐림 -5°/1°",
+   "dust": {
+    "pm25": 21,
+    "pm10": 24,
+    "grade": "보통"
+   }
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-18",
+   "sky": "구름 조금",
+   "now": "3°",
+   "lo": "0°",
+   "hi": "6°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −2°, 최저 −3°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "구름 조금 -2°/5°",
+   "dust": {
+    "pm25": 23,
+    "pm10": 27,
+    "grade": "보통"
+   }
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-17",
+   "sky": "맑음",
+   "now": "25°",
+   "lo": "9°",
+   "hi": "25°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 0°, 최저 0°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "맑음 11°/28°",
+   "dust": {
+    "pm25": 18,
+    "pm10": 19,
+    "grade": "보통"
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,153.66",
+   "chg": 2.26
+  },
+  {
+   "name": "나스닥",
+   "value": "24,420.18",
+   "chg": 4.14
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,196.60",
+   "chg": 3.19
+  },
+  {
+   "name": "원/달러",
+   "value": "1,340.0원",
+   "chg": -0.06
+  },
+  {
+   "name": "금(온스)",
+   "value": "$3,714.2",
+   "chg": 2.07
+  },
+  {
+   "name": "비트코인",
+   "value": "$45,571",
+   "chg": 3.6
+  },
+  {
+   "name": "이더리움",
+   "value": "$1,473",
+   "chg": 8.42
+  }
+ ],
+ "message": {
+  "ko": "해야 할 일 앞에서 주저하게 돼도, 당신의 이야기는 아직 쓰이는 중이에요. 좋은 하루 보내요.",
+  "en": "Even if you hesitate before what must be done, your story is still being written. Have a good day."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 524,
+  "outlets": 113,
+  "failed_feeds": [
+   "Import AI"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-17T22:27:53.819518+00:00"
+}
