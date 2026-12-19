@@ -1,0 +1,554 @@
+{
+ "headline": "무료 AI가 한도·혼잡으로 응답하지 못해 오늘은 헤드라인만 제공합니다 (잠시 뒤 자동으로 다시 시도하며, 안 되면 다음 발송부터 요약이 돌아옵니다)",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "items": [
+    {
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+     "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+     "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Po…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
+    },
+    {
+     "title": "Romanian F-16 pilots shoot down drone over Black Sea",
+     "summary": "The interception comes a day after three ships off Romania's Black Sea coast were hit in a drone attack, an incident Buc…",
+     "source": "Kyiv Independent",
+     "link": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/"
+    },
+    {
+     "title": "호르무즈 물류 차질이 부른 두바이의 '성탄트리 공수작전'",
+     "summary": "이란 전쟁 장기화로 호르무즈 해협의 해상 물류에 차질이 빚어지면서 아랍에미리트(UAE) 두바이 기업들이 크리스...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261220006600009"
+    },
+    {
+     "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+     "summary": "JERUSALEM, Dec 19 (Reuters) - Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protes…",
+     "source": "Al-Monitor",
+     "link": "https://www.al-monitor.com/originals/2026/12/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn"
+    },
+    {
+     "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+     "summary": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel’s new govern…",
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
+    },
+    {
+     "title": "What in the World?",
+     "summary": "Test yourself on the week of Dec. 12: Israel launches a commission of inquiry, world leaders attend the G-20 summit, and…",
+     "source": "Foreign Policy",
+     "link": "https://foreignpolicy.com/2026/12/18/news-quiz-israel-commission-inquiry-g20-taiwan-japan-agreement/"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "items": [
+    {
+     "title": "“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고",
+     "summary": "이익 전망 올랐지만 수익률은 하락 AI 수요·반도체 지속성이 투자 성패 선별적 가치주·성장주 접근 제안 “이제 무조건적인 AI 투자는 아냐”맥쿼리증권이 내년 한국 증시에 대해 주가..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/stock/12238482"
+    },
+    {
+     "title": "내년에도 자사주가 떠받치고 외국인은 계속 팔까",
+     "summary": "",
+     "source": "조선일보",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/20/KUC2MOSFS5DRRGJ2MRVQRE3IYE/"
+    },
+    {
+     "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+     "summary": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly"
+    },
+    {
+     "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
+     "summary": "",
+     "source": "한국경제",
+     "link": "https://www.hankyung.com/article/2026121896566"
+    },
+    {
+     "title": "10만원인 주식, 권리는 고작 40원? … ELW, 주가 올라도 돈 잃는 이유",
+     "summary": "주식 거래 권리를 보유하는 주식워런트증권(ELW)지난 [최병일의 금융 리터러시 2.0] 시리즈에는 인공지능(AI)을 활용해 옵션의 기본 원리와 기초자산의 가격 변화에 따른 손익 구..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/economy/12237893"
+    },
+    {
+     "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍",
+     "summary": "",
+     "source": "한겨레",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1292675.html"
+    },
+    {
+     "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
+     "summary": "韓·美 28개사 실적 196건 분석 이익 증가 후 주가 함께 오른 경우 양국에서 모두 더 많이 확인됐지만 엇박자 비율 한국 42%·미국 50% “시장기대와 이익 지속가능성 봐야”#..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/stock/12238324"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "items": [
+    {
+     "title": "사토시 추정 110만BTC⋯동결 놓고 논쟁",
+     "summary": "비트코인(BTC) 창시자 사토시 나카모토가 보유한 것으로 추정되는 약 110만BTC의 처리 방안을 놓고 논쟁이 다시 불붙었다. 비트코인닷오알지(bitcoin.org) 운영자 코브라는 기존 암호 체계의 장기 보안에 대…",
+     "source": "블록미디어",
+     "link": "https://www.blockmedia.co.kr/archives/1181564?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "Here’s what happened in crypto today",
+     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price,…",
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+     "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are appr…",
+     "source": "Decrypt",
+     "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
+    },
+    {
+     "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+     "summary": "Solana led by holding addresses, while after-close Tesla and Nvidia quotes showed how the swap route varied by token and…",
+     "source": "CryptoSlate",
+     "link": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/"
+    },
+    {
+     "title": "[뉴욕 코인시황] 미 증시 반등·ETF 순유입…비트코인 4만7000달러 회복",
+     "summary": "일본은행이 기준금리를 1.50%로 올린 뒤 미국 증시가 반등한 흐름을 이어받아 주말 디지털자산(가상자산) 시장도 상승했다. 19일(현지시각) 코인마켓캡에 따르면 전체 시가총액은 전일 대비 4.86% 늘어난 1조740…",
+     "source": "블록미디어",
+     "link": "https://www.blockmedia.co.kr/archives/1181561?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+     "summary": "",
+     "source": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "items": [
+    {
+     "title": "갤러리티, 백화점 전시·마케팅 지원 작가 공모",
+     "summary": "",
+     "source": "한국미술신문",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45NUVkczVqRTZXS1JSUW8tcVo2cXdfcmJpR3dFX1UxUFRhUk95SEJoU1JienlIdkdFZGVHUkFWY1hZTFRLWDg5bmtOaHJGZHRXWm1kMQ?oc=5"
+    },
+    {
+     "title": "15 Defining Museum Acquisitions of 2026",
+     "summary": "From the Victoria & Albert (V&A) Museum’s purchase of the first video ever uploaded to YouTube to the first Artemisia Ge…",
+     "source": "Hyperallergic",
+     "link": "https://hyperallergic.com/15-defining-museum-acquisitions-of-2026/"
+    },
+    {
+     "title": "TOP 10 installations of 2026",
+     "summary": "10 installations that shaped 2026 As we reflect on 2026, this annual roundup brings together ten installations that tran…",
+     "source": "Designboom",
+     "link": "https://www.designboom.com/art/top-10-installations-2026/"
+    },
+    {
+     "title": "Roxana Marcoci Wins 2026 Bega Art Prize",
+     "summary": "Roxana Marcoci, acting chief curator and senior curator of photography at the Museum of Modern Art, New York, has been n…",
+     "source": "Artforum",
+     "link": "https://www.artforum.com/news/2026-bega-art-prize-1234766222/"
+    },
+    {
+     "title": "The Most Influential Artists of 2026",
+     "summary": "In 2026, the art world vacillated between spectacle and restraint. Major museums staged blue-chip blockbuster shows—“ Kr…",
+     "source": "Artsy",
+     "link": "https://www.artsy.net/article/artsy-editorial-influential-artists-2026"
+    },
+    {
+     "title": "마이클 리·박혜나·유리아 한 무대에…대구 서구 송년음악회",
+     "summary": "뮤지컬 배우 마이클 리, 박혜나, 유리아가 대구 서구문화회관 송년음악회에서 한 무대에 오른다. 20일 서구문화회관에 따르면 송년음악회 '아듀! 2026'이 26일 오후 5시 공연장에서 열린다. 세 배우가 엘팝스오케스…",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916135"
+    },
+    {
+     "title": "한지와 먹으로 쌓아 올린 50여 년…송수련의 '관조-추상'",
+     "summary": "글씨를 쓰고 그 위에 다시 글씨를 쓴다. 한지의 앞뒤로 수없이 쓰고 덧쓰다 보면 어느 순간 글자는 읽을 수 없게 된다. 문장이 사라진 자리에는 무수한 점과 선, 먹의 흔적이 남는다. 화면은 채워지는데 마음은 비워진다…",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915411"
+    },
+    {
+     "title": "Artist Donald Kaufman, Creator of Revered Paint Colors, Dies at 90",
+     "summary": "Plus, a Seoul museum looks at Korean artists in postwar Paris, and other art matters. The post Artist Donald Kaufman, Cr…",
+     "source": "Artnet News",
+     "link": "https://news.artnet.com/artnet-bulletin/donald-kaufman-cafe-des-artistes-bulletin-dec-18-2851010"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "items": [
+    {
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how of…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+     "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+     "source": "Google AI",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+     "title": "Expanding our safeguards on AI research",
+     "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus…",
+     "source": "Anthropic",
+     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+     "summary": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competi…",
+     "source": "Latent Space",
+     "link": "https://latent.space/p/ainews-gpt-live-1-2/"
+    },
+    {
+     "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+     "summary": "앤트로픽이 외부 개발자들이 최신 '클로드'를 이용해 더 강력한 대형언어모델(LLM)을 개발하는 것을 제한하기로 했다. 하지만 자체 연구용 모델에는 같은 제한을 적용하지 않기로 해, 일론 머스크 CEO를 비롯한 AI…",
+     "source": "AI타임스",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218649"
+    },
+    {
+     "title": "How we built Intelligent UI in ChatGPT",
+     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+     "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become…",
+     "source": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+     "title": "Advancing the Model Hardware Standard with Arm",
+     "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model…",
+     "source": "Anthropic",
+     "link": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+     "title": "‘It’s me but not me’: can AI give good beauty advice?",
+     "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and G…",
+     "source": "The Guardian AI",
+     "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "items": [
+    {
+     "title": "'가스라이팅'으로 뜯긴 돈 돌려받는다…내년초 민법 개정 가능성",
+     "summary": "이른바 '가스라이팅'(심리적 지배)을 당해 불리한 의사 표시를 한 경우 되돌릴 수 있도록 정부가 민법 개정 작...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261219055100004"
+    },
+    {
+     "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", c…",
+     "source": "BBC 교육",
+     "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "Cambridge embroiled in new row as chancellor steps back over sexual allegations",
+     "summary": "Chris Smith steps down ‘on interim basis’ and launches broadside against vice-chancellor after misconduct investigation…",
+     "source": "The Guardian 교육",
+     "link": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor"
+    },
+    {
+     "title": "핵잠·전작권 ‘속도’ 공감했지만…트럼프 ‘무역적자’ 새 청구서 내밀었다",
+     "summary": "",
+     "source": "한겨레",
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1292751.html"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "items": [
+    {
+     "title": "스페이스X '스타링크', 달리는 차에서도 쓴다…韓 B2C 시장 공략",
+     "summary": "스페이스X가 저궤도 위성인터넷 '스타링크'의 주행 차량용 서비스를 한국에서도 시작한다. 지난해 12월 국내 시장에 진출한 지 1년 만이다. 오프라인 유통망 확대와 단말기·통신요금 할인에 이어 서비스 이용 범위를 넓히…",
+     "source": "전자신문",
+     "link": "https://www.etnews.com/20261218000418"
+    },
+    {
+     "title": "Hackers Claim Data Theft From Italian Law Firm Chiomenti",
+     "summary": "A group of hackers claims to have stolen confidential documents from Chiomenti, a major Italian law firm that advises on…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-19/hackers-claim-data-theft-from-italian-law-firm-chiomenti"
+    },
+    {
+     "title": "사람 소변으로 키운 상추·토마토, 먹어도 괜찮을까?... 뜻밖의 연구 결과",
+     "summary": "스페인 연구진이 남성용 소변기에서 수집한 소변을 비료로 가공해 채소를 재배한 결과, 인체에 미치는 건강상 위험이 매우 낮다는 연구 결과를 발표했다. 화학비료를 대체할 친환경 농업 기술로 활용될 수 있을지 주목된다.…",
+     "source": "전자신문",
+     "link": "https://www.etnews.com/20261218000309"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "items": [
+    {
+     "title": "'36번째 우승 트로피' 뮐러의 직격…\"MLS 선수들, 더 분발해야\"",
+     "summary": "미국 메이저리그사커(MLS) 무대에서 개인 통산 36번째 우승 트로피를 들어 올린 '독일 축구 레전드' 토마스...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261220011400007"
+    },
+    {
+     "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+     "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premie…",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "ai": false,
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "KBS 뉴스",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Korea Times",
+   "Yonhap English",
+   "톱스타뉴스",
+   "매일경제 마켓",
+   "한국미술신문",
+   "투데이충남",
+   "YTN",
+   "bnt뉴스",
+   "CNC NEWS",
+   "연합뉴스TV",
+   "CBC뉴스",
+   "이데일리",
+   "동아일보",
+   "게임톡",
+   "연합인포맥스",
+   "이투데이",
+   "금강일보",
+   "KB Think",
+   "전남일보|진일보",
+   "뉴스1",
+   "programs.sbs.co.kr"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "Hugging Face",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "EdSurge",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "CryptoSlate",
+   "Yahoo Finance",
+   "Forex Factory",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "fundsforNGOs",
+   "ARTnews",
+   "Artforum",
+   "Hyperallergic",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "Fortune",
+   "BigGo Finance",
+   "Livemint",
+   "Reuters",
+   "FinanceFeeds",
+   "CEO Magazyn"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-20",
+   "sky": "흐림",
+   "now": "-6°",
+   "lo": "-6°",
+   "hi": "2°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 +1°, 최저 −2°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "구름 조금 -5°/3°",
+   "dust": {
+    "pm25": 12,
+    "pm10": 13,
+    "grade": "좋음"
+   }
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-20",
+   "sky": "강한 눈",
+   "now": "-2°",
+   "lo": "-2°",
+   "hi": "4°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −1°, 최저 0°",
+   "precip": "눈 예보(강수확률 84%, 적설 약 2.4cm)",
+   "tomorrow": "눈 -1°/6°",
+   "dust": {
+    "pm25": 15,
+    "pm10": 17,
+    "grade": "좋음"
+   }
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-19",
+   "sky": "대체로 맑음",
+   "now": "24°",
+   "lo": "10°",
+   "hi": "26°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 0°, 최저 +1°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "이슬비 12°/18°",
+   "dust": {
+    "pm25": 20,
+    "pm10": 21,
+    "grade": "보통"
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,150.48",
+   "chg": -0.06
+  },
+  {
+   "name": "나스닥",
+   "value": "24,888.18",
+   "chg": 1.92
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,301.33",
+   "chg": 1.46
+  },
+  {
+   "name": "원/달러",
+   "value": "1,347.0원",
+   "chg": 0.61
+  },
+  {
+   "name": "금(온스)",
+   "value": "$3,677.9",
+   "chg": -1.52
+  },
+  {
+   "name": "비트코인",
+   "value": "$47,061",
+   "chg": 2.97
+  },
+  {
+   "name": "이더리움",
+   "value": "$1,565",
+   "chg": 3.29
+  }
+ ],
+ "message": {
+  "ko": "작업이 막혀 있는 것 같아도, 오늘 흘린 땀방울이 내일의 자랑이 될 거예요. 오늘도 응원할게요.",
+  "en": "Even when your work feels stuck, today's sweat will become tomorrow's pride. Cheering for you today."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 523,
+  "outlets": 116,
+  "failed_feeds": [
+   "Import AI",
+   "구글뉴스(AI 교육)",
+   "구글뉴스(AI cheating)"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-19T23:51:35.320244+00:00"
+}
