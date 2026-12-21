@@ -1,0 +1,541 @@
+{
+ "headline": "무료 AI가 한도·혼잡으로 응답하지 못해 오늘은 헤드라인만 제공합니다 (잠시 뒤 자동으로 다시 시도하며, 안 되면 다음 발송부터 요약이 돌아옵니다)",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "items": [
+    {
+     "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+     "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+    },
+    {
+     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "France talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza",
+     "summary": "France talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza Submitted by Elis Gjevori…",
+     "source": "Middle East Eye",
+     "link": "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza"
+    },
+    {
+     "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+     "summary": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+     "source": "DW",
+     "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "title": "Caught between a ceasefire and Israeli fire, a Lebanese village waits to rebuild",
+     "summary": "Along the edge of the 'Yellow Line' — the Israel-drawn boundary carving out a depopulated buffer zone in southern Lebano…",
+     "source": "LA Times",
+     "link": "https://www.latimes.com/world-nation/story/2026-12-20/caught-between-ceasefire-israeli-fire-lebanese-village-waits-to-rebuild"
+    },
+    {
+     "title": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
+     "summary": "Previously on Dec. 4, Germany's Defense Minister Boris Pistorius announced that Berlin would rush IRIS-T missile shipmen…",
+     "source": "Kyiv Independent",
+     "link": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/"
+    },
+    {
+     "title": "Russia 'tormenting' Zaporizhzhia as energy strikes mount, Zelensky says",
+     "summary": "\"The Russians are simply tormenting Zaporizhzhia. There are also many challenges in Kharkiv Oblast,\" President Volodymyr…",
+     "source": "Kyiv Independent",
+     "link": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2/"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "items": [
+    {
+     "title": "램프 떼고 로봇 키운다…현대모비스 목표가 58만원으로 올려 [오늘 나온 보고서]",
+     "summary": "램프 사업 6000억에 매각 휴머노이드 부품 양산 확정 2년 주주환원율 40% 육박흥국증권이 현대모비스의 목표주가를 55만원에서 58만원으로 올리고 투자의견 ‘매수’를 유지했다...",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/stock/12238954"
+    },
+    {
+     "title": "Asia Stocks Open Higher Following Wall Street Gain: Markets Wrap",
+     "summary": "Asian stocks rose, following gains on Wall Street, as largely positive updates on artificial intelligence projects last…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+     "title": "“SK, 중복상장 우려 해소”…목표주가 95만→70만원",
+     "summary": "iM증권은 21일 SK에 대해 주당 순자산가치(NAV)를 70만8525원으로 평가하고 목표주가를 기존 95만원에서 70만원으로 낮췄다. 투자의견은 ‘매수’를 유지했다. 새 목표주가..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/stock/12238910"
+    },
+    {
+     "title": "5대 은행 자영업자 대출 연체액 45% 늘어…부동산업은 두 배로",
+     "summary": "서울의 한 상가 공실에 임대문의 포스터가 붙어 있다. 정효진 기자고금리가 길어지고 내수가 부진하면서 5대 은행의 개인사업자 대출 연체액이 올해 들어 45% 가까이 늘어 2조3000억원에 육박했다. 특히 상업용 부동산…",
+     "source": "경향신문",
+     "link": "https://www.khan.co.kr/article/202612210811001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "“이달 9조 팔아치운 외국인 돌아올까”…코스피 산타랠리, 이번주 분수령",
+     "summary": "외국인 11거래일 연속 ‘팔자’…이달 9.5조원 순매도 AI 거품론에도 코스피 5100선 회복 증권가 이번주 코스피 ‘4800~5800’ ‘4980~5380’ 제시이번주(21~24..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/stock/12238888"
+    },
+    {
+     "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+     "summary": "The US Treasuries market is looking past the year-end holidays to fresh inflation and jobs data next month to determine…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake"
+    },
+    {
+     "title": "텐센트가 YG 주식 전량 팔았다는데…증권가 '반전 분석'",
+     "summary": "",
+     "source": "한국경제",
+     "link": "https://www.hankyung.com/article/2026122116236"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "items": [
+    {
+     "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+     "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—bu…",
+     "source": "Decrypt",
+     "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
+    },
+    {
+     "title": "Gold price prediction: Will gold shine bright during Christmas? Bullion experts weigh-in",
+     "summary": "",
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcGpNNGEzRnV6NnRtWWVGUDFFZ1RrdWdTVHhySDVKbEFXNTlPdDl6ckNxZVhJd2xWdjBubGlCR3BnM3l6RW43bE1heTJsS0tMbDlUX3FjdXFaRmhreG1ZallDZ09BWExMa1NKSkk1T1h2YzBUcnRzcVByWnNVNTltcFBNaDhqS0RvREh5Yjg0RFRqSWZTeHlVUjNQQW1pc0xUTC1xcXcyTTRDNTRvWjlUSlFpTjF6RUdLZTRHNG1nUGRUSERaMEdxaWM4UHNSYXRQNlAwLXl0dTltWlZLdkQyMnVTZkhRWVdqUDlV0gHwAUFVX3lxTFA5Sml6Qy1TSmE2dXQtVXFpVkxjUFIwaDVPdHg0a18yVWdIdVgxbG5MOUZLTXp2dmZYTVVqZDhVU2Y3Vl9ITGpVZHBISldNcDdYano3VzZBSFhzcGNFYkJPTXhVbi1ORm9IYTdmNW5KQ1hfcHJDbWFHdW9DU25kZUk5NnFSMHRiSXZHd2tTTmxhckVhSUZpc21RZzhFX1JrRV82bDBvZnVCRnMxYWExVU9kNl82Tm9rQnJhdDlySlpfVXRXODNRUFRlaGgzNlU4MWtEN2Z0Vzk5WjVkQ19iQ0Jrb3RFS2Y0SXhyUXNhWVBlcg?oc=5"
+    },
+    {
+     "title": "Dollar Index Extends Rally to Sixth Straight Week as Won-Dollar Exchange Rate Tests 1,350 Resistance",
+     "summary": "",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6WXJjZTk4TTgtUTVEdEhUZkRzZF9wZ2MzT0Z5NkJaVFFQenMxZVdSY09Ta1pxdThfTGhyMWFUOE5jak1saE1tT0JNYnZoXzMzTjlqdmZxak9RekhqUkdQX212TGJkcHMxQ0hOT2xUdk5kVS1JU2c?oc=5"
+    },
+    {
+     "title": "[뉴욕 코인시황] 비트코인 4만7000달러 못 지켰다…매수세 실종에 공포지수 ‘5’",
+     "summary": "비트코인이 주말 한때 4만7000달러를 돌파했으나 현물 매수세가 둔화하면서 다시 4만6000달러대로 밀려났다. 세계 최대 디지털자산 거래소 바이낸스에 유입된 매수세를 다른 거래소의 매도 물량이 대부분 상쇄했다. 선물…",
+     "source": "블록미디어",
+     "link": "https://www.blockmedia.co.kr/archives/1181615?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
+     "summary": "A 5,000-token pool simulation gave wrapped XRP on Base a 5.24 RLUSD edge over the XRP Ledger before network and access c…",
+     "source": "CryptoSlate",
+     "link": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/"
+    },
+    {
+     "title": "비트코인, 연내 5만달러 돌파 가능성은…”4만6300달러 지지가 분수령”",
+     "summary": "비트코인(BTC)이 연말 5만달러 재돌파를 노리는 가운데 4만6300달러 지지 여부가 반등의 분수령으로 꼽히고 있다. 20일(한국시간) 코인마켓캡에 따르면 비트코인은 이날 오후 3시45분 기준 4만6463달러에 거래…",
+     "source": "블록미디어",
+     "link": "https://www.blockmedia.co.kr/archives/1181598?utm_source=general&utm_medium=rss"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "items": [
+    {
+     "title": "\"호텔에서 만나는 파리의 낭만\" 롯데호텔, 미셸 들라크루아展 패키지",
+     "summary": "롯데호텔앤리조트는 호텔에서의 휴식과 프랑스 화가 미셸 들라크루아의 작품 관람을 함께 즐길 수 있는 아트캉스 상품을 선보인다고 21일 밝혔다. 롯데호텔앤리조트에 따르면 이번 프로모션은 롯데뮤지엄에서 내년 3월7일까지…",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916757"
+    },
+    {
+     "title": "President Kennedy’s Crocodile Briefcase, a ‘Constant Companion,’ Is Back on the Auction Block",
+     "summary": "A satchel that held confidential memos and private exchanges passed from John F. Kennedy’s personal secretary, Evelyn Li…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/20/arts/design/president-kennedys-crocodile-briefcase-a-constant-companion-is-back-on-the-auction-block.html"
+    },
+    {
+     "title": "Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK)",
+     "summary": "",
+     "source": "fundsforNGOs",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWFQd3FKTlo5enNXYUJxNHhlWVBZUUlvV1RZaEQ3aXAwdjU1bFJnMi1Fb1hla2VFeVVRZld1aGxUOVU3R2VHSWVld3hWYlhMZXpJb0tuN1d6NXpBZVN4WjNNVWRBa1RBRUN1MHFLb2tnRFo0N1BjUWd6NFV4MXRJQTZhZkxOVDVoMS1FVVZ3ZFRvYWptU0hxWDhpNTZRZmNldjVuajZsVdIBrAFBVV95cUxQbzR6d3JRR04yaWFMYWtlWW9qTUhWeHBKdlVXcEEyQllZX2dVSHo4R2haX0NQS3ppdzBIeVQtamdVaGN3MVFzblZYNXdENFpnMUEteEcwRHAyMVdYMmxKRGtnRC1NcjhfSGgycEpvdVJYbnFxNmc3eDdvVjV2R2RnR0xRYTU1eFpaSDRydzg2Sk1laGc4amZqU1R1WnM4M2lWUXQ2OXJMSXJKSmpM?oc=5"
+    },
+    {
+     "title": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
+     "summary": "An avid collector of kitsch, ceramic baubles, lamps, lace, tulle, and so much more, Portia Munson fashions sprawling ass…",
+     "source": "Colossal",
+     "link": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/"
+    },
+    {
+     "title": "An Artful Portrait of the Bowery, Worth Every Dime",
+     "summary": "At the New Museum, an entertaining exhibition shows that contemporary artists were just one of many creative generations…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/17/arts/design/an-artful-portrait-of-the-bowery-worth-every-dime.html"
+    },
+    {
+     "title": "Apply Now: Sidekick Artist Residency in Dance and Cross-Disciplinary Arts Program (United Kingdom)",
+     "summary": "",
+     "source": "fundsforNGOs",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeC1kY19nX1VtUjBaWnllRUF0ZHVYN1dwanJrakY3czl3Ti0xc0k1c1dZdk83dDM3anlNUFdqT2NBX1BSUS15ZXAxUmhLZ01iLWhnVXVYUVdxc2l1c1JweVhnTU1HRWhmRXlkR1JMZHpnRFNXWDFxWHlrLUl6ZjVCTWlMVFZJaXFVZTdlQ3lFMXEycldGT2JBVjRnWVA0NVY2VXJsREFRaGpIYW5rNFI3RE9CS252eUMycUg4WW9xNGhCQ0p5bURDNVVLVHppMnVIVnN6dNIB2gFBVV95cUxOZkk2dFpPYkozX1FKRURoQmN0VHBNbGNoMlp1Wk5VY2R1Mm1OSkxhZUZfbjJjdURISEFhMklpTWZPSGZ6UTM0MnE5Y3FyN2VVR2xVUHRUNWFJVThTZFlXYVpyZHlnbUtRSHhHQUJMb0l3MlFQNzJmR1dYRjJ0dWdoWG04bjZUcm5kQklBWmJiRVc1RldoVG1IUDRVMUpWNFN2Sk5tQWJoUk44X2JpYmlPLVhFRDY1MTdvcU1GcGZSYXBQMkIzY1BKd293ZEpaaXdzZldqakNEYTA3UQ?oc=5"
+    },
+    {
+     "title": "예매 플랫폼, 대학로 공연장 확보전쟁",
+     "summary": "NHN링크가 19일 서울 대학로에 연극·뮤지컬 전용 극장 링크더스토리(사진)를 개관했다. 옛 세우아트센터 1관을 빌려 고친 234석 규모 극장으로 개관작은 뮤지컬 '도둑맞은 책'이..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/culture/12238630"
+    },
+    {
+     "title": "“100년 뒤에도 한국문학을 대표할 소설”…한강 ‘소년이 온다’ 21세기 최고의 한국소설에",
+     "summary": "황정은은 5편으로 최다 선정한강·김애란·황정은 작가(왼쪽부터). 경향신문 자료사진한강의 <소년이 온다>가 ‘21세기 최고의 한국소설’로 선정됐다.EBS는 문학평론가, 소설가, 편집자, 출판인 등 현장 전문가 101명…",
+     "source": "경향신문",
+     "link": "https://www.khan.co.kr/article/202612201144001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "items": [
+    {
+     "title": "Introducing GPT-Live-1.2 with full-duplex video",
+     "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and respo…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "summary": "",
+     "source": "Google DeepMind",
+     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+     "title": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+     "summary": "OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals.",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
+    },
+    {
+     "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+     "summary": "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다. AI가 인간과 동등한 대우를 받을 자격이 있는지, 이를 개발한 기업은 어떤 도덕적 의무…",
+     "source": "AI타임스",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218666"
+    },
+    {
+     "title": "The year AI got better, and the backlash got worse",
+     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions abo…",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    },
+    {
+     "title": "From better models to faster inference with Etched",
+     "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+     "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+     "summary": "오픈AI가 모델 개발 초기부터 안전 연구진을 참여시키기 위해 통합했던 연구·안전 조직을 5개월 만에 다시 분리했다. AI 에이전트의 통제 이탈과 핵심 기술 유출 의혹을 잇달아 겪으며 불거진 내부 갈등을 연구 부문 최…",
+     "source": "AI타임스",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218663"
+    },
+    {
+     "title": "Global post-election report",
+     "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/global-post-election-report"
+    },
+    {
+     "title": "Stanford student uses AI to reconstruct and organize shredded documents",
+     "summary": "A 20-year-old computer science major at Stanford University shredded four unrelated documents and used OpenAI's latest m…",
+     "source": "CBS News",
+     "link": "https://www.cbsnews.com/video/stanford-student-uses-ai-reconstruct-organize-shredded-documents/"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "items": [
+    {
+     "title": "[속보] 당정 \"기술집약 부사관, 의무복무 3년…장려금 상향\"",
+     "summary": "(",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261221024500001"
+    },
+    {
+     "title": "Man Faked Stabbing to Avoid Revealing He Wasn’t Graduating College, Police Say",
+     "summary": "The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents th…",
+     "source": "NYT 교육",
+     "link": "https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html"
+    },
+    {
+     "title": "[뷰리핑] 대학가 ‘조희대 탄핵 규탄’ 총회 도미노, 23일 국회 간다",
+     "summary": "",
+     "source": "한겨레",
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1292885.html"
+    },
+    {
+     "title": "이 대통령, 5박9일 순방 마치고 귀국···환영행사에 한준호 불참",
+     "summary": "주요 20개국(G20) 정상회의와 페루 공식 방문, 한·미 정상회담 등 순방 일정을 마치고 귀국한 이재명 대통령과 김혜경 여사가 21일 경기도 성남 서울공항에 도착하고 있다. 연합뉴스이재명 대통령이 5박9일간의 미국…",
+     "source": "경향신문",
+     "link": "https://www.khan.co.kr/article/202612210815001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "items": [
+    {
+     "title": "해상풍력 입찰 산업 마중물 되나…유니슨 대형 터빈 국산화 도전",
+     "summary": "정부가 추진 중인 2026년 하반기 해상풍력 경쟁입찰이 국산 터빈 기술 발전 등 국내 산업 생태계를 강화하는 발판이 될 지 주목된다. 국내 기업이 개발한 10메가와트(MW)급 대형 풍력터빈이 입찰에 포함됐다. 업계에…",
+     "source": "전자신문",
+     "link": "https://www.etnews.com/20261218000266"
+    },
+    {
+     "title": "기아, CES서 새 로봇 첫선…아틀라스 물류산업 진출 전략 공개",
+     "summary": "기아[000270]가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 CES 2...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261221025200003"
+    },
+    {
+     "title": "SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches",
+     "summary": "SpaceX delayed Sunday’s launch attempt of its huge Starship rocket, pushing back the vehicle’s 16th flight until at leas…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "items": [
+    {
+     "title": "황희찬 2경기 연속골+MOM 선정…샬케, 묀헨글라트바흐 2-1 격파(종합)",
+     "summary": "'황소' 황희찬(30)이 2경기 연속골을 터뜨린 독일 프로축구 분데스리가 샬케04가 이번 시즌 처음 2연승을 ...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261221014851007"
+    },
+    {
+     "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+     "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance o…",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "ai": false,
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "DongA Science",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Korea Times",
+   "Yonhap English",
+   "조세일보",
+   "한국미술신문",
+   "투데이충남",
+   "자본시장뉴스",
+   "대학지성 In&Out",
+   "이데일리",
+   "경기일보",
+   "KB Think",
+   "경북일보",
+   "서울파이낸스",
+   "아시아경제",
+   "매일신문",
+   "서울경제"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "Hugging Face",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "EdSurge",
+   "BBC",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "CryptoSlate",
+   "The Economic Times",
+   "BigGo Finance",
+   "Investing.com 원자재",
+   "fundsforNGOs",
+   "ARTnews",
+   "Hyperallergic",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "Global Times",
+   "Robin J Brooks | Substack",
+   "Forex.com",
+   "NDTV",
+   "New Age BD",
+   "SBS 뉴스",
+   "The Times of India",
+   "매일경제"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-21",
+   "sky": "흐림",
+   "now": "-4°",
+   "lo": "-5°",
+   "hi": "3°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 +1°, 최저 +1°",
+   "precip": "강수 가능성 낮음(4%)",
+   "tomorrow": "구름 조금 -2°/7°",
+   "dust": {
+    "pm25": 36,
+    "pm10": 40,
+    "grade": "나쁨"
+   }
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-21",
+   "sky": "눈",
+   "now": "-1°",
+   "lo": "-2°",
+   "hi": "6°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 +2°, 최저 0°",
+   "precip": "눈 예보(강수확률 100%, 적설 약 0.6cm)",
+   "tomorrow": "대체로 맑음 -1°/8°",
+   "dust": {
+    "pm25": 16,
+    "pm10": 18,
+    "grade": "보통"
+   }
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-20",
+   "sky": "비",
+   "now": "20°",
+   "lo": "10°",
+   "hi": "23°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −4°, 최저 −1°",
+   "precip": "비 예보(강수확률 20%, 약 4.4mm)",
+   "tomorrow": "약한 비 7°/16°",
+   "dust": {
+    "pm25": 25,
+    "pm10": 28,
+    "grade": "보통"
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,213.82",
+   "chg": 1.23
+  },
+  {
+   "name": "나스닥",
+   "value": "24,888.18",
+   "chg": 1.92
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,301.33",
+   "chg": 1.46
+  },
+  {
+   "name": "원/달러",
+   "value": "1,342.5원",
+   "chg": 0.27
+  },
+  {
+   "name": "금(온스)",
+   "value": "$3,690.9",
+   "chg": 0.35
+  },
+  {
+   "name": "비트코인",
+   "value": "$46,237",
+   "chg": -1.72
+  },
+  {
+   "name": "이더리움",
+   "value": "$1,532",
+   "chg": -1.99
+  }
+ ],
+ "message": {
+  "ko": "혼자라고 느껴지는 순간에도, 기운이 나지 않아도 괜찮아요, 천천히 채우면 돼요. 오늘도 잘 해낼 거예요.",
+  "en": "Even in moments when you feel alone, it's fine if energy is low, fill it up slowly. You'll do great today."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 521,
+  "outlets": 104,
+  "failed_feeds": [
+   "Import AI",
+   "구글뉴스(금값·금 시세)"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-21T00:23:00.354679+00:00"
+}
