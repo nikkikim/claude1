@@ -1,0 +1,551 @@
+{
+ "headline": "무료 AI가 한도·혼잡으로 응답하지 못해 오늘은 헤드라인만 제공합니다 (잠시 뒤 자동으로 다시 시도하며, 안 되면 다음 발송부터 요약이 돌아옵니다)",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "items": [
+    {
+     "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+     "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any co…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
+    },
+    {
+     "title": "Ukraine’s Front Line Now Runs Through Slovakia",
+     "summary": "Ahead of Robert Fico's re-election bid, the threat from Russia has emerged as a top issue.",
+     "source": "Foreign Policy",
+     "link": "https://foreignpolicy.com/2026/12/21/slovakia-election-fico-ukraine-russia/"
+    },
+    {
+     "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+     "summary": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providi…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html"
+    },
+    {
+     "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+     "summary": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss"
+    },
+    {
+     "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
+     "summary": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Vo…",
+     "source": "CBS News",
+     "link": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/"
+    },
+    {
+     "title": "Escalating US threats against Cuba raise fears of surprise attack",
+     "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The…",
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
+    },
+    {
+     "title": "What We Know About Iran’s Military Budget",
+     "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "items": [
+    {
+     "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+     "summary": "코스닥 상장사 비트맥스[377030]는 지열 및 수열 냉난방시스템 및 연료전지의 설계 및 시공 업체 앱튼의 주식 1천335만2...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261221161300008"
+    },
+    {
+     "title": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
+     "summary": "Anthropic PBC shares fell sharply Monday as investors took gains after a six-day, 33% rally leading up to its inclusion…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak"
+    },
+    {
+     "title": "22nd Century Group announces 1-for-10 reverse stock split to maintain Nasdaq listing",
+     "summary": "",
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/sec-filings/22nd-century-group-announces-1for10-reverse-stock-split-to-maintain-nasdaq-listing-93CH-5098645"
+    },
+    {
+     "title": "비트맥스, 460억원 제3자배정 유상증자",
+     "summary": "코스닥 상장사 비트맥스[377030]는 타법인증권취득자금 등 약 460억원을 조달하고자 제3자배정 유상증자를 결정했다고 21일...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261221160700008"
+    },
+    {
+     "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정",
+     "summary": "코스피 상장사 에이프로젠[007460]은 자회사 앱튼이 운영자금 등 약 117억원을 조달하고자 제3자배정 유상증자를 결정했다고...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261221160000008"
+    },
+    {
+     "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+     "summary": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the firs…",
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
+    },
+    {
+     "title": "일학개미들도 보안株 쓸어담아 … 이달 들어 40% 넘게 오른 곳도",
+     "summary": "국내외에서 해킹 사고가 잇따르고 인공지능(AI) 발전에 따른 기존 암호체계의 안전성 우려가 커지면서 일본 증시에서도 사이버보안 관련주가 급등하고 있다. 일학개미들도 이달 들어 주..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/stock/12239582"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "items": [
+    {
+     "title": "Here’s what happened in crypto today",
+     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price,…",
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "Bitcoin (BTC) Weakens as AI Stock Rebound Bypasses Digital Assets",
+     "summary": "Bitcoin fell on Monday as a rebound in risk assets led by technology stocks did little to revive demand for the cryptocu…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets"
+    },
+    {
+     "title": "Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?",
+     "summary": "Zilliqa expects one-for-one Ethereum claims to open around Jan. 4, while balances stuck in smart contracts face manual r…",
+     "source": "CryptoSlate",
+     "link": "https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/"
+    },
+    {
+     "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+     "summary": "",
+     "source": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree"
+    },
+    {
+     "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+     "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actual…",
+     "source": "Decrypt",
+     "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation"
+    },
+    {
+     "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
+     "summary": "Binance’s new USDC gold perpetual can shrink a shared margin cushion even when the Bitcoin contract’s mark price holds f…",
+     "source": "CryptoSlate",
+     "link": "https://cryptoslate.com/a-gold-loss-can-squeeze-a-bitcoin-futures-position-on-binance/"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "items": [
+    {
+     "title": "Paintings Almost Sold for $214 Are Said to Be Nazi-Looted Masterpieces",
+     "summary": "The 14th-century works are together expected to fetch $1 million at auction, with some of the proceeds going to the esta…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/20/arts/design/paintings-almost-sold-for-214-are-said-to-be-nazi-looted-masterpieces.html"
+    },
+    {
+     "title": "갤러리티, 백화점 전시·마케팅 지원 작가 공모",
+     "summary": "",
+     "source": "한국미술신문",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45NUVkczVqRTZXS1JSUW8tcVo2cXdfcmJpR3dFX1UxUFRhUk95SEJoU1JienlIdkdFZGVHUkFWY1hZTFRLWDg5bmtOaHJGZHRXWm1kMQ?oc=5"
+    },
+    {
+     "title": "Why the Guggenheim Can’t Deaccession Its Way Out of Its Downward Spiral",
+     "summary": "Why the Guggenheim Can’t Deaccession Its Way Out of Its Downward Spiral The strangest thing about the Guggenheim New Yor…",
+     "source": "ARTnews",
+     "link": "https://www.artnews.com/art-in-america/columns/guggenheim-spiral-abu-dhabi-melissa-chiu-westermann-1234811380/"
+    },
+    {
+     "title": "듣고, 들리고, 생각하고…소리가 주인공인 전시 ‘사운드는 언제나 살아있다’",
+     "summary": "서울시립 북서울미술관 ‘사운드는 언제나 살아있다’의 ‘다리Ⅱ’(2026). 붉은 레이저 빔이 작은 거울에 반사되어 어두운 공간으로 퍼지고, 관객이 걷거나 뛰고 춤추며 빛을 가로막으면 센서가 이를 감지해 소리를 변화시…",
+     "source": "경향신문",
+     "link": "https://www.khan.co.kr/article/202612211953015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "The Mysterious Guild Navigator in ‘Dune: Part Three’ Was Inspired by Egyptian Art at the Met",
+     "summary": "The rich art direction and costume design of the “Dune” film series digests an astonishing array of artistic material: B…",
+     "source": "ARTnews",
+     "link": "https://www.artnews.com/art-news/news/dune-part-three-guild-navigator-sarcophagus-met-museum-1234811349/"
+    },
+    {
+     "title": "Memphis Bets Big on Art, Architecture and an Archive of Black Life",
+     "summary": "Three years and $220 million later, the Memphis Art Museum aims to be an immediate destination for tourists and locals a…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/16/arts/design/memphis-art-museum.html"
+    },
+    {
+     "title": "바이올리니스트 한수진, 英 악단 ECO와 협연 이어가",
+     "summary": "바이올리니스트 한수진이 영국 잉글리시 체임버 오케스트라(ECO)와 협업을 이어간다. 공연기획사 SH 아트앤클래식에 따르면 한수진이 악단의 '어소시에이트 아티스트(Associate Artist)'로 선정됐다. 이 직함…",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261221_0003918242"
+    },
+    {
+     "title": "Saint Louis Art Museum’s Impressionism Show Closes After Bird Enters Galleries",
+     "summary": "The Impressionist movement of the 19th century was all about letting art commingle with nature. But on Sunday, nature en…",
+     "source": "ARTnews",
+     "link": "https://www.artnews.com/art-news/news/saint-louis-art-museum-impressionism-show-closed-bird-1234811346/"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "items": [
+    {
+     "title": "Introducing OpenAI Voyager",
+     "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to so…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/voyager"
+    },
+    {
+     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+     "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+     "source": "Google AI",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+     "title": "Expanding our safeguards on AI research",
+     "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus…",
+     "source": "Anthropic",
+     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+     "summary": "OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to pot…",
+     "source": "Axios",
+     "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+    },
+    {
+     "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+     "summary": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competi…",
+     "source": "Latent Space",
+     "link": "https://latent.space/p/ainews-gpt-live-1-2/"
+    },
+    {
+     "title": "Advancing the Model Hardware Standard with Arm",
+     "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model…",
+     "source": "Anthropic",
+     "link": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how of…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+     "title": "How we built Intelligent UI in ChatGPT",
+     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+     "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+     "summary": "OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing thei…",
+     "source": "Axios",
+     "link": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "items": [
+    {
+     "title": "부산대 학생총회서 曺 탄핵소추 규탄 결의…\"헌정 위기\"(종합)",
+     "summary": "부산대학교 학생들이 22일 새벽 학생총회에서 조희대 대법원장 탄핵소추 가결에 대한 규탄을 결의했다...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261221166851051"
+    },
+    {
+     "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+     "summary": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protecti…",
+     "source": "NYT 교육",
+     "link": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html"
+    },
+    {
+     "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
+     "summary": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of species In…",
+     "source": "The Guardian 교육",
+     "link": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college"
+    },
+    {
+     "title": "연세대 학생총회도 개의…조희대 탄핵 입장 논의",
+     "summary": "",
+     "source": "한겨레",
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1293050.html"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "items": [
+    {
+     "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+     "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Aus…",
+     "source": "Wired",
+     "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+    },
+    {
+     "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+     "summary": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale…",
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables"
+    },
+    {
+     "title": "공공기술에 투자 더하니 글로벌 딥테크로…KST, 우수 성장기업 4곳 선정",
+     "summary": "정부출연연구기관(출연연)의 원천기술에 전문적인 투자와 성장 지원이 더해지면서 글로벌 시장을 겨냥한 딥테크 기업 육성 성과가 가시화하고 있다. 친환경 소재부터 차세대 이차전지, 위성 광통신, 바이오 소재까지 새로운 산…",
+     "source": "전자신문",
+     "link": "https://www.etnews.com/20261221000032"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "items": [
+    {
+     "title": "[부고] 배병두(KBO 심판위원)씨 빙부상",
+     "summary": "▲ 임정우(향년 80세)씨 별세, 배병두(KBO 심판위원)씨 빙부상 = 21일, 순천성가롤로병원장례식장 VIP실, 발인 23일, 장지 순천시립추...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261221168000007"
+    },
+    {
+     "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+     "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "ai": false,
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "DongA Science",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Korea Times",
+   "Yonhap English",
+   "위키트리",
+   "연합인포맥스",
+   "한국미술신문",
+   "투데이충남",
+   "Chosunbiz",
+   "CBC뉴스",
+   "시사 앤 뉴스",
+   "인공지능신문",
+   "톱스타뉴스",
+   "자본시장뉴스",
+   "MBC 뉴스",
+   "중앙일보",
+   "강원도민일보",
+   "YTN",
+   "투어코리아",
+   "매일경제 마켓",
+   "전남일보|진일보"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google AI",
+   "Anthropic",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "EdSurge",
+   "Idaho Education News",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "CryptoSlate",
+   "BullionVault",
+   "Reuters",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "fundsforNGOs",
+   "ARTnews",
+   "Artforum",
+   "Hyperallergic",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "BBC",
+   "Yahoo Finance",
+   "Forex.com",
+   "조선일보",
+   "USA Today",
+   "South China Morning Post",
+   "매일경제",
+   "GoldSilver",
+   "BigGo Finance",
+   "www.techtimes.co.uk",
+   "Global Times"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "The Guardian 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-22",
+   "sky": "구름 조금",
+   "now": "-1°",
+   "lo": "-2°",
+   "hi": "7°",
+   "mood": "어제보다 따뜻함",
+   "diff": "최고 +4°, 최저 +3°",
+   "precip": "강수 가능성 낮음(2%)",
+   "tomorrow": "구름 조금 2°/10°",
+   "dust": {
+    "pm25": 68,
+    "pm10": 76,
+    "grade": "나쁨"
+   }
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-22",
+   "sky": "흐림",
+   "now": "0°",
+   "lo": "-1°",
+   "hi": "7°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 +2°, 최저 +1°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "흐림 1°/8°",
+   "dust": {
+    "pm25": 40,
+    "pm10": 48,
+    "grade": "나쁨"
+   }
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-21",
+   "sky": "약한 이슬비",
+   "now": "15°",
+   "lo": "8°",
+   "hi": "18°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −5°, 최저 −2°",
+   "precip": "비 예보(강수확률 55%, 약 0.2mm)",
+   "tomorrow": "맑음 7°/14°",
+   "dust": {
+    "pm25": 11,
+    "pm10": 13,
+    "grade": "좋음"
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,290.34",
+   "chg": 2.72
+  },
+  {
+   "name": "나스닥",
+   "value": "24,917.46",
+   "chg": 0.12
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,325.00",
+   "chg": 0.32
+  },
+  {
+   "name": "원/달러",
+   "value": "1,334.4원",
+   "chg": -0.33
+  },
+  {
+   "name": "금(온스)",
+   "value": "$3,643.6",
+   "chg": -0.93
+  },
+  {
+   "name": "비트코인",
+   "value": "$45,187",
+   "chg": -2.63
+  },
+  {
+   "name": "이더리움",
+   "value": "$1,483",
+   "chg": -3.74
+  }
+ ],
+ "message": {
+  "ko": "세상 소식이 어수선하게 들려도, 실수는 새로운 길을 알려 주는 표지판이에요.",
+  "en": "Even when the news of the world sounds chaotic, a mistake is a signpost to a new path."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 524,
+  "outlets": 115,
+  "failed_feeds": [
+   "Import AI"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-21T17:00:10.728808+00:00"
+}
