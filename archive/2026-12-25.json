@@ -1,324 +1,377 @@
 {
- "headline": "지정된 무료 AI 모델이 OpenRouter에서 사라졌거나 이름이 바뀌어 헤드라인만 제공합니다 (저장소 Settings → Secrets and variables → Actions → Variables 의 OPENROUTER_MODELS 를 지우거나 새 모델 이름으로 바꾸세요)",
+ "headline": "러시아-우크라이나 크리스마스 휴전과 미국 대북·대중 정책, 국내 대학가 대법원장 탄핵 정국이 주요 뉴스",
  "sections": [
   {
    "topic": "세계 이슈",
+   "overview": "러시아와 우크라이나는 크리스마스 휴전이 대부분 유지된다고 밝혔으나 양측이 위반을 주장하며 긴장이 계속되고 있다. 미국 대통령은 쿠바 군사 작전 가능성을 검토 중이며 중국 AI 칩 수출 통제 법안 서명을 앞두고 있다. 북한군 우크라이나 참전과 관련해 러시아 외교관이 보답하겠다고 언급했고, 북한 함경북도 명간군에 공장과 봉사소가 준공됐다. 리비아 트리폴리 공항이 12년 만에 재개장했으며 볼리비아 광산 홍수로 갇혔던 광부 26명이 구조됐다.",
    "items": [
     {
-     "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-     "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\"…",
-     "source": "BBC",
+     "title": "러시아-우크라이나 크리스마스 휴전, 대부분 유지",
+     "summary": "러시아와 우크라이나 지도부가 크리스마스 휴전이 대부분 지켜지고 있다고 밝혔으나 양측이 위반을 주장하며 긴장이 계속되고 있다.",
+     "source": "BBC, Kyiv Independent, France 24",
+     "id": 97,
      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
     },
     {
-     "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
-     "summary": "A Christmas ceasefire between Russia and Ukraine remains in place, despite accusations from both sides of violations.",
-     "source": "Sky News",
-     "link": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326"
+     "title": "트럼프, 쿠바 군사 행동 가능성 검토",
+     "summary": "미국 대통령이 향후 수 주 내 쿠바에 대한 군사 작전 필요성을 결정할 것이라고 밝혔으며, 쿠바를 '실패한 국가'라고 지칭했다.",
+     "source": "Korea Times, France 24, Al Jazeera",
+     "id": 50,
+     "link": "https://www.koreatimes.co.kr/world/20261225/trump-says-weighing-whether-cuba-military-action-necessary-nbc?utm_source=rss"
     },
     {
-     "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-     "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing t…",
-     "source": "France 24",
-     "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+     "title": "미국, 중국 AI 칩 수출 통제 법안 서명 예정",
+     "summary": "미국 대통령이 중국의 첨단 미국 AI 칩 접근을 제한하는 법안에 서명할 것이라고 밝혔으며, 중국은 보복을 경고했다.",
+     "source": "Korea Times, Foreign Policy, Japan Times",
+     "id": 177,
+     "link": "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation?utm_source=rss"
     },
     {
-     "title": "Russia unveils monument marking N. Korean troops' participation in war with Ukraine: KCNA",
-     "summary": "North Korea's state media on Friday reported the unveiling of a monument in Kursk to honor North Korean soldiers who wer…",
-     "source": "Korea Times",
-     "link": "https://www.koreatimes.co.kr/world/20261225/russia-unveils-monument-marking-n-korean-troops-participation-in-war-with-ukraine-kcna?utm_source=rss"
-    },
-    {
-     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-     "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale vio…",
-     "source": "NYT",
-     "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
-    },
-    {
-     "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-     "summary": "Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of \"calm\" on…",
-     "source": "DW",
-     "link": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-     "title": "러시아 외교관 \"북한은 진정한 전략적 동반자…보답할 것\"",
+     "title": "북한군 우크라이나 참전 관련 러시아 외교관 발언",
      "summary": "러시아 고위 외교관이 북한군의 우크라이나 참전과 관련해 '보답하겠다'고 언급했다.",
      "source": "연합뉴스",
+     "id": 366,
      "link": "https://www.yna.co.kr/view/AKR20261224173900108"
+    },
+    {
+     "title": "북한 함경북도 명간군 공장·봉사소 준공",
+     "summary": "북한 함경북도 명간군에 경공업공장과 종합봉사소가 준공됐다고 조선중앙통신이 보도했다.",
+     "source": "연합뉴스",
+     "id": 2,
+     "link": "https://www.yna.co.kr/view/AKR20261225016800504"
+    },
+    {
+     "title": "리비아 트리폴리 공항 12년 만에 재개장",
+     "summary": "리비아 트리폴리 국제공항이 12년 만에 상업 운항을 재개했다.",
+     "source": "DW, Al-Monitor",
+     "id": 119,
+     "link": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "title": "볼리비아 광산 홍수로 갇혔던 광부 26명 구조",
+     "summary": "엘니뇨로 인한 홍수로 볼리비아 금광에 갇혔던 광부 26명이 이틀 만에 구조됐으며 1명이 숨졌다.",
+     "source": "The Guardian",
+     "id": 103,
+     "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
     }
    ]
   },
   {
    "topic": "경제·증시",
+   "overview": "JP모건이 코스피 내년 목표치를 1만2500에서 7200으로 하향했고 골드만삭스와 씨티도 7500을 제시했으며 올해 외국인은 코스피에서 232조 원을 순매도했다. 외국인 투자자들이 일본 주식을 2013년 이후 가장 많이 사들일 것으로 보이며 내년에도 추세가 이어질 전망이다. 디젤 가격이 수개월 만에 갤런당 5달러 아래로 떨어졌으나 이란 전쟁 시작 시점보다 33% 높은 수준을 유지했다. 서방 주요 석유 기업 8곳의 올해 이익이 2000억 달러를 넘어설 전망이며 KPMG는 스캔들로 타격을 입은 호주 법인에 구제 자금을 승인했다. 미국과 중국이 무역 휴전을 6개월 연장하기로 합의했고 SK그룹 회장과 전처 간의 법정 다툼이 7억 달러 합의금 확인으로 마무리됐다.",
    "items": [
     {
      "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
-     "summary": "JP모건, 1만2500서 7200으로 하향 골드만삭스·씨티도 목표치 7500 제시 올해 외국인 코스피서 232조 순매도 AI 투자 수익성 논란에 투자심리 위축 반도체 업황 개선 전..",
+     "summary": "JP모건이 코스피 내년 목표치를 1만2500에서 7200으로 하향했고, 골드만삭스와 씨티도 7500을 제시했다. 올해 외국인은 코스피에서 232조 원을 순매도했으며, AI 투자 수익성 논란에 투자심리가 위축됐다.",
      "source": "매일경제",
+     "id": 33,
      "link": "https://www.mk.co.kr/news/stock/12242729"
     },
     {
      "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
-     "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting…",
+     "summary": "외국인 투자자들이 올해 일본 주식을 2013년 이후 가장 많이 사들일 것으로 보이며, 일부 전략가들은 글로벌 AI 랠리 동력 약화에도 내년에도 추세가 이어질 것으로 전망했다.",
      "source": "Bloomberg",
+     "id": 58,
      "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026"
     },
     {
-     "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-     "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+     "title": "Diesel Prices Dip Below $5 for First Time in Months",
+     "summary": "평년보다 따뜻한 날씨와 정유 생산량 증가로 디젤 가격이 수개월 만에 갤런당 5달러 아래로 떨어졌으나, 이란 전쟁 시작 시점보다 33% 높은 수준을 유지했다.",
+     "source": "NYT",
+     "id": 54,
+     "link": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html"
+    },
+    {
+     "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+     "summary": "서방 주요 석유 기업 8곳의 올해 이익이 2000억 달러를 넘어설 것으로 전망되며, 이는 지난해보다 두 배 이상 증가한 수준이다.",
+     "source": "The Guardian",
+     "id": 104,
+     "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices"
+    },
+    {
+     "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+     "summary": "KPMG 글로벌 수뇌부가 스캔들로 타격을 입은 호주 법인에 대한 구제 자금을 승인했다. 기밀 감사 정보 오용 폭로 이후 파트너 이탈 확산을 막기 위한 자금이다.",
+     "source": "Financial Times",
+     "id": 110,
+     "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1"
+    },
+    {
+     "title": "US and China agree to extend trade truce by six months",
+     "summary": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의했다. 트럼프가 더 엄격한 중국 반도체 수출 제한을 검토 중인 가운데 베이징이 비판하는 조치다.",
      "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+     "id": 222,
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
-     "summary": "국민연금이 지난 5월 일시적으로 높였던 국내주식 보유 상한을 다시 낮춘다. 하반기 코스피가 급락하자 국내주식 비중이 줄어들었고, 대량 매도의 압력이 자연스레 사라져서다. 한때 '기..",
-     "source": "매일경제",
-     "link": "https://www.mk.co.kr/news/stock/12242674"
-    },
-    {
-     "title": "‘우수 대부업’ 3곳, 5000억대 대출채권 ‘중복담보’…서민 자금줄 막히나",
-     "summary": "자사 대출채권, 복수 금융회사에 담보로 제공대부업체 차입 사실상 막혀…만기연장 거부도금융감독원. 경향신문 자료사진우수 대부업체 3곳이 5000억원대 대출채권을 여러 금융회사에 동시에 담보를 제공한 사실이 드러나 파장…",
-     "source": "경향신문",
-     "link": "https://www.khan.co.kr/article/202612250600051/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
-    },
-    {
-     "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유",
-     "summary": "美 바이오시밀러 규제완화 훈풍 최근 일주일간 주가 16% 급등 시총 10조원대 복귀, 순위 껑충 제약· 바이오株 부진속 돋보여미국 의회가 바이오시밀러(바이오의약품 복제약)의 개발과..",
-     "source": "매일경제",
-     "link": "https://www.mk.co.kr/news/it/12242612"
-    },
-    {
-     "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-     "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will…",
-     "source": "MarketWatch",
-     "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
+     "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+     "summary": "SK그룹 회장과 전처 간의 9년 법정 다툼이 법원의 7억 달러 합의금 확인으로 마무리됐다.",
+     "source": "BBC",
+     "id": 441,
+     "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
    "topic": "코인·금·환율",
+   "overview": "비트코인이 성탄절을 맞아 산타 랠리에 시동을 걸고 있으며 25일 오전 10시 현재 24시간 전보다 4.77% 오른 4만9310달러에 거래되고 있다. 비트코인이 5만 달러 도달에 실패했으나 4만9000달러를 다시 회복했다. 글로벌 긴장 완화로 5만 달러에 근접했으나 크리스마스 기간 거래 활동 감소와 약한 ETF 수요가 위험 요인이 될 수 있다. 6개 자산 연구에서 감마 만기 비율이 크고 작은 금요일에 12시간 변동성이 중간값으로 상승하는 동일한 패턴이 발견됐다. 2026년 암호화폐의 가장 큰 변화를 5개 차트로 추적했다.",
    "items": [
     {
-     "title": "The year in data: 5 charts that show how crypto changed in 2026",
-     "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and co…",
-     "source": "The Block",
-     "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672"
-    },
-    {
-     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-     "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
-     "source": "The Block",
-     "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
-    },
-    {
-     "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
-     "summary": "At December staking levels, CryptoSlate estimates ETHE would need a 5.45% gross yield to match annual supply growth afte…",
-     "source": "CryptoSlate",
-     "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/"
-    },
-    {
-     "title": "Here’s what happened in crypto today",
-     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price,…",
-     "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "title": "러시아 다크웹, 국제 단속에도 비트코인 4억8000만달러 거래",
-     "summary": "서방 수사당국의 지속적인 단속과 금융제재에도 러시아어권 다크웹 시장 한 곳에서 약 4억8000만달러 규모의 비트코인(BTC)이 거래된 것으로 나타났다. 올해에만 단일 비트코인 공급책이 경쟁 관계에 있는 다크웹 시장…",
+     "title": "비트코인 5만달러 공략, 산타 랠리 기대감 고조(종합)",
+     "summary": "비트코인이 성탄절을 맞아 산타 랠리에 시동을 걸고 있다. 양자 컴퓨팅 공포 누그러짐, 국제유가 하락, AI 관련 기술주 반등이 투자심리 회복을 이끌었다. 25일 오전 10시 현재 비트코인은 24시간 전보다 4.77% 오른 4만9310달러에 거래되고 있다.",
      "source": "블록미디어",
-     "link": "https://www.blockmedia.co.kr/archives/1183588?utm_source=general&utm_medium=rss"
+     "id": 49,
+     "link": "https://www.blockmedia.co.kr/archives/1183647?utm_source=general&utm_medium=rss"
     },
     {
-     "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-     "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet appli…",
+     "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
+     "summary": "비트코인이 earlier push 이후 5만 달러 도달에 실패했다.",
+     "source": "CoinDesk",
+     "id": 63,
+     "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+    },
+    {
+     "title": "[속보] 비트코인 49K 재돌파…산타 랠리 시동거나?",
+     "summary": "비트코인 가격이 4만9000달러를 다시 회복했다. 25일 오후 3시까지 약 90억달러의 옵션만기가 해소되는 과정에서 숏커버링 매수세가 유입될 조짐이다.",
+     "source": "블록미디어",
+     "id": 176,
+     "link": "https://www.blockmedia.co.kr/archives/1183630?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+     "summary": "비트코인이 글로벌 긴장 완화로 5만 달러에 근접했으나, 크리스마스 기간 거래 활동 감소와 약한 ETF 수요가 회복에 위험 요인이 될 수 있다.",
      "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "id": 308,
+     "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
+     "summary": "6개 자산 연구에서 감마 만기 비율이 크고 작은 금요일에 12시간 변동성이 중간값으로 상승하는 동일한 패턴이 발견됐다.",
+     "source": "CryptoSlate",
+     "id": 68,
+     "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/"
+    },
+    {
+     "title": "The year in data: 5 charts that show how crypto changed in 2026",
+     "summary": "ETF 유출과 스테이블코인 성장 정체, 예측 시장 기록, 기업 재무 등을 포함해 2026년 암호화폐의 가장 큰 변화를 5개 차트로 추적했다.",
+     "source": "The Block",
+     "id": 66,
+     "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672"
     }
    ]
   },
   {
    "topic": "문화예술",
+   "overview": "국내에서는 제주 포도뮤지엄이 전 세계 27개국 작가 72명의 자화상 144점을 선보이는 기획전 '다정한 응시'를 개막했으며 서울 국립현대미술관 덕수궁관에서는 한국 작가들의 파리 유학과 도불 후 변화를 다룬 전시 '파리의 이방인'이 열렸다. 해외에서는 서울 리움미술관에서 쿠 정아의 전시 'OUSSSMOS'가, 서울 아트선재센터에서 최해늘의 전시 'Sleepwalking'이 열렸다. 미국에서는 개리 파비안 밀러가 19세기 암실 방식을 활용해 식물과 빛의 이미지를 제작하는 작업이 소개됐고 뉴욕 공연이 20년 이상 막을 내렸으며 맨해튼 지방검찰청이 6개국에 약 850만 달러 상당의 약탈 유물 24점을 반환했다.",
    "items": [
     {
-     "title": "김희영 “고통의 반대말은 수용”…포도뮤지엄 '다정한 응시'[문화人터뷰]",
-     "summary": "“오히려 그 치열함 때문에 '다정한 응시'라는 전시명을 붙였습니다.” 김희영 포도뮤지엄 총괄 디렉터가 다섯 번째 공감의 주제로 선택한 것은 자기 자신이다. 크리스마스인 25일 개막한 제주 포도뮤지엄 기획전 '다정한…",
+     "title": "김희영 “고통의 반대말은 수용”…포도뮤지엄 '다정한 응시'",
+     "summary": "제주 포도뮤지엄이 전 세계 27개국 작가 72명의 자화상 144점을 선보이는 기획전 '다정한 응시(Tender Gaze)'를 개막했다. 2021년 개관 이후 최대 규모로, 준비에 약 2년이 걸렸다.",
      "source": "뉴시스",
+     "id": 36,
      "link": "https://www.newsis.com/view/NISX20261225_0003923898"
     },
     {
-     "title": "David Firmstone obituary",
-     "summary": "My uncle David Firmstone , who has died aged 83, spent many years as an art teacher and local authority art adviser befo…",
-     "source": "The Guardian",
-     "link": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary"
+     "title": "마흔 넘어 그림 팔아 ‘빠리’로···거장들은 왜 그토록 파리를 꿈꿨나",
+     "summary": "문신, 이성자, 김환기, 김창열 등 한국 작가들이 파리 유학을 꿈꾸고 도불 후 겪은 변화를 다룬 전시 '파리의 이방인'이 서울 국립현대미술관 덕수궁관에서 열렸다.",
+     "source": "경향신문",
+     "id": 396,
+     "link": "https://www.khan.co.kr/article/202612250600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
     },
     {
      "title": "Koo Jeong A’s “OUSSSMOS” at the Leeum Museum of Art",
-     "summary": "Koo Jeong A OUSSSMOS Leeum Museum of Art Seoul Sep 5–Dec 27, 2026 Koo Jeong A has built an oeuvre out of what most of us…",
+     "summary": "쿠 정아(Koo Jeong A)의 전시 'OUSSSMOS'가 서울 리움미술관에서 9월 5일부터 12월 27일까지 열렸다.",
      "source": "ArtAsiaPacific",
+     "id": 128,
      "link": "https://www.artasiapacific.com/shows/koo-jeong-as-ousssmos-at-the-leeum-museum-of-art/"
+    },
+    {
+     "title": "Haneyl Choi’s “Sleepwalking” at Art Sonje Center",
+     "summary": "최해늘(Haneyl Choi)의 전시 'Sleepwalking'이 서울 아트선재센터에서 10월 27일부터 12월 27일까지 열렸다.",
+     "source": "ArtAsiaPacific",
+     "id": 249,
+     "link": "https://www.artasiapacific.com/shows/haneyl-chois-sleepwalking-at-art-sonje-center/"
+    },
+    {
+     "title": "How Garry Fabian Miller Captures Nature Without a Camera",
+     "summary": "개리 파비안 밀러(Garry Fabian Miller)가 19세기 암실 방식을 활용해 식물과 빛의 이미지를 제작하는 작업이 소개됐다.",
+     "source": "NYT",
+     "id": 56,
+     "link": "https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html"
+    },
+    {
+     "title": "After Gazillions of Bubbles, a Long-Running Show Bids Farewell",
+     "summary": "20년 이상, 5만 갤런의 거품 용액을 사용해 온 뉴욕 공연이 막을 내린다.",
+     "source": "NYT",
+     "id": 57,
+     "link": "https://www.nytimes.com/2026/12/23/theater/gazillion-bubble-show-new-york-fan-yang.html"
+    },
+    {
+     "title": "Manhattan District Attorney Returns Looted Artifacts to Six Countries",
+     "summary": "맨해튼 지방검찰청이 이집트, 그리스, 과테말라, 인도, 이탈리아, 터키 등 6개국에 약 850만 달러 상당의 약탈 유물 24점을 반환했다. 메트로폴리탄 미술관에서 압수된 작품도 포함됐다.",
+     "source": "Artforum",
+     "id": 78,
+     "link": "https://www.artforum.com/news/manhattan-district-attorney-looted-artifacts-six-countries-1234766642/"
     },
     {
      "title": "김희영의 다섯 번째 공감…144점 자화상이 말하는 '나는 존재한다'[현장]",
      "summary": "어두운 전시장 안쪽, 작은 방에 그림 한 점이 빛난다. 두 손을 모은 여인이 정면을 응시한다. 인물 뒤로 대영박물관의 건축물이 희미하게 떠오른다. 푸른 회색의 물감은 인물과 풍경의 경계를 흐린다. 고요하지만 처절해…",
      "source": "뉴시스",
      "link": "https://www.newsis.com/view/NISX20261225_0003923831"
-    },
-    {
-     "title": "cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth",
-     "summary": "AN EIGHT-METER PYRAMIDAL INSTALLATION AT CLAREMONT QUARTER French artist Cyril Lancelin, founder of Town and Concrete ,…",
-     "source": "Designboom",
-     "link": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/"
-    },
-    {
-     "title": "마흔 넘어 그림 팔아 ‘빠리’로···거장들은 왜 그토록 파리를 꿈꿨나",
-     "summary": "문신·이성자·김환기·김창열…‘중견’ 인정받던 한국 작가들일본서 미술 배우며 프랑스 유학 꿈꿔 해방·전후 “그 빛을 직접 봐야겠다” 도불 후 다시 본 ‘고국과 나’낯선 땅서 싶어진 예술세계지난 15일 서울 국립현대미술…",
-     "source": "경향신문",
-     "link": "https://www.khan.co.kr/article/202612250600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
-    },
-    {
-     "title": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past",
-     "summary": "In a dimly lit gallery inside the Musée du Quai Branly–Jacques Chirac in Paris, giant paintings suspended from the ceili…",
-     "source": "ARTnews",
-     "link": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/"
-    },
-    {
-     "title": "SoCal Home Designed by Visionary Artist James Hubbell Listed for $1.2 M.",
-     "summary": "In a Southern California real estate market awash in glass-and-steel spec mansions, a live-in sculpture by the late mult…",
-     "source": "ARTnews",
-     "link": "https://www.artnews.com/list/art-news/news/home-designed-visionary-artist-james-hubbell-listing-1234811577/"
     }
    ]
   },
   {
    "topic": "AI",
+   "overview": "오픈AI가 챗GPT와 코덱스에 효과음, 배경음악, 음성을 생성하는 전용 AI 모델을 도입했으며 23일부터 유료 가입자에게 기능을 제공하기 시작했다. 오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 안트로픽이 코딩, 분석, 시각 작업용 모델 클로드 오퍼스 5.6과 클로드 소네트 5.6을 발표했다. 구글 AI가 의료·생물학용 임베딩 모델 EmbeddingGemma를 발표했다. 국가자격시험 응시자 8901명이 AI 부정행위 추가 검증 대상이 됐으며 경찰이 올해 관세사 시험 수석 합격자의 AI 부정행위 의혹을 수사 중이다.",
    "items": [
     {
-     "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
-     "summary": "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요 AI 개발사의 실…",
+     "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
+     "summary": "오픈AI가 챗GPT와 코덱스에 효과음, 배경음악, 음성을 생성하는 전용 AI 모델을 도입했다. 23일부터 유료 가입자에게 기능을 제공하기 시작했으며, 사운드 모델 시스템 카드도 공개했다.",
      "source": "AI타임스",
+     "id": 7,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218864"
+    },
+    {
+     "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
+     "summary": "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. AI 연구 가속화 보고서를 업데이트하고 내부 모델의 성능과 연구 생산성에 관한 추가 데이터를 발표했다.",
+     "source": "AI타임스",
+     "id": 137,
      "link": "https://www.aitimes.com/news/articleView.html?idxno=218861"
     },
     {
-     "title": "Bringing real-time security oversight to AI agents",
-     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "summary": "안트로픽이 코딩, 분석, 시각 작업용 모델 클로드 오퍼스 5.6과 클로드 소네트 5.6을 발표했다.",
+     "source": "Anthropic",
+     "id": 261,
+     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
-     "title": "AI is giving people an extreme case of future shock",
-     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland,…",
-     "source": "MIT Technology Review AI",
-     "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+     "title": "Introducing EmbeddingGemma for Biomedicine",
+     "summary": "구글 AI가 텍스트, 이미지, 단일세포 데이터에 걸친 비공개 멀티모달 검색과 분류를 위한 의료·생물학용 임베딩 모델 EmbeddingGemma를 발표했다.",
+     "source": "Google AI",
+     "id": 260,
+     "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
-     "title": "A Sonnet for Another Machine",
-     "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for ali…",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+     "title": "국가자격시험 응시자 8901명, ‘AI 부정행위’ 추가 검증 받는다",
+     "summary": "올해 국가자격시험 응시자 8,901명이 AI 부정행위 추가 검증 대상이 됐다.",
+     "source": "한겨레",
+     "id": 41,
+     "link": "https://www.hani.co.kr/arti/society/labor/1293655.html"
     },
     {
-     "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-     "summary": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging…",
-     "source": "Latent Space",
-     "link": "https://latent.space/p/ainews-agent-oversight/"
+     "title": "경찰, 올해 관세사 시험 수석 합격자 'AI 부정행위' 의혹 수사",
+     "summary": "경찰이 올해 관세사 시험 수석 합격자의 AI 부정행위 의혹을 수사 중이다.",
+     "source": "연합뉴스",
+     "id": 152,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EcHpRT0tqN1N2LV85UUhRVVFhXy1ycGE0WEJNRGgxVHU3SERGNmhveEVhZ0lUMHV0TEtzSVk4SE10aFctcG90c3E3VFl0UmpjSWMyNjVvTXItZmPSAWBBVV95cUxOR0VzQUpaVWV3QVlIbXJjLXVnWm9Jcmt0MzdyQXlVcXpfcEZDejVrUkoxaXZxUkxPSmRrX2M5MG9WV2V1X3pKNGVFZEFBRnN1WEZDLTZPY09lOGFjUWdocHU?oc=5"
     },
     {
-     "title": "[AI 선정 2026 국내 10대 뉴스]'수출 1조달러'·'AI發 해킹' 등",
-     "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 국내 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해 AI가 기술적 가능성을…",
-     "source": "전자신문",
-     "link": "https://www.etnews.com/20261224000254"
+     "title": "정부, 국가자격시험 AI 부정행위 검증대상 8천9백 명 추려",
+     "summary": "정부가 국가자격시험 AI 부정행위 검증 대상으로 8,900명을 추렸다.",
+     "source": "MBC 뉴스",
+     "id": 380,
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1odlZVVzlfOG1hSElLQU1LSlQ0NFpEYktkODNMeE95YTJ5blIzbzJTelJjS0pBSzFtUHV3cUhNa1U3MEtxMjVvZ3FvVFVPaTNWbGllT0xJQTVnU0RuWFBDbF84cFdlcXVQQ1M2dkhjbjJqUGJLY2NaQdIBeEFVX3lxTE1aeVV6ai02cHhZS3U1QmdHY0NhNWc0QTUtd005T3RNb3BPeHVWbGdFQTJ6a2s4cWpGZ2Ria2FFY251NnZNMzJvMHNuU2kydHM2eDF4YXBjRllzcUx5ZTNKaWJ0S0dUVlM5LTJ3Y1B3enFKelpfYU9LNg?oc=5"
     },
     {
-     "title": "Popular to-do app Things now works with ChatGPT and Claude",
-     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things…",
-     "source": "TechCrunch AI",
-     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+     "title": "노동부, 국가자격시험 AI 부정행위 검증 대상 8901명 추려",
+     "summary": "고용노동부가 국가자격시험 AI 부정행위 검증 대상으로 8,901명을 추렸다.",
+     "source": "Chosunbiz",
+     "id": 480,
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUNvTkFqTFdwd0RLQjlzaGUtWkxHWGlqeGhWYWVJX2FzUHhnV3Bjd1B0bGlGZmlHRHhPeGRrY0JDRTdoaTVZSTdpQzdSY0ZHRGYxMURMc3E4U052cGpZQlZ2el9WOUpTcWVkdFBOV0VCYTlkaTVSZWRlTTg0aTEwVm5Eb0E1X1pJZnfSAZ4BQVVfeXFMUDl2Qk1WZzJ3QVVYNVYyek14Z0ZSMmtPTk9WYUlOREpueFFpdDlmd0ZjUzgwakxJcC1IeUI0enUtWkVmMTd5OHJkUGlmM3lwbTNNYndiV1QzbF9fTzJ3Y3lfeHo4ZUI1bGJBSDluZkxteVdQTDBuZk1iN2VIRTRsUXFad2dteTR5bXlpQ0Jrc0N4UTJGY3JkQndMRVU5LXc?oc=5"
     },
     {
-     "title": "Opening an OpenAI Office in Canada",
-     "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and rev…",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/opening-an-openai-office-in-canada"
-    },
-    {
-     "title": "Introducing OpenAI Voyager",
-     "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to so…",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/voyager"
+     "title": "국가자격시험 응시자 8901명, ‘AI 부정행위’ 추가 검증한다",
+     "summary": "국가자격시험 응시자 8,901명이 AI 부정행위 추가 검증을 받는다.",
+     "source": "한겨레",
+     "id": 521,
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqWk1vOFp5TEp2UXVXa0xvYmZZRFpaRnQ5VDJZVHZvZmVYWHFKZW5RTUlEMzEtdXBFeUNHUWhYUEdDSl83M2FadDBndjdaZjhxQ3k2OU5PNUtNRUQ4UHZELVRjU2s?oc=5"
     }
    ]
   },
   {
    "topic": "정치·사회",
+   "overview": "명지대가 조희대 대법원장 탄핵소추를 규탄하는 학생총회를 28~29일 개최할 예정이며 부산 지역 대학가에서도 학생총회가 열릴 예정이다. 이재명 대통령이 성탄절 메시지에서 모든 국민이 평화롭고 안전한 일상을 누릴 수 있도록 매 순간 치열하게 국정에 임하겠다고 밝혔다. 미국 대통령이 수천 명의 소말리아 난민 추방을 시도하며 전체 커뮤니티를 차단하려는 이민 정책을 추진 중이다.",
    "items": [
     {
-     "title": "명지대, '대법원장 탄핵 규탄' 학생총회 28∼29일 예고",
-     "summary": "조희대 대법원장 탄핵소추를 둘러싼 대학가 움직임이 확산하는 가운데 명지대도 학생총회 개최를 예고했다.",
+     "title": "명지대, 대법원장 탄핵 규탄 학생총회 예고",
+     "summary": "명지대가 조희대 대법원장 탄핵소추를 규탄하는 학생총회를 28~29일 개최할 예정이다.",
      "source": "연합뉴스",
+     "id": 5,
      "link": "https://www.yna.co.kr/view/AKR20261225020800004"
     },
     {
-     "title": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
-     "summary": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women na…",
-     "source": "NYT 교육",
-     "link": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html"
+     "title": "부산 대학가도 대법원장 탄핵소추 규탄 학생총회 확산",
+     "summary": "부산 지역 대학가에서도 조희대 대법원장 탄핵소추안 가결에 대응하기 위한 학생총회가 열릴 예정이다.",
+     "source": "연합뉴스",
+     "id": 256,
+     "link": "https://www.yna.co.kr/view/AKR20261224059300051"
     },
     {
-     "title": "<b>이 대통령, 성탄절 맞아 “</b>더욱 치열하게 국정에 임할 것”",
-     "summary": "",
-     "source": "한겨레",
+     "title": "이 대통령, 성탄 메시지 발표",
+     "summary": "이재명 대통령이 성탄절 메시지에서 모든 국민이 평화롭고 안전한 일상을 누릴 수 있도록 매 순간 치열하게 국정에 임하겠다고 밝혔다.",
+     "source": "한겨레, 경향신문, 조선일보",
+     "id": 40,
      "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293654.html"
     },
     {
-     "title": "성탄절 맞은 이 대통령 “매 순간 더 치열하게 국정 임하겠다”",
-     "summary": "이재명 대통령이 지난 24일 청와대에서 열린 수석보좌관회의에서 발언하고 있다. 청와대사진기자단이재명 대통령은 성탄절인 25일 “모든 국민이 평화롭고 안전한 일상을 누리고, 오늘보다 더 나은 내일을 꿈꾸며 지낼 수 있…",
-     "source": "경향신문",
-     "link": "https://www.khan.co.kr/article/202612251015001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+     "title": "트럼프, 소말리아 이민자 추방 추진",
+     "summary": "미국 대통령이 수천 명의 소말리아 난민 추방을 시도하며 전체 커뮤니티를 차단하려는 이민 정책을 추진 중이다.",
+     "source": "NYT",
+     "id": 180,
+     "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html"
     }
    ]
   },
   {
    "topic": "IT·과학",
+   "overview": "네덜란드 법원이 메타 스마트 안경 판매를 즉시 중단하라고 명령했으며 해당 기술이 사람들의 사생활을 침해할 수 있다고 판단했다. 스페이스X는 우크라이나가 광범위한 무단 드론 활동을 벌였다고 주장하며 위성 속도를 제한했다고 밝혔다. 메타 플랫폼이 네덜란드에서 스마트 안경 판매를 중단하라는 명령을 받았으며 네덜란드 법원은 은밀한 디자인이 사람들의 허락 없이 촬영을 너무 쉽게 만든다고 판결했다.",
    "items": [
     {
-     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone act…",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-     "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch…",
+     "summary": "네덜란드 법원이 메타 스마트 안경 판매를 즉시 중단하라고 명령했다. 판결은 해당 기술이 사람들의 사생활을 침해할 수 있다고 판단했다.",
      "source": "The Guardian",
+     "id": 109,
      "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
     },
     {
-     "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
-     "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-     "source": "NYT",
-     "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"
+     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "summary": "스페이스X는 우크라이나가 광범위한 무단 드론 활동을 벌였다고 주장하며 위성 속도를 제한했다고 밝혔다.",
+     "source": "BBC",
+     "id": 101,
+     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
+     "summary": "메타 플랫폼이 네덜란드에서 스마트 안경 판매를 중단하라는 명령을 받았다. 네덜란드 법원은 은밀한 디자인이 사람들의 허락 없이 촬영을 너무 쉽게 만든다고 판결했다.",
+     "source": "Bloomberg",
+     "id": 304,
+     "link": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu"
     }
    ]
   },
   {
    "topic": "스포츠",
+   "overview": "K리그1 포항 스틸러스가 2005년생 미드필더 황서웅과 재계약했다. 토트넘 홋스퍼 공격수 히샤를리송이 튀르키예의 트라브존스포르로 이적을 완료했으며 내달 1일 합류한다.",
    "items": [
     {
-     "title": "K리그1 포항, 2005년생 미드필더 황서웅과 재계약",
-     "summary": "프로축구 K리그1 포항 스틸러스가 '포항 유스 출신' 2005년생 미드필더 황서웅과 재계약했다고 25일 밝혔다...",
+     "title": "포항 스틸러스, 황서웅과 재계약",
+     "summary": "K리그1 포항 스틸러스가 2005년생 미드필더 황서웅과 재계약했다.",
      "source": "연합뉴스",
+     "id": 29,
      "link": "https://www.yna.co.kr/view/AKR20261225020200007"
     },
     {
-     "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-     "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's Worl…",
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
+     "title": "토트넘 히샤를리송, 트라브존스포르 이적 완료",
+     "summary": "토트넘 홋스퍼 공격수 히샤를리송이 튀르키예의 트라브존스포르로 이적을 완료했으며 내달 1일 합류한다.",
+     "source": "연합뉴스",
+     "id": 156,
+     "link": "https://www.yna.co.kr/view/AKR20261225016100007"
     }
    ]
   }
  ],
- "ai": false,
+ "model": "nvidia/nemotron-3.5-super-vl:free",
  "outlets": {
   "국내": [
    "연합뉴스",
@@ -337,18 +390,17 @@
    "Korea Times",
    "Yonhap English",
    "톱스타뉴스",
-   "이투데이",
+   "CBC뉴스",
    "KB Think",
    "JTBC",
+   "이투데이",
    "연합인포맥스",
    "MBC 뉴스",
-   "CBC뉴스",
    "Chosunbiz",
    "키즈맘",
    "자본시장뉴스",
    "EBS",
-   "KBS 뉴스",
-   "천지일보"
+   "KBS 뉴스"
   ],
   "미국": [
    "OpenAI",
@@ -463,7 +515,7 @@
    "city": "대구",
    "date": "2026-12-25",
    "sky": "약한 이슬비",
-   "now": "4°",
+   "now": "5°",
    "lo": "-6°",
    "hi": "6°",
    "mood": "어제보다 쌀쌀함",
@@ -480,7 +532,7 @@
    "city": "LA",
    "date": "2026-12-24",
    "sky": "흐림",
-   "now": "14°",
+   "now": "13°",
    "lo": "4°",
    "hi": "19°",
    "mood": "어제와 비슷함",
@@ -512,7 +564,7 @@
   },
   {
    "name": "원/달러",
-   "value": "1,333.0원",
+   "value": "1,333.1원",
    "chg": -0.24
   },
   {
@@ -522,13 +574,13 @@
   },
   {
    "name": "비트코인",
-   "value": "$49,491",
-   "chg": 5.3
+   "value": "$49,331",
+   "chg": 4.96
   },
   {
    "name": "이더리움",
-   "value": "$1,565",
-   "chg": 2.66
+   "value": "$1,562",
+   "chg": 2.52
   }
  ],
  "message": {
@@ -538,11 +590,11 @@
  "notices": [],
  "meta": {
   "articles": 524,
-  "outlets": 112,
+  "outlets": 111,
   "failed_feeds": [
    "Import AI"
   ]
  },
  "sent": true,
- "sent_at": "2026-12-25T01:17:28.214582+00:00"
+ "sent_at": "2026-12-25T01:32:58.672680+00:00"
 }
