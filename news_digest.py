@@ -814,21 +814,23 @@ def _call_gemini(system: str, user: str) -> str:
 
 
 # OpenRouter 무료(:free) 모델. 무료 모델 목록은 수시로 바뀌므로 위에서부터 차례로 시도하고,
-# OPENROUTER_MODELS(쉼표 구분)로 바꿀 수 있다. 실측 결과(2026-11-04, 같은 기사 450건·추론 끄기):
-#  - nvidia/nemotron-3-ultra-550b-a55b:free : 98초, 자연스러운 한국어·정확한 요약 → 1순위
-#  - google/gemma-4-31b-it:free, gemma-4-26b-a4b-it:free : 구글 쪽 429(한도)로 자주 막히지만 열려 있으면 빠름 → 2·3순위
+# OPENROUTER_MODELS(쉼표 구분)로 바꿀 수 있다.
+# 실측 2026-12-25: 오래 1순위였던 nvidia/nemotron-3-ultra-550b-a55b:free 가 목록에는 남아 있는데 호출하면 404(엔비디아 쪽 배포가 사라짐)라
+#   며칠째 헤드라인만 나갔다. 같은 요약 한 묶음(문화예술·AI, 기사 90건)을 후보마다 실제로 돌려 본 결과:
+#  - nvidia/nemotron-3.5-super-vl:free : 36초, 17항목 전부 정상 → 1순위
+#  - particle-ai/particle-1:free       : 83초, 17항목 전부 정상 → 2순위
+#  - google/gemma-4-31b-it:free        : 구글 쪽 429(일시 제한)로 자주 막히지만 열려 있으면 빠름 → 3순위
+#  - openrouter/free(자동 라우터)       : 49초, 17항목 정상이나 어떤 모델로 연결될지 몰라 품질이 들쭉날쭉 → 마지막 보루
+#  - z-ai/glm-5.3:free, prime-intellect/intellect-4:free : 시험 당시 429(일시 제한) → 제외, recursive/flint : 200초 무응답 → 제외
 #  - dots-studio/dots-3-note-preview:free : 중국어 혼입·지명 오류·없는 사건 서술 → 제외(오역·허위 요약은 헤드라인 모드보다 나쁨)
-#  - openrouter/free(자동 라우터) : 위 모델로 연결될 수 있고 추론 모델로 빠지는 일이 잦아 제외
-#  - thinkingmachines/inkling*:free : 에이전트 앱 전용(403) → 제외
-# 추론을 끌 수 없는 모델(liquid/lfm, recursive/flint, stealth/crouton)도 쓰지 않는다.
-# 순서: Nemotron ×2(멈춘 요청은 130초에 끊고 한 번 더) → Gemma 31B → Gemma 26B. 요청은 카테고리 묶음별로 3개를 동시에 보낸다.
-# (실측 2026-11-05: Gemma는 구글 쪽 429가 거의 매번이라 뒤로 보냄. 전체 시간 상한이 넘으면 남은 시도는 건너뜀)
+# 순서: 1순위 ×2(멈춘 요청은 130초에 끊고 한 번 더) → particle-1 → Gemma 31B → 자동 라우터. 요청은 카테고리 묶음별로 3개를 동시에 보낸다.
 OPENROUTER_DEFAULT_MODELS = (
-    "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "particle-ai/particle-1:free",
     "google/gemma-4-31b-it:free",
-    "google/gemma-4-26b-a4b-it:free",
-)  # 묶음 3개가 각각 이 순서로 시도 → 최악의 경우 하루 한도(50회)를 빨리 쓰므로 Nemotron 재시도는 1번까지만
+    "openrouter/free",
+)  # 묶음 3개가 각각 이 순서로 시도 → 최악의 경우 하루 한도(50회)를 빨리 쓰므로 1순위 재시도는 1번까지만
 # nvidia/nemotron-3.5-lightning:free 는 실측(2026-11-05)에서 JSON 괄호·쉼표를 심하게 틀리고 문장이 깨져 제외
 OPENROUTER_REASONING_OFF = {"effort": "none"}  # 추론 끄기(문서: reasoning.effort="none" → 추론 완전 비활성화)
 OPENROUTER_REQUEST_SECONDS = 130   # 모델 1개당 최대 대기 시간(응답 전체 기준). 실측(2026-11-05): 응답은 20~110초에 오거나, 아예 멈춰서 240초를 넘겨도 안 오는 두 갈래 → 오래 기다리지 말고 130초에 끊고 다시 시도

@@ -805,10 +805,11 @@ def test_openrouter_retries_without_reasoning_option_if_model_rejects_it(monkeyp
 
 def test_default_openrouter_models_are_free_verified_ones_only():
     ms = nd.OPENROUTER_DEFAULT_MODELS
-    assert ms[0] == "nvidia/nemotron-3-ultra-550b-a55b:free"          # 실측에서 품질·안정성이 확인된 모델이 1순위
-    assert all(m.endswith(":free") for m in ms)
+    assert ms[0] == "nvidia/nemotron-3.5-super-vl:free"               # 실측(2026-12-25)에서 가장 빠르고 정상이던 모델이 1순위
+    assert all(m.endswith(":free") or m == "openrouter/free" for m in ms)             # 무료 모델만(자동 라우터는 마지막 보루로 허용)
+    assert ms[-1] == "openrouter/free" and ms.count("openrouter/free") == 1
     # 품질 불량(중국어 혼입·허위 서술)·추론 폭주·접근 불가·추론을 끌 수 없는 모델은 기본 목록에서 제외
-    for bad in ("dots-studio/dots-3-note-preview:free", "openrouter/free", "thinkingmachines/inkling-small:free",
+    for bad in ("dots-studio/dots-3-note-preview:free", "thinkingmachines/inkling-small:free",
                 "liquid/lfm-2.5-2.6b:free", "recursive/flint-v1.0:free", "stealth/crouton-alpha"):
         assert bad not in ms
 
@@ -1134,7 +1135,7 @@ def test_summarize_runs_refine_and_records_model(monkeypatch):
 
 def test_default_models_retry_nemotron_and_budget_fits_workflow():
     models = nd.OPENROUTER_DEFAULT_MODELS
-    assert models[0] == models[1] and "nemotron-3-ultra" in models[0] and len(models) == 4 and "gemma" in models[2]
+    assert models[0] == models[1] and "nemotron-3.5-super-vl" in models[0] and len(models) == 5 and "gemma" in models[3] and "nemotron-3-ultra" not in "".join(models)   # 사라진 모델은 쓰지 않음
     assert nd.OPENROUTER_BUDGET_SECONDS + nd.OPENROUTER_REQUEST_SECONDS + \
         nd.REFINE_BUDGET_SECONDS + nd.REFINE_REQUEST_SECONDS + 150 < 20 * 60
 

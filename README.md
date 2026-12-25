@@ -38,7 +38,7 @@ GitHub가 이슈 담당자(저장소 주인)에게 **알림 메일**을 보내�
 읽지 못한 매체는 메일 맨 아래 "읽지 못한 매체"에 표시되니, 계속 뜨는 매체는 줄을 지우면 됩니다.
 
 **② AI 모델 바꾸기** — 저장소 **Settings → Secrets and variables → Actions → Variables** 에서 `OPENROUTER_MODELS`
-(쉼표로 구분, 예: `nvidia/nemotron-3-ultra-550b-a55b:free,google/gemma-4-31b-it:free`)를 새로 만들거나 지우면 됩니다. 비워 두면 기본값(Nemotron 3 Ultra → Gemma 4 31B → Nemotron → Gemma 4 26B)을 씁니다.
+(쉼표로 구분, 예: `nvidia/nemotron-3-ultra-550b-a55b:free,google/gemma-4-31b-it:free`)를 새로 만들거나 지우면 됩니다. 비워 두면 기본값(Nemotron 3.5 Super VL ×2 → Particle 1 → Gemma 4 31B → OpenRouter 자동 라우터, 2026-12-25 실측으로 교체)을 씁니다. 무료 모델은 어느 날 갑자기 사라지거나 막히므로, 편지가 며칠째 헤드라인만 나오면 모델 목록부터 의심하세요.
 무료 모델 목록은 https://openrouter.ai/models?q=free 에서 볼 수 있습니다. 단, **추론 모델(reasoning 필수)** 은 빈 응답을 내는 일이 있어 피하세요.
 
 **③ API 키 다시 만들기** — https://openrouter.ai/settings/keys 에서 새 키를 만들고, 저장소 **Settings → Secrets and variables → Actions → Secrets** 의 `OPENROUTER_API_KEY`를 새 값으로 바꿉니다. 키는 채팅·이슈·글에 붙여넣지 마세요.
