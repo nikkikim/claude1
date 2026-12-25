@@ -1,0 +1,594 @@
+{
+ "headline": "러시아-우크라이나 크리스마스 휴전 종료 후 교전 재개, 핀란드 영공 침범 및 러시아 미사일 격추, 한국의 탄핵 정국과 외교 동향이 주요 뉴스",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "overview": "러시아가 미국 중재 크리스마스 휴전 종료 약 1시간 만에 키이우에 탄도미사일을 발사했으며, 핀란드는 자국 영공에서 격추된 물체가 러시아 순항미사일일 가능성이 높다고 밝혔다. 수단 군과 RSF는 에티오피아 국경 근처에서 교전해 포탄이 에티오피아 마을에 떨어져 민간인이 부상했고, 쿠웨이트는 이라크 영토에서 발진한 무장단체의 드론 공격을 받았다며 재발 방지를 촉구했다. 미국 성탄 연휴 폭풍으로 항공편 지연·취소와 정전 피해가 발생했으며, 영국 BBC는 1963년 박싱데이 축구 경기에서 10경기 동안 66골이 나온 역사를 조명했다.",
+   "items": [
+    {
+     "title": "러시아, 우크라이나 키이우에 탄도미사일 발사",
+     "summary": "미국이 중재한 크리스마스 휴전이 종료된 지 약 1시간 만에 러시아가 키이우에 탄도미사일을 발사했다.",
+     "source": "Kyiv Independent",
+     "id": 114,
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "title": "핀란드, 자국 영공 격추 물체 러시아 순항미사일일 가능성 높다고 밝혀",
+     "summary": "핀란드는 자국 영공에서 격추된 물체가 러시아 순항미사일일 가능성이 높다고 밝혔으며, 이는 나토 회원국 영공에서 요격된 최초의 미사일 사례 중 하나다.",
+     "source": "Korea Times, NYT, France 24",
+     "id": 48,
+     "link": "https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile?utm_source=rss"
+    },
+    {
+     "title": "수단 군과 RSF, 에티오피아 국경 근처에서 교전",
+     "summary": "수단 군과 신속지원군(RSF)이 에티오피아 국경 근처에서 교전했으며, 포격이 에티오피아 마을에도 떨어져 수십 명의 민간인이 부상했다.",
+     "source": "Al-Monitor, DW",
+     "id": 82,
+     "link": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
+    },
+    {
+     "title": "쿠웨이트, 이라크 무장단체 드론 공격 받아",
+     "summary": "쿠웨이트 정부는 이라크 영토에서 발진한 무장단체의 드론 공격을 받았다며 이라크 정부에 재발 방지를 촉구했다.",
+     "source": "연합뉴스",
+     "id": 122,
+     "link": "https://www.yna.co.kr/view/AKR20261226001951099"
+    },
+    {
+     "title": "미국 성탄 연휴 폭풍으로 항공 대란 및 정전 피해",
+     "summary": "미국 전역에 겨울 폭풍과 폭우, 한파가 이어지면서 항공편 취소·지연과 홍수, 정전 등 피해가 발생했다.",
+     "source": "연합뉴스, BBC",
+     "id": 492,
+     "link": "https://www.yna.co.kr/view/AKR20261226001800072"
+    },
+    {
+     "title": "미국 성탄 연휴 항공편 수천 편 지연·취소",
+     "summary": "강풍으로 주요 공항 허브에서 지상 정지가 발생해 7,000편 이상의 항공편이 지연되고 수백 편이 취소되었다.",
+     "source": "NBC News",
+     "id": 84,
+     "link": "https://www.today.com/video/airlines-play-catch-up-after-christmas-eve-flight-chaos-275885637708"
+    },
+    {
+     "title": "영국 BBC, 1963년 박싱데이 축구 66골 기록 조명",
+     "summary": "1963년 박싱데이 잉글랜드 축구 경기에서 10경기 동안 66골이 나온 역사를 소개했다.",
+     "source": "BBC",
+     "id": 96,
+     "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "overview": "코스피 외국인 보유 비중이 8개월 만에 최저 수준을 기록했으며, 한국은행 세종 이전이 공식화됐으나 한은법 개정은 난항을 겪고 있다. 연말 증시에서 코스닥이 코스피보다 강한 흐름을 보일 것이라는 전망이 나왔으며, 반도체 슈퍼사이클 기대 속에 대기업 출신의 삼성전자 및 SK하이닉스 신입사원 이직 사례가 잇따르고 있다. 반면 코스닥은 4월 고점에서 반년 만에 40% 가까이 추락했고 거래대금이 반 토막 나 투자심리가 얼어붙었다. 미국에서는 찰리 엘리스가 복리의 힘과 투자 역사를 논의했으며, 미국 국가안보국이 AI의自我 개선 능력이 현재 보안 방어를 압도할 수 있다고 경고했다.",
+   "items": [
+    {
+     "title": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까",
+     "summary": "이달 들어 외국인이 국내 주식을 연일 내다 팔면서 코스피 시장에서 외국인 보유 비중이 8개월 만에 가장 낮은 수준을 기록했다.",
+     "source": "연합뉴스",
+     "id": 26,
+     "link": "https://www.yna.co.kr/view/AKR20261225019100008"
+    },
+    {
+     "title": "세종 이전 공식화에도 한은법 개정 난항",
+     "summary": "한국은행 세종 이전이 공식화됐으나 한은법 개정은 난항을 겪고 있다.",
+     "source": "한국경제",
+     "id": 28,
+     "link": "https://www.hankyung.com/article/2026122523571"
+    },
+    {
+     "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+     "summary": "연말 증시에서 코스닥이 코스피보다 강한 흐름을 보일 것이라는 전망이 나왔으며, 과거 20년간 연말·연초 산타랠리 평균 수익률이 코스닥이 더 높았다.",
+     "source": "매일경제",
+     "id": 31,
+     "link": "https://www.mk.co.kr/news/stock/12243092"
+    },
+    {
+     "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 26일)",
+     "summary": "반도체 슈퍼사이클로 수억 원대 성과급 기대가 커지면서 대기업을 다니다 삼성전자 혹은 SK하이닉스의 신입사원으로 이직하는 사례가 잇따르고 있다.",
+     "source": "매일경제",
+     "id": 32,
+     "link": "https://www.mk.co.kr/news/economy/12243061"
+    },
+    {
+     "title": "[경제뭔데]산타는 코스닥 시장에 선물을 두고 갔을까요",
+     "summary": "4월 고점을 찍은 코스닥이 반년 만에 40% 가까이 추락했으며, 반도체 쏠림에 거래대금이 반 토막 나고 투자심리가 얼어붙었다.",
+     "source": "경향신문",
+     "id": 41,
+     "link": "https://www.khan.co.kr/article/202612260600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "Charley Ellis on the Power of Compounding",
+     "summary": "투자 컨설턴트 찰리 엘리스가 복리의 힘과 미국 투자 역사에 대해 논의했다.",
+     "source": "Bloomberg",
+     "id": 56,
+     "link": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "summary": "미국 국가안보국(NSA)이 AI의自我 개선 능력이 현재 보안 방어를 압도할 수 있다고 경고했다.",
+     "source": "MarketWatch",
+     "id": 59,
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "overview": "비트코인이 5만 달러 선을 회복했으며 바이낸스 거래소 해킹에도 강세 기조를 유지하고 있다. 리도의 검증인들이 보안 위반 공개 이틀 전 임무를 중단했으며, 2026년 암호화폐 업계는 비트코인 약세장과 63억 달러 바이낸스 해킹 등을 정의한 12대 뉴스로 돌아봤다. 연방준비제도 창립 113주년을 맞아 연준이 크리스마스를 훔쳤다는 주장이 제기됐으며, 리플의 250억 달러 규모 보유량 소각 제안이 제기됐으나 투표 규칙상 1월 1일 이전 실현은 어렵다.",
+   "items": [
+    {
+     "title": "[속보]비트코인 5만 달러 회복",
+     "summary": "비트코인이 5만 달러 선을 회복했으며, 바이낸스 거래소 해킹에도 강세 기조를 유지하고 있다.",
+     "source": "블록미디어",
+     "id": 47,
+     "link": "https://www.blockmedia.co.kr/archives/1183801?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+     "summary": "온체인 분석에 따르면 2억8900만 달러 상당의 이더를 보유한 검증인들이 리도가 보안 위반을 공개하기 이틀 전 임무를 중단했다.",
+     "source": "Cointelegraph",
+     "id": 62,
+     "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "The 10 Most-Hyped Crypto Projects of 2026",
+     "summary": "2026년 암호화폐 트레이더들이 석유에 베팅하고, 월스트리트가 예측 시장에 진입했으며, 로빈후드가 주식용 블록체인을 구축했다.",
+     "source": "Decrypt",
+     "id": 63,
+     "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
+    },
+    {
+     "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+     "summary": "2026년 암호화폐 업계를 정의한 12대 뉴스를 돌아보며, 비트코인 약세장과 63억 달러 바이낸스 해킹 등을 다뤘다.",
+     "source": "The Block",
+     "id": 64,
+     "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
+    },
+    {
+     "title": "Bitcoin: The Fed Stole Christmas",
+     "summary": "연방준비제도 창립 113주년을 맞아 연준이 크리스마스를 훔쳤다는 주장이 제기됐다.",
+     "source": "Bitcoin Magazine",
+     "id": 65,
+     "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas"
+    },
+    {
+     "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+     "summary": "리플의 250억 달러 규모 보유량 소각 제안이 제기됐으며, 투표 규칙상 1월 1일 이전 실현은 어렵다.",
+     "source": "CryptoSlate",
+     "id": 66,
+     "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "overview": "국내에서는 서울시립 사진미술관에서 정희섭 등 6인 작가의 작품 158점을 선보이는 기획전이 열리고 있으며, 소요갤러리와 남해군이 시각예술 창작지원 및 대관 전시 공모를 진행한다. 서울 국립고궁박물관과 한성백제박물관 등에서 연말 특별전이 열리며, 국립고궁박물관은 27일까지 안중근 관련 전시를 연다. 해외에서는 메트 미술관에서 지중해와 발칸반도 고대 유물 전시가 열리고, 소더비와 크리스티 등 옥션 하우스들의 매출 증가가 보고됐다. Oolite이 2년 주기 레지던시 모델로 복귀하고 AlUla 아트 페스티벌이 돌아오는 등 미술계 동향이 소개됐으며, 영국에서는 2026년 디지털 아트 프로젝트 여섯 가지가 선정돼 소개됐다.",
+   "items": [
+    {
+     "title": "해방 이후, ‘한국 사진예술’의 길을 갈고닦은 6인[카메라 워크 K]",
+     "summary": "서울시립 사진미술관에서 정희섭 등 6인 작가의 작품 158점을 선보이는 <확산의 물결> 기획전이 열리고 있다.",
+     "source": "경향신문",
+     "id": 40,
+     "link": "https://www.khan.co.kr/article/202612251454001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "소요갤러리, 창작지원 참여작가 모집…그룹전 대관료 50% 지원",
+     "summary": "소요갤러리가 창작지원 참여작가를 모집하며, 선정된 작가의 그룹전 대관료 50%를 지원한다.",
+     "source": "한국미술신문",
+     "id": 73,
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xeWNfejBLUjZuWWw0dVFIQ05fZTE0R1JGR2hKM2JheFNWeGIxa29QZ2hCdENxcGxFOWZZN25NV3ZoRDY4TkpzRWZHUHgwNlRrQTV1SA?oc=5"
+    },
+    {
+     "title": "남해군, 국내 활동 시각예술 단체·개인 대관 전시 공모",
+     "summary": "남해군이 국내 활동 시각예술 단체와 개인을 대상으로 대관 전시 공모를 진행한다.",
+     "source": "한국미술신문",
+     "id": 188,
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wWFU4cGVmem03TFlxbTZ0SnIzWFhHRGxQakx1M1Z2NDA1TXFqZERvclNPU3lYbk90QklGUFhzbmoxSDg4WGtRMU1heWRReUd5SWI3UQ?oc=5"
+    },
+    {
+     "title": "'양'·'한글' 등 다양하게…연말 박물관으로 떠나볼까",
+     "summary": "서울 국립고궁박물관과 한성백제박물관 등에서 연말 특별전이 진행되며, 국립고궁박물관은 27일까지 <독대: 안중근이 남긴 여덟 글자>를 연다.",
+     "source": "뉴시스",
+     "id": 152,
+     "link": "https://www.newsis.com/view/NISX20261224_0003923566"
+    },
+    {
+     "title": "And the Winner Is … a Greek Odyssey at the Met Museum",
+     "summary": "메트 미술관에서 지중해에서 발칸반도까지의 고대 유물을 다룬 <Across Wine-Dark Seas> 전시가 열리고 있다.",
+     "source": "NYT",
+     "id": 54,
+     "link": "https://www.nytimes.com/2026/12/24/arts/design/across-wine-dark-seas-odyssey-greece-met-review.html"
+    },
+    {
+     "title": "Bonhams Tops $1 B. in Sales, as Midsize Auction Houses All See Sales Increases",
+     "summary": "2026년 옥션 시장에서 소더비는 97억 달러, 크리스티는 85억 달러의 예상 글로벌 매출을 기록하는 등 중소형 옥션 하우스들도 매출 증가를 보였다.",
+     "source": "ARTnews",
+     "id": 76,
+     "link": "https://www.artnews.com/art-news/market/bonhams-freemans-rago-wright-record-increased-sales-2026-1234811634/"
+    },
+    {
+     "title": "Oolite Returns to Two-Year Residency Model, AlUla Arts Festival Returns, and More: Industry Moves for December 23, 2026",
+     "summary": "Oolite이 2년 주기 레지던시 모델로 복귀하고, AlUla 아트 페스티벌이 돌아오는 등 미술계 인사 이동과 동향이 소개된다.",
+     "source": "ARTnews",
+     "id": 190,
+     "link": "https://www.artnews.com/art-news/market/oolite-returns-to-two-year-residency-model-alula-arts-festival-returns-industry-moves-1234811713/"
+    },
+    {
+     "title": "Digital art in 2026 in six superlatives",
+     "summary": "2026년 디지털 아트 프로젝트 중 주목할 만한 여섯 가지를 선정해 소개한다.",
+     "source": "The Art Newspaper",
+     "id": 104,
+     "link": "https://www.theartnewspaper.com/2026/12/24/digital-art-2026-six-superlatives"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "overview": "아마존이 샘 알트먼 오픈AI CEO를 비판적으로 묘사한 영화에 4500만달러를 투입했으나 배급을 포기했다. 국가자격시험 전수조사 결과 AI 부정행위 검증 대상이 8,901명으로 집계됐으며, 한국 명문대 120명의 학생이 교수의 덫 질문 후 AI 부정행위를 시인했다. 경찰이 올해 관세사 시험 수석 합격자의 AI 부정행위 의혹을 수사 중이며, 284만명 중 8천명을 추려 국가고시 AI 커닝을 색출했다. 해외에서는 앤트로픽이 Claude Opus 5.6과 Claude Sonnet 5.6 모델을 발표했고, 오픈AI가 금융 서비스용 ChatGPT를 GPT-6.3 Astra로 업데이트했으며, 구글이 생물의학을 위한 EmbeddingGemma를 발표했다.",
+   "items": [
+    {
+     "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
+     "summary": "아마존이 샘 알트먼 오픈AI CEO를 비판적으로 묘사한 영화 '아티피셜'에 4500만달러를 투입했으나 배급을 포기했다.",
+     "source": "AI타임스",
+     "id": 7,
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218873"
+    },
+    {
+     "title": "국가자격시험 전수조사했더니…AI 부정행위 검증 대상 8,901명",
+     "summary": "국가자격시험 전수조사 결과 AI 부정행위 검증 대상이 8,901명으로 집계됐다.",
+     "source": "연합뉴스TV",
+     "id": 23,
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10SE9VOGExNXVNY0NUYUk4VWJlSVBQOGEwQnFaR1hHd2NxWElOaTlDdUk0aGw2dC1PalI4ZE5iSjdzajFPaUNta000ZUpyRGlPZ3R0eWk1U1VnanRJbVNEaUFEWVhoWWM?oc=5"
+    },
+    {
+     "title": "120 students at top Korean university admit AI cheating after professor's trap question",
+     "summary": "한국 명문대 120명의 학생이 교수의 덫 질문 후 AI 부정행위를 시인했다.",
+     "source": "VnExpress International",
+     "id": 24,
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVB6NG10dFdqQmNyVF9hMFZ0UU5ZTUNGSkM5MThLYzg5OHc4WnZuUEtNaldMT0t3MEtEV0ZIT2QzaGNNZlRoMFhCbWVXUjdtbTJ0b1FYRjFwRVBJS0NzNDNwTHduUUlPa3REa1dqM0gwQUYtYnlrUWQzdnFzVE1nbFlhdkJEVTdiX09hS1JDekxlOGlRSjRXNkJBOWF6cko4dXZTRmYxS210OHJDRFlEZmdBblRlcnB0azlocHpDTTJYOEJyWU5NVldZYkxFQmtMQ2hnMFhNY2xabmV0?oc=5"
+    },
+    {
+     "title": "경찰, 올해 관세사 시험 수석 합격자 'AI 부정행위' 의혹 수사",
+     "summary": "경찰이 올해 관세사 시험 수석 합격자의 AI 부정행위 의혹을 수사 중이다.",
+     "source": "연합뉴스",
+     "id": 141,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EcHpRT0tqN1N2LV85UUhRVVFhXy1ycGE0WEJNRGgxVHU3SERGNmhveEVhZ0lUMHV0TEtzSVk4SE10aFctcG90c3E3VFl0UmpjSWMyNjVvTXItZmPSAWBBVV95cUxOR0VzQUpaVWV3QVlIbXJjLXVnWm9Jcmt0MzdyQXlVcXpfcEZDejVrUkoxaXZxUkxPSmRrX2M5MG9WV2V1X3pKNGVFZEFBRnN1WEZDLTZPY09lOGFjUWdocHU?oc=5"
+    },
+    {
+     "title": "국가고시 AI 커닝 색출",
+     "summary": "284만명 중 8천명을 추려 국가고시 AI 커닝을 색출했다.",
+     "source": "한국경제",
+     "id": 521,
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qaGQzWmVvWm9GYUkzeWplUGZTUnA1bWVBR2U1NWFtZXdkUWVZaHZVOFEwTkVEYXBtdjV3X2xnSTRXZ2JNWVItQkY5Qk9qaTRsWHA2NUV5MzJJQQ?oc=5"
+    },
+    {
+     "title": "올해 관세사 수석 합격자도 AI 커닝 의혹···경찰 수사 중",
+     "summary": "올해 관세사 수석 합격자의 AI 커닝 의혹에 대해 경찰이 수사 중이다.",
+     "source": "경향신문",
+     "id": 522,
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LZ2NSaDRaLTZDaXZmRng1UENxdm9JYklub1lLT1FkeXc3eFZNQjNXN082ZEhjaXh5N3o5cUdDSzJ6ZERNSDRCN3ZpNTdQUnhpVGJKU0hkWGh6QdIBX0FVX3lxTFBreWJ3eFpVaFNBQXplSEtkTk9PSXkzREsyV3hzUUtaMHExUFJCdFFBYXhwcTFKaEpOZFJzOGpnZG5zZnRFejZQX0pLZTFmSEx0Q0Z6UF9FNHZiMHRXVFpV?oc=5"
+    },
+    {
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "summary": "앤트로픽이 코딩, 분석, 시각 작업에 더 강력한 Claude Opus 5.6과 Claude Sonnet 5.6 모델을 발표했다.",
+     "source": "Anthropic",
+     "id": 243,
+     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+     "summary": "오픈AI가 금융 서비스용 ChatGPT를 GPT-6.3 Astra로 업데이트해 금융 추론과 검색 기능을 강화했다.",
+     "source": "OpenAI",
+     "id": 241,
+     "link": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+     "title": "Introducing EmbeddingGemma for Biomedicine",
+     "summary": "구글이 생물의학을 위한 텍스트, 이미지, 단세포 데이터 간 멀티모달 검색과 분류를 지원하는 EmbeddingGemma를 발표했다.",
+     "source": "Google AI",
+     "id": 242,
+     "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "overview": "국민의힘이 성탄절 연휴에 조희대 대법원장 탄핵소추를 규탄하는 도보 행진과 시민문화제를 통해 장외 여론전을 펼쳤다. 원광대학교 총학생회가 국회의 대법원장 탄핵소추안 가결을 규탄하는 임시학생총회를 연다. 더불어민주당이 한국은행 노동조합의 세종 이전 반대에 대해 '지방은 한국은행의 무덤이 아니다'라고 비판했다. 고려대에 이어 연세대 졸업생들도 조희대 대법원장 탄핵을 규탄하는 성명을 발표했으며 879명이 서명했다.",
+   "items": [
+    {
+     "title": "국민의힘, 조희대 탄핵 반대 연휴 여론전",
+     "summary": "국민의힘이 성탄절 연휴에 조희대 대법원장 탄핵소추를 규탄하는 도보 행진과 시민문화제를 통해 장외 여론전을 펼쳤다.",
+     "source": "연합뉴스",
+     "id": 340,
+     "link": "https://www.yna.co.kr/view/AKR20261225042900001"
+    },
+    {
+     "title": "원광대 총학, 대법원장 탄핵 규탄 임시총회 개최",
+     "summary": "원광대학교 총학생회가 국회의 대법원장 탄핵소추안 가결을 규탄하는 임시학생총회를 연다.",
+     "source": "연합뉴스",
+     "id": 126,
+     "link": "https://www.yna.co.kr/view/AKR20261226005800055"
+    },
+    {
+     "title": "민주당, 한국은행 세종 이전 반대 비판",
+     "summary": "더불어민주당이 한국은행 노동조합의 세종 이전 반대에 대해 '지방은 한국은행의 무덤이 아니다'라고 비판했다.",
+     "source": "한겨레",
+     "id": 156,
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1293715.html"
+    },
+    {
+     "title": "고려대·연세대 졸업생, 조희대 탄핵 규탄 성명",
+     "summary": "고려대에 이어 연세대 졸업생들도 조희대 대법원장 탄핵을 규탄하는 성명을 발표했으며 879명이 서명했다.",
+     "source": "한겨레",
+     "id": 157,
+     "link": "https://www.hani.co.kr/arti/society/society_general/1293729.html"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "overview": "호텔업계가 K뷰티를 새로운 고객 유치 수단으로 삼고 브랜드 협업을 확대하며 스파·미식·쇼핑을 결합한 체험형 숙박 상품을 선보이고 있다. 메타 인스타그램 책임자 아담 모세리가 인스타그램 스토리에 네그로니 칵테일 레시피를 게시했다. 애플의 첫 터치스크린 노트북인 맥북 프로가 사용자 취향에 맞게 커스터마이징될 수 있다.",
+   "items": [
+    {
+     "title": "호텔도 K뷰티 모신다…숙박 상품 차별화 나선 특급호텔",
+     "summary": "호텔업계가 K뷰티를 새로운 고객 유치 수단으로 삼고 브랜드 협업을 확대하며 스파·미식·쇼핑을 결합한 체험형 숙박 상품을 선보이고 있다.",
+     "source": "전자신문",
+     "id": 46,
+     "link": "https://www.etnews.com/20261223000382"
+    },
+    {
+     "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+     "summary": "메타 인스타그램 책임자 아담 모세리가 인스타그램 스토리에 네그로니 칵테일 레시피를 게시했다.",
+     "source": "The Verge",
+     "id": 90,
+     "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
+    },
+    {
+     "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+     "summary": "애플의 첫 터치스크린 노트북인 맥북 프로가 사용자 취향에 맞게 커스터마이징될 수 있다.",
+     "source": "Wired",
+     "id": 91,
+     "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "overview": "일본골프협회 웹사이트가 사이버 공격을 받아 골프 선수들의 개인정보가 유출되는 사고가 발생했다.",
+   "items": [
+    {
+     "title": "일본골프협회 웹사이트 해킹당해 선수 1만2천여명 개인정보 유출",
+     "summary": "일본골프협회 웹사이트가 사이버 공격을 받아 골프 선수들의 개인정보가 유출되는 사고가 발생했다.",
+     "source": "연합뉴스",
+     "id": 27,
+     "link": "https://www.yna.co.kr/view/AKR20261226008900007"
+    }
+   ]
+  }
+ ],
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "연합뉴스TV",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Korea Times",
+   "Yonhap English",
+   "위키트리",
+   "연합인포맥스",
+   "한국미술신문",
+   "CBC뉴스",
+   "매일경제 마켓",
+   "KBS 뉴스",
+   "게임톡",
+   "경북매일",
+   "SBS 뉴스",
+   "톱스타뉴스",
+   "YTN",
+   "G1방송",
+   "시사프리즘",
+   "머니투데이"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "One Useful Thing",
+   "EdSurge",
+   "VnExpress International",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "CryptoSlate",
+   "구글뉴스(gold price)",
+   "Reuters",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "fundsforNGOs",
+   "ARTnews",
+   "Hyperallergic",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "Axios",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "CASRAI",
+   "FXEmpire",
+   "NDTV Profit",
+   "RealClearEducation",
+   "Yahoo Finance",
+   "BigGo Finance",
+   "Elets Technomedia",
+   "Fortune",
+   "bloomingbit",
+   "SBS 뉴스",
+   "헤럴드경제"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "ArtAsiaPacific",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-26",
+   "sky": "맑음",
+   "now": "-15°",
+   "lo": "-15°",
+   "hi": "-8°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −9°, 최저 −4°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "약한 눈 -12°/0°",
+   "dust": {
+    "pm25": 8,
+    "pm10": 9,
+    "grade": "좋음"
+   }
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-26",
+   "sky": "맑음",
+   "now": "-10°",
+   "lo": "-10°",
+   "hi": "-5°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −11°, 최저 −6°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "구름 조금 -9°/2°",
+   "dust": {
+    "pm25": 6,
+    "pm10": 7,
+    "grade": "좋음"
+   }
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-25",
+   "sky": "흐림",
+   "now": "18°",
+   "lo": "6°",
+   "hi": "19°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 −1°, 최저 +1°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "구름 조금 8°/22°",
+   "dust": {
+    "pm25": 23,
+    "pm10": 24,
+    "grade": "보통"
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,246.43",
+   "chg": 0.44
+  },
+  {
+   "name": "나스닥",
+   "value": "25,187.15",
+   "chg": 0.63
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,430.93",
+   "chg": 0.71
+  },
+  {
+   "name": "원/달러",
+   "value": "1,332.8원",
+   "chg": -0.26
+  },
+  {
+   "name": "금(온스)",
+   "value": "$3,646.7",
+   "chg": 0.78
+  },
+  {
+   "name": "비트코인",
+   "value": "$50,053",
+   "chg": 1.76
+  },
+  {
+   "name": "이더리움",
+   "value": "$1,596",
+   "chg": 2.32
+  }
+ ],
+ "message": {
+  "ko": "조금 뒤처진 것 같아도, 오늘은 나에게 조금 더 다정해져도 좋아요. 천천히, 그러나 힘차게.",
+  "en": "Even if you feel a little behind, you may be a little kinder to yourself today. Slowly, but with strength."
+ },
+ "notices": [],
+ "meta": {
+  "articles": 522,
+  "outlets": 111,
+  "failed_feeds": [
+   "Import AI"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-25T22:28:25.061375+00:00"
+}
