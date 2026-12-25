@@ -1,0 +1,548 @@
+{
+ "headline": "지정된 무료 AI 모델이 OpenRouter에서 사라졌거나 이름이 바뀌어 헤드라인만 제공합니다 (저장소 Settings → Secrets and variables → Actions → Variables 의 OPENROUTER_MODELS 를 지우거나 새 모델 이름으로 바꾸세요)",
+ "sections": [
+  {
+   "topic": "세계 이슈",
+   "items": [
+    {
+     "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+     "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\"…",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+     "summary": "A Christmas ceasefire between Russia and Ukraine remains in place, despite accusations from both sides of violations.",
+     "source": "Sky News",
+     "link": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326"
+    },
+    {
+     "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+     "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing t…",
+     "source": "France 24",
+     "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+    },
+    {
+     "title": "Russia unveils monument marking N. Korean troops' participation in war with Ukraine: KCNA",
+     "summary": "North Korea's state media on Friday reported the unveiling of a monument in Kursk to honor North Korean soldiers who wer…",
+     "source": "Korea Times",
+     "link": "https://www.koreatimes.co.kr/world/20261225/russia-unveils-monument-marking-n-korean-troops-participation-in-war-with-ukraine-kcna?utm_source=rss"
+    },
+    {
+     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+     "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale vio…",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+    },
+    {
+     "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+     "summary": "Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of \"calm\" on…",
+     "source": "DW",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "title": "러시아 외교관 \"북한은 진정한 전략적 동반자…보답할 것\"",
+     "summary": "러시아 고위 외교관이 북한군의 우크라이나 참전과 관련해 '보답하겠다'고 언급했다.",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261224173900108"
+    }
+   ]
+  },
+  {
+   "topic": "경제·증시",
+   "items": [
+    {
+     "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+     "summary": "JP모건, 1만2500서 7200으로 하향 골드만삭스·씨티도 목표치 7500 제시 올해 외국인 코스피서 232조 순매도 AI 투자 수익성 논란에 투자심리 위축 반도체 업황 개선 전..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/stock/12242729"
+    },
+    {
+     "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+     "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting…",
+     "source": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026"
+    },
+    {
+     "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+     "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
+     "summary": "국민연금이 지난 5월 일시적으로 높였던 국내주식 보유 상한을 다시 낮춘다. 하반기 코스피가 급락하자 국내주식 비중이 줄어들었고, 대량 매도의 압력이 자연스레 사라져서다. 한때 '기..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/stock/12242674"
+    },
+    {
+     "title": "‘우수 대부업’ 3곳, 5000억대 대출채권 ‘중복담보’…서민 자금줄 막히나",
+     "summary": "자사 대출채권, 복수 금융회사에 담보로 제공대부업체 차입 사실상 막혀…만기연장 거부도금융감독원. 경향신문 자료사진우수 대부업체 3곳이 5000억원대 대출채권을 여러 금융회사에 동시에 담보를 제공한 사실이 드러나 파장…",
+     "source": "경향신문",
+     "link": "https://www.khan.co.kr/article/202612250600051/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+     "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유",
+     "summary": "美 바이오시밀러 규제완화 훈풍 최근 일주일간 주가 16% 급등 시총 10조원대 복귀, 순위 껑충 제약· 바이오株 부진속 돋보여미국 의회가 바이오시밀러(바이오의약품 복제약)의 개발과..",
+     "source": "매일경제",
+     "link": "https://www.mk.co.kr/news/it/12242612"
+    },
+    {
+     "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+     "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will…",
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "topic": "코인·금·환율",
+   "items": [
+    {
+     "title": "The year in data: 5 charts that show how crypto changed in 2026",
+     "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and co…",
+     "source": "The Block",
+     "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672"
+    },
+    {
+     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+     "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+     "source": "The Block",
+     "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
+    },
+    {
+     "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
+     "summary": "At December staking levels, CryptoSlate estimates ETHE would need a 5.45% gross yield to match annual supply growth afte…",
+     "source": "CryptoSlate",
+     "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/"
+    },
+    {
+     "title": "Here’s what happened in crypto today",
+     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price,…",
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "러시아 다크웹, 국제 단속에도 비트코인 4억8000만달러 거래",
+     "summary": "서방 수사당국의 지속적인 단속과 금융제재에도 러시아어권 다크웹 시장 한 곳에서 약 4억8000만달러 규모의 비트코인(BTC)이 거래된 것으로 나타났다. 올해에만 단일 비트코인 공급책이 경쟁 관계에 있는 다크웹 시장…",
+     "source": "블록미디어",
+     "link": "https://www.blockmedia.co.kr/archives/1183588?utm_source=general&utm_medium=rss"
+    },
+    {
+     "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+     "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet appli…",
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
+   "topic": "문화예술",
+   "items": [
+    {
+     "title": "김희영 “고통의 반대말은 수용”…포도뮤지엄 '다정한 응시'[문화人터뷰]",
+     "summary": "“오히려 그 치열함 때문에 '다정한 응시'라는 전시명을 붙였습니다.” 김희영 포도뮤지엄 총괄 디렉터가 다섯 번째 공감의 주제로 선택한 것은 자기 자신이다. 크리스마스인 25일 개막한 제주 포도뮤지엄 기획전 '다정한…",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923898"
+    },
+    {
+     "title": "David Firmstone obituary",
+     "summary": "My uncle David Firmstone , who has died aged 83, spent many years as an art teacher and local authority art adviser befo…",
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary"
+    },
+    {
+     "title": "Koo Jeong A’s “OUSSSMOS” at the Leeum Museum of Art",
+     "summary": "Koo Jeong A OUSSSMOS Leeum Museum of Art Seoul Sep 5–Dec 27, 2026 Koo Jeong A has built an oeuvre out of what most of us…",
+     "source": "ArtAsiaPacific",
+     "link": "https://www.artasiapacific.com/shows/koo-jeong-as-ousssmos-at-the-leeum-museum-of-art/"
+    },
+    {
+     "title": "김희영의 다섯 번째 공감…144점 자화상이 말하는 '나는 존재한다'[현장]",
+     "summary": "어두운 전시장 안쪽, 작은 방에 그림 한 점이 빛난다. 두 손을 모은 여인이 정면을 응시한다. 인물 뒤로 대영박물관의 건축물이 희미하게 떠오른다. 푸른 회색의 물감은 인물과 풍경의 경계를 흐린다. 고요하지만 처절해…",
+     "source": "뉴시스",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923831"
+    },
+    {
+     "title": "cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth",
+     "summary": "AN EIGHT-METER PYRAMIDAL INSTALLATION AT CLAREMONT QUARTER French artist Cyril Lancelin, founder of Town and Concrete ,…",
+     "source": "Designboom",
+     "link": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/"
+    },
+    {
+     "title": "마흔 넘어 그림 팔아 ‘빠리’로···거장들은 왜 그토록 파리를 꿈꿨나",
+     "summary": "문신·이성자·김환기·김창열…‘중견’ 인정받던 한국 작가들일본서 미술 배우며 프랑스 유학 꿈꿔 해방·전후 “그 빛을 직접 봐야겠다” 도불 후 다시 본 ‘고국과 나’낯선 땅서 싶어진 예술세계지난 15일 서울 국립현대미술…",
+     "source": "경향신문",
+     "link": "https://www.khan.co.kr/article/202612250600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+    },
+    {
+     "title": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past",
+     "summary": "In a dimly lit gallery inside the Musée du Quai Branly–Jacques Chirac in Paris, giant paintings suspended from the ceili…",
+     "source": "ARTnews",
+     "link": "https://www.artnews.com/art-news/artists/romeo-mivekannin-quai-branly-museum-paris-exhibition-1234811455/"
+    },
+    {
+     "title": "SoCal Home Designed by Visionary Artist James Hubbell Listed for $1.2 M.",
+     "summary": "In a Southern California real estate market awash in glass-and-steel spec mansions, a live-in sculpture by the late mult…",
+     "source": "ARTnews",
+     "link": "https://www.artnews.com/list/art-news/news/home-designed-visionary-artist-james-hubbell-listing-1234811577/"
+    }
+   ]
+  },
+  {
+   "topic": "AI",
+   "items": [
+    {
+     "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
+     "summary": "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요 AI 개발사의 실…",
+     "source": "AI타임스",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218861"
+    },
+    {
+     "title": "Bringing real-time security oversight to AI agents",
+     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+     "source": "Google DeepMind",
+     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+     "title": "AI is giving people an extreme case of future shock",
+     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland,…",
+     "source": "MIT Technology Review AI",
+     "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    },
+    {
+     "title": "A Sonnet for Another Machine",
+     "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for ali…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+     "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+     "summary": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging…",
+     "source": "Latent Space",
+     "link": "https://latent.space/p/ainews-agent-oversight/"
+    },
+    {
+     "title": "[AI 선정 2026 국내 10대 뉴스]'수출 1조달러'·'AI發 해킹' 등",
+     "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 국내 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해 AI가 기술적 가능성을…",
+     "source": "전자신문",
+     "link": "https://www.etnews.com/20261224000254"
+    },
+    {
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things…",
+     "source": "TechCrunch AI",
+     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+     "title": "Opening an OpenAI Office in Canada",
+     "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and rev…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+     "title": "Introducing OpenAI Voyager",
+     "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to so…",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/voyager"
+    }
+   ]
+  },
+  {
+   "topic": "정치·사회",
+   "items": [
+    {
+     "title": "명지대, '대법원장 탄핵 규탄' 학생총회 28∼29일 예고",
+     "summary": "조희대 대법원장 탄핵소추를 둘러싼 대학가 움직임이 확산하는 가운데 명지대도 학생총회 개최를 예고했다.",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261225020800004"
+    },
+    {
+     "title": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
+     "summary": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women na…",
+     "source": "NYT 교육",
+     "link": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html"
+    },
+    {
+     "title": "<b>이 대통령, 성탄절 맞아 “</b>더욱 치열하게 국정에 임할 것”",
+     "summary": "",
+     "source": "한겨레",
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293654.html"
+    },
+    {
+     "title": "성탄절 맞은 이 대통령 “매 순간 더 치열하게 국정 임하겠다”",
+     "summary": "이재명 대통령이 지난 24일 청와대에서 열린 수석보좌관회의에서 발언하고 있다. 청와대사진기자단이재명 대통령은 성탄절인 25일 “모든 국민이 평화롭고 안전한 일상을 누리고, 오늘보다 더 나은 내일을 꿈꾸며 지낼 수 있…",
+     "source": "경향신문",
+     "link": "https://www.khan.co.kr/article/202612251015001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+    }
+   ]
+  },
+  {
+   "topic": "IT·과학",
+   "items": [
+    {
+     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone act…",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+     "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch…",
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+    },
+    {
+     "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+     "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+     "source": "NYT",
+     "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"
+    }
+   ]
+  },
+  {
+   "topic": "스포츠",
+   "items": [
+    {
+     "title": "K리그1 포항, 2005년생 미드필더 황서웅과 재계약",
+     "summary": "프로축구 K리그1 포항 스틸러스가 '포항 유스 출신' 2005년생 미드필더 황서웅과 재계약했다고 25일 밝혔다...",
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261225020200007"
+    },
+    {
+     "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+     "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's Worl…",
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "ai": false,
+ "outlets": {
+  "국내": [
+   "연합뉴스",
+   "AI타임스",
+   "연합뉴스TV",
+   "한국경제",
+   "매일경제",
+   "뉴시스",
+   "헤럴드경제",
+   "한겨레",
+   "경향신문",
+   "조선일보",
+   "오마이뉴스",
+   "전자신문",
+   "블록미디어",
+   "Korea Times",
+   "Yonhap English",
+   "톱스타뉴스",
+   "이투데이",
+   "KB Think",
+   "JTBC",
+   "연합인포맥스",
+   "MBC 뉴스",
+   "CBC뉴스",
+   "Chosunbiz",
+   "키즈맘",
+   "자본시장뉴스",
+   "EBS",
+   "KBS 뉴스",
+   "천지일보"
+  ],
+  "미국": [
+   "OpenAI",
+   "Google DeepMind",
+   "Google AI",
+   "Anthropic",
+   "MIT Technology Review AI",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "Wired AI",
+   "Simon Willison",
+   "Latent Space",
+   "Interconnects",
+   "One Useful Thing",
+   "EdSurge",
+   "University Herald",
+   "NYT 교육",
+   "NYT",
+   "Bloomberg",
+   "MarketWatch",
+   "Investing.com",
+   "CoinDesk",
+   "Cointelegraph",
+   "Decrypt",
+   "The Block",
+   "Bitcoin Magazine",
+   "CryptoSlate",
+   "USA Today",
+   "CNBC",
+   "Investing.com 외환",
+   "Investing.com 원자재",
+   "fundsforNGOs",
+   "ARTnews",
+   "Artforum",
+   "Hyperallergic",
+   "Artnet News",
+   "Artsy",
+   "Colossal",
+   "Foreign Policy",
+   "Al-Monitor",
+   "CBS News",
+   "NBC News",
+   "ABC News",
+   "Fox News",
+   "The Hill",
+   "Politico",
+   "LA Times",
+   "Axios",
+   "TechCrunch",
+   "The Verge",
+   "Wired",
+   "Ars Technica",
+   "CASRAI",
+   "Reuters",
+   "VnExpress International",
+   "Kitco",
+   "The Economic Times",
+   "economy.ac",
+   "SBS 뉴스"
+  ],
+  "기타 해외": [
+   "Mistral AI",
+   "Al Jazeera",
+   "DW",
+   "France 24",
+   "Euronews",
+   "CNA",
+   "Kyiv Independent",
+   "The Diplomat",
+   "Japan Times",
+   "SCMP",
+   "Nikkei Asia",
+   "ArtAsiaPacific",
+   "Designboom",
+   "ArchDaily"
+  ],
+  "영국": [
+   "The Guardian AI",
+   "BBC 교육",
+   "BBC",
+   "The Guardian",
+   "Financial Times",
+   "Dezeen",
+   "The Art Newspaper",
+   "Middle East Eye",
+   "Sky News",
+   "The Independent",
+   "Daily Mail",
+   "New Scientist"
+  ]
+ },
+ "weather": [
+  {
+   "city": "서울",
+   "date": "2026-12-25",
+   "sky": "구름 조금",
+   "now": "-1°",
+   "lo": "-11°",
+   "hi": "0°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −5°, 최저 −9°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "맑음 -14°/-8°",
+   "dust": {
+    "pm25": 28,
+    "pm10": 31,
+    "grade": "보통"
+   }
+  },
+  {
+   "city": "대구",
+   "date": "2026-12-25",
+   "sky": "약한 이슬비",
+   "now": "4°",
+   "lo": "-6°",
+   "hi": "6°",
+   "mood": "어제보다 쌀쌀함",
+   "diff": "최고 −5°, 최저 −8°",
+   "precip": "비 예보(강수확률 100%, 약 0.5mm)",
+   "tomorrow": "맑음 -11°/-5°",
+   "dust": {
+    "pm25": 35,
+    "pm10": 39,
+    "grade": "보통"
+   }
+  },
+  {
+   "city": "LA",
+   "date": "2026-12-24",
+   "sky": "흐림",
+   "now": "14°",
+   "lo": "4°",
+   "hi": "19°",
+   "mood": "어제와 비슷함",
+   "diff": "최고 +2°, 최저 0°",
+   "precip": "강수 가능성 낮음(0%)",
+   "tomorrow": "흐림 7°/18°",
+   "dust": {
+    "pm25": 17,
+    "pm10": 18,
+    "grade": "보통"
+   }
+  }
+ ],
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,246.43",
+   "chg": 0.44
+  },
+  {
+   "name": "나스닥",
+   "value": "25,187.15",
+   "chg": 0.63
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,430.93",
+   "chg": 0.71
+  },
+  {
+   "name": "원/달러",
+   "value": "1,333.0원",
+   "chg": -0.24
+  },
+  {
+   "name": "금(온스)",
+   "value": "$3,646.7",
+   "chg": 0.78
+  },
+  {
+   "name": "비트코인",
+   "value": "$49,491",
+   "chg": 5.3
+  },
+  {
+   "name": "이더리움",
+   "value": "$1,565",
+   "chg": 2.66
+  }
+ ],
+ "message": {
+  "ko": "앞날이 막막하게 느껴져도, 마음 가는 대로 한 가지만 해 봐요. 오늘의 당신에게 박수를!",
+  "en": "Even if the future feels uncertain, do just one thing your heart points to. Applause for today's you!"
+ },
+ "notices": [],
+ "meta": {
+  "articles": 524,
+  "outlets": 112,
+  "failed_feeds": [
+   "Import AI"
+  ]
+ },
+ "sent": true,
+ "sent_at": "2026-12-25T01:17:28.214582+00:00"
+}
